@@ -1,0 +1,42 @@
+name: Update the Skydive list
+on:
+  schedule:
+    - cron: '37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: awesome-skydive-refresh
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.ref == 'refs/heads/main' && github.repository == 'HamedMP/awesome-skydive'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          ref: main
+      - name: Check public indexes and release metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 -B -m unittest discover -s scripts
+          python3 -B scripts/refresh.py
+      - name: Publish only validated list updates
+        run: |
+          set -eu
+          git add -- UPDATES.md
+          if git diff --cached --quiet; then
+            echo "No qualifying additions."
+            exit 0
+          fi
+          git diff --cached --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Skydive projects, releases and demos" -- UPDATES.md
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"

@@ -1,0 +1,50 @@
+# Latest additions
+
+[Home](README.md) · [Project reviews](PROJECTS.md) · [Use cases](USE-CASES.md)
+
+This hourly supplement keeps the reviewed snapshot separate. New projects require an open-source license, code and corroboration from public indexes or GitHub search. Releases link to the latest stable version observed per repository. Publication dates are UTC.
+
+X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awesome-skydive) under its [MIT license](LICENSE-WANLI). Outcomes follow the source reports. See [coverage and limitations](SOURCES.md).
+
+## New demos
+
+No new entries yet.
+
+## New projects
+
+- [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive) · Swift · MIT · Related project
+- [andrewmlu/parachute](https://github.com/andrewmlu/parachute) · Python · MIT · Related project
+- [anfreshman/dsh-skydive](https://github.com/anfreshman/dsh-skydive) · JavaScript · MIT · Related project
+- [by-luckk/skydive-robot-harness](https://github.com/by-luckk/skydive-robot-harness) · Python · MIT · Related project
+- [HexaFuture/SkyRUA](https://github.com/HexaFuture/SkyRUA) · Python · Apache-2.0 · Related project
+- [huangciallo67-dotcom/freefall-windows](https://github.com/huangciallo67-dotcom/freefall-windows) · Python · MIT · Related project
+- [isonlycoolie/starfall](https://github.com/isonlycoolie/starfall) · Rust · Apache-2.0 · Related project
+- [Liang-ZX/SkyDive-RUA-DexJoCo](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo) · Python · MIT · Related project
+- [makersradar/stormrider-mcp](https://github.com/makersradar/stormrider-mcp) · Python · MIT · Related project
+- [mikilezen/arsidesk](https://github.com/mikilezen/arsidesk) · Python · MIT · Related project
+- [ml-rust/gliderun](https://github.com/ml-rust/gliderun) · Rust · Apache-2.0 · Related project
+- [molly554/whiteboard-ai-tutor](https://github.com/molly554/whiteboard-ai-tutor) · HTML · MIT · Related project
+- [Nexting-ai/open-skydive](https://github.com/Nexting-ai/open-skydive) · Swift · MIT · Related project
+- [octer-ai/skydive_worker](https://github.com/octer-ai/skydive_worker) · Python · MIT · Related project
+- [PansaLegrand/open-source-skydive](https://github.com/PansaLegrand/open-source-skydive) · Rust · Apache-2.0 · Related project
+- [pesach/Parachuting](https://github.com/pesach/Parachuting) · Python · MIT · Related project
+- [Piyusinha/open-skydive-alternative](https://github.com/Piyusinha/open-skydive-alternative) · Python · MIT · Related project
+- [priyanshusta/ZEHEN](https://github.com/priyanshusta/ZEHEN) · Python · AGPL-3.0 · Related project
+- [Rikinshah787/open-skydive](https://github.com/Rikinshah787/open-skydive) · Rust · Apache-2.0 · Related project
+- [Roboparty/skydive-RUA](https://github.com/Roboparty/skydive-RUA) · Python · GPL-3.0 · Related project
+- [Samad126/veilrig](https://github.com/Samad126/veilrig) · Rust · MIT · Related project
+- [Sh1fuIs/urPal](https://github.com/Sh1fuIs/urPal) · Python · GPL-3.0 · Related project
+- [shreyvaughn/osmodive](https://github.com/shreyvaughn/osmodive) · C&#35; · MIT · Related project
+- [simplexai-labs/linger-skydive](https://github.com/simplexai-labs/linger-skydive) · TypeScript · MIT · Related project
+- [StarLight1212/open-skydive-mobile](https://github.com/StarLight1212/open-skydive-mobile) · JavaScript · MIT · Related project
+- [terencela/spacedive](https://github.com/terencela/spacedive) · Python · MIT · Related project
+- [the-ternellius/OpenPeeP](https://github.com/the-ternellius/OpenPeeP) · Python · Apache-2.0 · Related project
+- [TKasperczyk/jarvis-arc](https://github.com/TKasperczyk/jarvis-arc) · C · MIT · Related project
+- [Wangnov/skydive-cli](https://github.com/Wangnov/skydive-cli) · C&#35; · MIT · Related project
+- [wenfengwang/opendive](https://github.com/wenfengwang/opendive) · Python · MIT · Related project
+- [wr-web/openskydive](https://github.com/wr-web/openskydive) · Python · Apache-2.0 · Related project
+- [zkcpku/OpenWebSkydive](https://github.com/zkcpku/OpenWebSkydive) · TypeScript · MIT · Related project
+
+## Latest releases
+
+No new entries yet.

@@ -6,6 +6,8 @@ Skydive lets you talk while an agent follows your screen, points things out and 
 
 **[1,288 task observations](USE-CASES.md)** · **[56 project comparisons](PROJECTS.md)** · **[63 blocked cases](cases/blocked.md)** · [Suggest a project](contributing.md)
 
+[Latest additions](UPDATES.md) · New projects, release links and public X demos from the monitored indexes. Updated hourly when there are changes.
+
 ## Contents
 
 - [Start here](#start-here)
