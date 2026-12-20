@@ -48,8 +48,10 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-20 · [web-casa/divemakeup v0.7.5](https://github.com/web-casa/divemakeup/releases/tag/v0.7.5)
+- 2026-12-20 · [saadkamal/opensky v0.9.8](https://github.com/saadkamal/opensky/releases/tag/v0.9.8)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
 - 2026-12-20 · [icodehq/icode-dive v0.5.4](https://github.com/icodehq/icode-dive/releases/tag/v0.5.4)
 - 2026-12-20 · [fundotinc/joyride v0.1.27](https://github.com/fundotinc/joyride/releases/tag/v0.1.27)
 - 2026-12-20 · [Souravdey777/notchling v0.0.4](https://github.com/Souravdey777/notchling/releases/tag/v0.0.4)
 - 2026-12-20 · [Mars-CRM-Agent/OpenSkydive v0.1.32](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.32)
+- 2026-12-20 · [AryaBandhu/jiwa v0.9.3](https://github.com/AryaBandhu/jiwa/releases/tag/v0.9.3)
