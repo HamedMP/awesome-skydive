@@ -53,5 +53,5 @@ No new entries yet.
 - 2026-12-20 · [icodehq/icode-dive v0.5.4](https://github.com/icodehq/icode-dive/releases/tag/v0.5.4)
 - 2026-12-20 · [fundotinc/joyride v0.1.27](https://github.com/fundotinc/joyride/releases/tag/v0.1.27)
 - 2026-12-20 · [Souravdey777/notchling v0.0.4](https://github.com/Souravdey777/notchling/releases/tag/v0.0.4)
-- 2026-12-20 · [Mars-CRM-Agent/OpenSkydive v0.1.32](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.32)
+- 2026-12-20 · [Mars-CRM-Agent/OpenSkydive v0.1.33](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.33)
 - 2026-12-20 · [AryaBandhu/jiwa v0.9.3](https://github.com/AryaBandhu/jiwa/releases/tag/v0.9.3)
