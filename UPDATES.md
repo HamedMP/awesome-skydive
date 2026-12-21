@@ -47,8 +47,9 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-21 · [terencela/spacedive v0.5.8](https://github.com/terencela/spacedive/releases/tag/v0.5.8)
+- 2026-12-21 · [colonelpanic8/freefall v0.14.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.14.0)
 - 2026-12-20 · [web-casa/divemakeup v0.7.5](https://github.com/web-casa/divemakeup/releases/tag/v0.7.5)
-- 2026-12-20 · [terencela/spacedive v0.5.6](https://github.com/terencela/spacedive/releases/tag/v0.5.6)
 - 2026-12-20 · [saadkamal/opensky v0.9.8](https://github.com/saadkamal/opensky/releases/tag/v0.9.8)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
 - 2026-12-20 · [kenveroworks/benson v0.5.11](https://github.com/kenveroworks/benson/releases/tag/v0.5.11)
