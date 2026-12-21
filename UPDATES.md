@@ -49,7 +49,7 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-21 · [web-casa/divemakeup v0.7.11](https://github.com/web-casa/divemakeup/releases/tag/v0.7.11)
-- 2026-12-21 · [terencela/spacedive v0.5.8](https://github.com/terencela/spacedive/releases/tag/v0.5.8)
+- 2026-12-21 · [terencela/spacedive v0.5.9](https://github.com/terencela/spacedive/releases/tag/v0.5.9)
 - 2026-12-21 · [saadkamal/opensky v0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9)
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
 - 2026-12-21 · [lymvista/DeskDive v0.4.2](https://github.com/lymvista/DeskDive/releases/tag/v0.4.2)
