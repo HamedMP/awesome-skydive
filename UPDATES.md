@@ -55,7 +55,7 @@ No new entries yet.
 - 2026-12-21 · [isonlycoolie/starfall v0.1.5](https://github.com/isonlycoolie/starfall/releases/tag/v0.1.5)
 - 2026-12-21 · [icodehq/icode-dive v0.5.5](https://github.com/icodehq/icode-dive/releases/tag/v0.5.5)
 - 2026-12-21 · [huangciallo67-dotcom/freefall-windows v3.5.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.5.0)
-- 2026-12-21 · [elreco/opendive v1.11.4](https://github.com/elreco/opendive/releases/tag/v1.11.4)
+- 2026-12-21 · [elreco/opendive v1.11.5](https://github.com/elreco/opendive/releases/tag/v1.11.5)
 - 2026-12-21 · [colonelpanic8/freefall v0.14.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.14.0)
 - 2026-12-21 · [Sh1fuIs/urPal fast-v0.1.8](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.1.8)
 - 2026-12-21 · [OttoOps/opendyv v0.42.0](https://github.com/OttoOps/opendyv/releases/tag/v0.42.0)
