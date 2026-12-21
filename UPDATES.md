@@ -63,7 +63,7 @@ No new entries yet.
 - 2026-12-21 · [Sh1fuIs/urPal fast-v0.1.8](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.1.8)
 - 2026-12-21 · [OttoOps/opendyv v0.43.0](https://github.com/OttoOps/opendyv/releases/tag/v0.43.0)
 - 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
-- 2026-12-21 · [Mars-CRM-Agent/OpenSkydive v0.1.36](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.36)
+- 2026-12-21 · [Mars-CRM-Agent/OpenSkydive v0.1.37](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.37)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
 - 2026-12-20 · [fundotinc/joyride v0.1.27](https://github.com/fundotinc/joyride/releases/tag/v0.1.27)
 - 2026-12-20 · [Souravdey777/notchling v0.0.4](https://github.com/Souravdey777/notchling/releases/tag/v0.0.4)
