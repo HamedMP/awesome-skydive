@@ -48,7 +48,7 @@ No new entries yet.
 
 ## Latest releases
 
-- 2026-12-21 · [web-casa/divemakeup v0.7.6](https://github.com/web-casa/divemakeup/releases/tag/v0.7.6)
+- 2026-12-21 · [web-casa/divemakeup v0.7.8](https://github.com/web-casa/divemakeup/releases/tag/v0.7.8)
 - 2026-12-21 · [terencela/spacedive v0.5.8](https://github.com/terencela/spacedive/releases/tag/v0.5.8)
 - 2026-12-21 · [saadkamal/opensky v0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9)
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
@@ -56,6 +56,8 @@ No new entries yet.
 - 2026-12-21 · [icodehq/icode-dive v0.5.5](https://github.com/icodehq/icode-dive/releases/tag/v0.5.5)
 - 2026-12-21 · [elreco/opendive v1.11.4](https://github.com/elreco/opendive/releases/tag/v1.11.4)
 - 2026-12-21 · [colonelpanic8/freefall v0.14.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.14.0)
+- 2026-12-21 · [Sh1fuIs/urPal fast-v0.1.8](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.1.8)
+- 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
 - 2026-12-21 · [Mars-CRM-Agent/OpenSkydive v0.1.35](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.35)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
 - 2026-12-20 · [kenveroworks/benson v0.5.11](https://github.com/kenveroworks/benson/releases/tag/v0.5.11)
