@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [synsis/StreamRUA](https://github.com/synsis/StreamRUA) · Python · MIT · Related project
 - [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive) · Swift · MIT · Related project
 - [andrewmlu/parachute](https://github.com/andrewmlu/parachute) · Python · MIT · Related project
 - [anfreshman/dsh-skydive](https://github.com/anfreshman/dsh-skydive) · JavaScript · MIT · Related project
@@ -49,11 +50,12 @@ No new entries yet.
 
 - 2026-12-21 · [web-casa/divemakeup v0.7.6](https://github.com/web-casa/divemakeup/releases/tag/v0.7.6)
 - 2026-12-21 · [terencela/spacedive v0.5.8](https://github.com/terencela/spacedive/releases/tag/v0.5.8)
+- 2026-12-21 · [saadkamal/opensky v0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9)
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
+- 2026-12-21 · [isonlycoolie/starfall v0.1.5](https://github.com/isonlycoolie/starfall/releases/tag/v0.1.5)
 - 2026-12-21 · [icodehq/icode-dive v0.5.5](https://github.com/icodehq/icode-dive/releases/tag/v0.5.5)
 - 2026-12-21 · [colonelpanic8/freefall v0.14.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.14.0)
 - 2026-12-21 · [Mars-CRM-Agent/OpenSkydive v0.1.34](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.34)
-- 2026-12-20 · [saadkamal/opensky v0.9.8](https://github.com/saadkamal/opensky/releases/tag/v0.9.8)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
 - 2026-12-20 · [kenveroworks/benson v0.5.11](https://github.com/kenveroworks/benson/releases/tag/v0.5.11)
 - 2026-12-20 · [fundotinc/joyride v0.1.27](https://github.com/fundotinc/joyride/releases/tag/v0.1.27)
