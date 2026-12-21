@@ -48,8 +48,10 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-21 · [terencela/spacedive v0.5.8](https://github.com/terencela/spacedive/releases/tag/v0.5.8)
+- 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
 - 2026-12-21 · [icodehq/icode-dive v0.5.5](https://github.com/icodehq/icode-dive/releases/tag/v0.5.5)
 - 2026-12-21 · [colonelpanic8/freefall v0.14.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.14.0)
+- 2026-12-21 · [Mars-CRM-Agent/OpenSkydive v0.1.34](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.34)
 - 2026-12-20 · [web-casa/divemakeup v0.7.5](https://github.com/web-casa/divemakeup/releases/tag/v0.7.5)
 - 2026-12-20 · [saadkamal/opensky v0.9.8](https://github.com/saadkamal/opensky/releases/tag/v0.9.8)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
@@ -57,5 +59,4 @@ No new entries yet.
 - 2026-12-20 · [fundotinc/joyride v0.1.27](https://github.com/fundotinc/joyride/releases/tag/v0.1.27)
 - 2026-12-20 · [elreco/opendive v1.11.3](https://github.com/elreco/opendive/releases/tag/v1.11.3)
 - 2026-12-20 · [Souravdey777/notchling v0.0.4](https://github.com/Souravdey777/notchling/releases/tag/v0.0.4)
-- 2026-12-20 · [Mars-CRM-Agent/OpenSkydive v0.1.33](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.33)
 - 2026-12-20 · [AryaBandhu/jiwa v0.9.3](https://github.com/AryaBandhu/jiwa/releases/tag/v0.9.3)
