@@ -12,6 +12,28 @@ No new entries yet.
 
 ## New projects
 
+- [abhinv98/blink](https://github.com/abhinv98/blink) · HTML · MIT · Related project
+- [aezizhu/skydive-reverse-engineering](https://github.com/aezizhu/skydive-reverse-engineering) · C · MIT · Related project
+- [anycua/kalino](https://github.com/anycua/kalino) · Python · Apache-2.0 · Related project
+- [approximatelabs/OpenSkydive](https://github.com/approximatelabs/OpenSkydive) · Python · Apache-2.0 · Related project
+- [Argona7/jarvis](https://github.com/Argona7/jarvis) · Python · MIT · Related project
+- [dhanushscience/PROJECT-OASIS](https://github.com/dhanushscience/PROJECT-OASIS) · Rust · Apache-2.0 · Related project
+- [DrCarmine/UpDive-Skydive-Antigravity](https://github.com/DrCarmine/UpDive-Skydive-Antigravity) · Python · MIT · Related project
+- [FBddcz/Embodied-RUA-Skydive](https://github.com/FBddcz/Embodied-RUA-Skydive) · Python · MIT · Related project
+- [GeekLuffy/ZeroDrag](https://github.com/GeekLuffy/ZeroDrag) · Rust · MIT · Related project
+- [HaochengWang23/SkydivetoLab](https://github.com/HaochengWang23/SkydivetoLab) · Python · MIT · Related project
+- [HosniBelfeki/actilo](https://github.com/HosniBelfeki/actilo) · Go · MIT · Related project
+- [HS1CMU/SkySilent](https://github.com/HS1CMU/SkySilent) · Python · MIT · Related project
+- [kujak58/skydive-ros2-arm-dashboard](https://github.com/kujak58/skydive-ros2-arm-dashboard) · Python · Apache-2.0 · Related project
+- [ManiraM-1/spacejump](https://github.com/ManiraM-1/spacejump) · Kotlin · Apache-2.0 · Related project
+- [MuQY1818/Skydive-Robot-Use](https://github.com/MuQY1818/Skydive-Robot-Use) · Python · Apache-2.0 · Related project
+- [Nanodiveapp/nanodive](https://github.com/Nanodiveapp/nanodive) · Rust · MIT · Related project
+- [PallavAg/mobile-dive](https://github.com/PallavAg/mobile-dive) · Swift · Apache-2.0 · Client or integration
+- [ppmpreetham/plonk](https://github.com/ppmpreetham/plonk) · Rust · MIT · Related project
+- [qybaihe/skyphone](https://github.com/qybaihe/skyphone) · Rust · MIT · Related project
+- [ReallyFloppyPenguin/UltraDive](https://github.com/ReallyFloppyPenguin/UltraDive) · Python · MIT · Related project
+- [RoboXYZ/Solved-Dive](https://github.com/RoboXYZ/Solved-Dive) · Python · GPL-3.0 · Related project
+- [SimonTao0831/Skydive-CARLA](https://github.com/SimonTao0831/Skydive-CARLA) · Python · Apache-2.0 · Related project
 - [lose4578/skyduplex](https://github.com/lose4578/skyduplex) · Python · MIT · Related project
 - [HUST-AI-HYZ/memory-for-skydive](https://github.com/HUST-AI-HYZ/memory-for-skydive) · Python · Apache-2.0 · Related project
 - [synsis/StreamRUA](https://github.com/synsis/StreamRUA) · Python · MIT · Related project
@@ -55,13 +77,18 @@ No new entries yet.
 - 2026-12-22 · [terencela/spacedive v0.5.10](https://github.com/terencela/spacedive/releases/tag/v0.5.10)
 - 2026-12-22 · [shreyvaughn/osmodive v0.7.0](https://github.com/shreyvaughn/osmodive/releases/tag/v0.7.0)
 - 2026-12-22 · [raihankhan-rk/glide v0.9.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.9.0)
+- 2026-12-22 · [qybaihe/skyphone v0.3.0](https://github.com/qybaihe/skyphone/releases/tag/v0.3.0)
+- 2026-12-22 · [ppmpreetham/plonk v0.1.2](https://github.com/ppmpreetham/plonk/releases/tag/v0.1.2)
 - 2026-12-22 · [icodehq/icode-dive v0.5.8](https://github.com/icodehq/icode-dive/releases/tag/v0.5.8)
 - 2026-12-22 · [elreco/opendive v1.11.7](https://github.com/elreco/opendive/releases/tag/v1.11.7)
 - 2026-12-22 · [colonelpanic8/freefall v0.15.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.15.0)
+- 2026-12-22 · [ThinkFlowLab/openSkydive v0.2.1](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.2.1)
 - 2026-12-22 · [Sh1fuIs/urPal fast-v0.1.9](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.1.9)
 - 2026-12-22 · [OttoOps/opendyv v0.43.2](https://github.com/OttoOps/opendyv/releases/tag/v0.43.2)
 - 2026-12-22 · [Nexting-ai/open-skydive v0.9.1](https://github.com/Nexting-ai/open-skydive/releases/tag/v0.9.1)
-- 2026-12-22 · [Mars-CRM-Agent/OpenSkydive v0.1.42](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.42)
+- 2026-12-22 · [Mars-CRM-Agent/OpenSkydive v0.1.43](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.43)
+- 2026-12-22 · [ManiraM-1/spacejump build-66](https://github.com/ManiraM-1/spacejump/releases/tag/build-66)
+- 2026-12-22 · [GeekLuffy/ZeroDrag v1.3.1](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.3.1)
 - 2026-12-21 · [saadkamal/opensky v0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9)
 - 2026-12-21 · [priyanshusta/ZEHEN v0.5.13](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.5.13)
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
@@ -70,6 +97,10 @@ No new entries yet.
 - 2026-12-21 · [kenveroworks/benson v0.5.12](https://github.com/kenveroworks/benson/releases/tag/v0.5.12)
 - 2026-12-21 · [isonlycoolie/starfall v0.1.7](https://github.com/isonlycoolie/starfall/releases/tag/v0.1.7)
 - 2026-12-21 · [huangciallo67-dotcom/freefall-windows v3.6.2](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.2)
+- 2026-12-21 · [dhanushscience/PROJECT-OASIS v0.3.5](https://github.com/dhanushscience/PROJECT-OASIS/releases/tag/v0.3.5)
+- 2026-12-21 · [anycua/kalino v0.1.0](https://github.com/anycua/kalino/releases/tag/v0.1.0)
+- 2026-12-21 · [ReallyFloppyPenguin/UltraDive v0.8.0](https://github.com/ReallyFloppyPenguin/UltraDive/releases/tag/v0.8.0)
+- 2026-12-21 · [Nanodiveapp/nanodive v0.1.6](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.6)
 - 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
 - 2026-12-20 · [fundotinc/joyride v0.1.27](https://github.com/fundotinc/joyride/releases/tag/v0.1.27)
