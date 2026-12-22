@@ -52,6 +52,7 @@ No new entries yet.
 
 - 2026-12-22 · [wr-web/openskydive v0.1.0](https://github.com/wr-web/openskydive/releases/tag/v0.1.0)
 - 2026-12-22 · [web-casa/divemakeup v0.7.13](https://github.com/web-casa/divemakeup/releases/tag/v0.7.13)
+- 2026-12-22 · [terencela/spacedive v0.5.10](https://github.com/terencela/spacedive/releases/tag/v0.5.10)
 - 2026-12-22 · [shreyvaughn/osmodive v0.7.0](https://github.com/shreyvaughn/osmodive/releases/tag/v0.7.0)
 - 2026-12-22 · [raihankhan-rk/glide v0.9.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.9.0)
 - 2026-12-22 · [icodehq/icode-dive v0.5.7](https://github.com/icodehq/icode-dive/releases/tag/v0.5.7)
@@ -61,7 +62,6 @@ No new entries yet.
 - 2026-12-22 · [OttoOps/opendyv v0.43.2](https://github.com/OttoOps/opendyv/releases/tag/v0.43.2)
 - 2026-12-22 · [Nexting-ai/open-skydive v0.9.1](https://github.com/Nexting-ai/open-skydive/releases/tag/v0.9.1)
 - 2026-12-22 · [Mars-CRM-Agent/OpenSkydive v0.1.41](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.41)
-- 2026-12-21 · [terencela/spacedive v0.5.9](https://github.com/terencela/spacedive/releases/tag/v0.5.9)
 - 2026-12-21 · [saadkamal/opensky v0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9)
 - 2026-12-21 · [priyanshusta/ZEHEN v0.5.13](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.5.13)
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
