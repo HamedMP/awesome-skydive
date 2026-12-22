@@ -50,9 +50,10 @@ No new entries yet.
 
 ## Latest releases
 
-- 2026-12-22 · [OttoOps/opendyv v0.43.1](https://github.com/OttoOps/opendyv/releases/tag/v0.43.1)
+- 2026-12-22 · [web-casa/divemakeup v0.7.12](https://github.com/web-casa/divemakeup/releases/tag/v0.7.12)
+- 2026-12-22 · [OttoOps/opendyv v0.43.2](https://github.com/OttoOps/opendyv/releases/tag/v0.43.2)
+- 2026-12-22 · [Nexting-ai/open-skydive v0.9.0](https://github.com/Nexting-ai/open-skydive/releases/tag/v0.9.0)
 - 2026-12-22 · [Mars-CRM-Agent/OpenSkydive v0.1.38](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.38)
-- 2026-12-21 · [web-casa/divemakeup v0.7.11](https://github.com/web-casa/divemakeup/releases/tag/v0.7.11)
 - 2026-12-21 · [terencela/spacedive v0.5.9](https://github.com/terencela/spacedive/releases/tag/v0.5.9)
 - 2026-12-21 · [saadkamal/opensky v0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9)
 - 2026-12-21 · [priyanshusta/ZEHEN v0.5.13](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.5.13)
