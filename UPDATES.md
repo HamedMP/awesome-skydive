@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [lose4578/skyduplex](https://github.com/lose4578/skyduplex) · Python · MIT · Related project
 - [HUST-AI-HYZ/memory-for-skydive](https://github.com/HUST-AI-HYZ/memory-for-skydive) · Python · Apache-2.0 · Related project
 - [synsis/StreamRUA](https://github.com/synsis/StreamRUA) · Python · MIT · Related project
 - [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive) · Swift · MIT · Related project
@@ -57,6 +58,7 @@ No new entries yet.
 - 2026-12-21 · [priyanshusta/ZEHEN v0.5.13](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.5.13)
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
 - 2026-12-21 · [lymvista/DeskDive v0.4.2](https://github.com/lymvista/DeskDive/releases/tag/v0.4.2)
+- 2026-12-21 · [lose4578/skyduplex demos-v2](https://github.com/lose4578/skyduplex/releases/tag/demos-v2)
 - 2026-12-21 · [kenveroworks/benson v0.5.12](https://github.com/kenveroworks/benson/releases/tag/v0.5.12)
 - 2026-12-21 · [isonlycoolie/starfall v0.1.7](https://github.com/isonlycoolie/starfall/releases/tag/v0.1.7)
 - 2026-12-21 · [icodehq/icode-dive v0.5.5](https://github.com/icodehq/icode-dive/releases/tag/v0.5.5)
