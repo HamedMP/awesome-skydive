@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [vicfei/Skydive](https://github.com/vicfei/Skydive) · Rust · MIT · Related project
 - [abhinv98/blink](https://github.com/abhinv98/blink) · HTML · MIT · Related project
 - [aezizhu/skydive-reverse-engineering](https://github.com/aezizhu/skydive-reverse-engineering) · C · MIT · Related project
 - [anycua/kalino](https://github.com/anycua/kalino) · Python · Apache-2.0 · Related project
@@ -80,7 +81,7 @@ No new entries yet.
 - 2026-12-22 · [raihankhan-rk/glide v0.9.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.9.0)
 - 2026-12-22 · [qybaihe/skyphone v0.3.0](https://github.com/qybaihe/skyphone/releases/tag/v0.3.0)
 - 2026-12-22 · [ppmpreetham/plonk v0.1.2](https://github.com/ppmpreetham/plonk/releases/tag/v0.1.2)
-- 2026-12-22 · [isonlycoolie/starfall v0.1.8](https://github.com/isonlycoolie/starfall/releases/tag/v0.1.8)
+- 2026-12-22 · [isonlycoolie/starfall v0.1.9](https://github.com/isonlycoolie/starfall/releases/tag/v0.1.9)
 - 2026-12-22 · [icodehq/icode-dive v0.5.8](https://github.com/icodehq/icode-dive/releases/tag/v0.5.8)
 - 2026-12-22 · [elreco/opendive v1.11.7](https://github.com/elreco/opendive/releases/tag/v1.11.7)
 - 2026-12-22 · [colonelpanic8/freefall v0.15.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.15.0)
