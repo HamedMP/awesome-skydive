@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [HUST-AI-HYZ/memory-for-skydive](https://github.com/HUST-AI-HYZ/memory-for-skydive) · Python · Apache-2.0 · Related project
 - [synsis/StreamRUA](https://github.com/synsis/StreamRUA) · Python · MIT · Related project
 - [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive) · Swift · MIT · Related project
 - [andrewmlu/parachute](https://github.com/andrewmlu/parachute) · Python · MIT · Related project
@@ -48,6 +49,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-22 · [OttoOps/opendyv v0.43.1](https://github.com/OttoOps/opendyv/releases/tag/v0.43.1)
 - 2026-12-21 · [web-casa/divemakeup v0.7.11](https://github.com/web-casa/divemakeup/releases/tag/v0.7.11)
 - 2026-12-21 · [terencela/spacedive v0.5.9](https://github.com/terencela/spacedive/releases/tag/v0.5.9)
 - 2026-12-21 · [saadkamal/opensky v0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9)
@@ -61,7 +63,6 @@ No new entries yet.
 - 2026-12-21 · [elreco/opendive v1.11.5](https://github.com/elreco/opendive/releases/tag/v1.11.5)
 - 2026-12-21 · [colonelpanic8/freefall v0.14.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.14.0)
 - 2026-12-21 · [Sh1fuIs/urPal fast-v0.1.8](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.1.8)
-- 2026-12-21 · [OttoOps/opendyv v0.43.0](https://github.com/OttoOps/opendyv/releases/tag/v0.43.0)
 - 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
 - 2026-12-21 · [Mars-CRM-Agent/OpenSkydive v0.1.37](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.37)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
