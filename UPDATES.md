@@ -50,6 +50,7 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-22 · [OttoOps/opendyv v0.43.1](https://github.com/OttoOps/opendyv/releases/tag/v0.43.1)
+- 2026-12-22 · [Mars-CRM-Agent/OpenSkydive v0.1.38](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.38)
 - 2026-12-21 · [web-casa/divemakeup v0.7.11](https://github.com/web-casa/divemakeup/releases/tag/v0.7.11)
 - 2026-12-21 · [terencela/spacedive v0.5.9](https://github.com/terencela/spacedive/releases/tag/v0.5.9)
 - 2026-12-21 · [saadkamal/opensky v0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9)
@@ -64,7 +65,6 @@ No new entries yet.
 - 2026-12-21 · [colonelpanic8/freefall v0.14.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.14.0)
 - 2026-12-21 · [Sh1fuIs/urPal fast-v0.1.8](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.1.8)
 - 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
-- 2026-12-21 · [Mars-CRM-Agent/OpenSkydive v0.1.37](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.37)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
 - 2026-12-20 · [fundotinc/joyride v0.1.27](https://github.com/fundotinc/joyride/releases/tag/v0.1.27)
 - 2026-12-20 · [Souravdey777/notchling v0.0.4](https://github.com/Souravdey777/notchling/releases/tag/v0.0.4)
