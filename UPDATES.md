@@ -54,7 +54,7 @@ No new entries yet.
 - 2026-12-22 · [web-casa/divemakeup v0.7.12](https://github.com/web-casa/divemakeup/releases/tag/v0.7.12)
 - 2026-12-22 · [shreyvaughn/osmodive v0.7.0](https://github.com/shreyvaughn/osmodive/releases/tag/v0.7.0)
 - 2026-12-22 · [raihankhan-rk/glide v0.9.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.9.0)
-- 2026-12-22 · [icodehq/icode-dive v0.5.6](https://github.com/icodehq/icode-dive/releases/tag/v0.5.6)
+- 2026-12-22 · [icodehq/icode-dive v0.5.7](https://github.com/icodehq/icode-dive/releases/tag/v0.5.7)
 - 2026-12-22 · [elreco/opendive v1.11.6](https://github.com/elreco/opendive/releases/tag/v1.11.6)
 - 2026-12-22 · [colonelpanic8/freefall v0.15.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.15.0)
 - 2026-12-22 · [Sh1fuIs/urPal fast-v0.1.9](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.1.9)
