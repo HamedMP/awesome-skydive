@@ -51,7 +51,7 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-22 · [wr-web/openskydive v0.1.0](https://github.com/wr-web/openskydive/releases/tag/v0.1.0)
-- 2026-12-22 · [web-casa/divemakeup v0.7.12](https://github.com/web-casa/divemakeup/releases/tag/v0.7.12)
+- 2026-12-22 · [web-casa/divemakeup v0.7.13](https://github.com/web-casa/divemakeup/releases/tag/v0.7.13)
 - 2026-12-22 · [shreyvaughn/osmodive v0.7.0](https://github.com/shreyvaughn/osmodive/releases/tag/v0.7.0)
 - 2026-12-22 · [raihankhan-rk/glide v0.9.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.9.0)
 - 2026-12-22 · [icodehq/icode-dive v0.5.7](https://github.com/icodehq/icode-dive/releases/tag/v0.5.7)
