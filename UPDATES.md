@@ -60,7 +60,7 @@ No new entries yet.
 - 2026-12-22 · [Sh1fuIs/urPal fast-v0.1.9](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.1.9)
 - 2026-12-22 · [OttoOps/opendyv v0.43.2](https://github.com/OttoOps/opendyv/releases/tag/v0.43.2)
 - 2026-12-22 · [Nexting-ai/open-skydive v0.9.1](https://github.com/Nexting-ai/open-skydive/releases/tag/v0.9.1)
-- 2026-12-22 · [Mars-CRM-Agent/OpenSkydive v0.1.40](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.40)
+- 2026-12-22 · [Mars-CRM-Agent/OpenSkydive v0.1.41](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.41)
 - 2026-12-21 · [terencela/spacedive v0.5.9](https://github.com/terencela/spacedive/releases/tag/v0.5.9)
 - 2026-12-21 · [saadkamal/opensky v0.9.9](https://github.com/saadkamal/opensky/releases/tag/v0.9.9)
 - 2026-12-21 · [priyanshusta/ZEHEN v0.5.13](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.5.13)
