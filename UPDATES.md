@@ -76,6 +76,7 @@ No new entries yet.
 
 - 2026-12-23 · [web-casa/divemakeup v0.7.14](https://github.com/web-casa/divemakeup/releases/tag/v0.7.14)
 - 2026-12-23 · [ThinkFlowLab/openSkydive v0.3.0](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.0)
+- 2026-12-23 · [AlexanderDetkov/droid v0.12](https://github.com/AlexanderDetkov/droid/releases/tag/v0.12)
 - 2026-12-22 · [wr-web/openskydive v0.1.0](https://github.com/wr-web/openskydive/releases/tag/v0.1.0)
 - 2026-12-22 · [terencela/spacedive v0.5.10](https://github.com/terencela/spacedive/releases/tag/v0.5.10)
 - 2026-12-22 · [shreyvaughn/osmodive v0.7.0](https://github.com/shreyvaughn/osmodive/releases/tag/v0.7.0)
