@@ -12,6 +12,8 @@ No new entries yet.
 
 ## New projects
 
+- [gulucaptain/DexSkydive](https://github.com/gulucaptain/DexSkydive) · HTML · Apache-2.0 · Related project
+- [wxx7777/dex-skydive](https://github.com/wxx7777/dex-skydive) · Python · MIT · Related project
 - [portpowered/Wifedive](https://github.com/portpowered/Wifedive) · Rust · Apache-2.0 · Client or integration
 - [vicfei/Skydive](https://github.com/vicfei/Skydive) · Rust · MIT · Related project
 - [abhinv98/blink](https://github.com/abhinv98/blink) · HTML · MIT · Related project
@@ -77,14 +79,16 @@ No new entries yet.
 - 2026-12-23 · [web-casa/divemakeup v0.7.15](https://github.com/web-casa/divemakeup/releases/tag/v0.7.15)
 - 2026-12-23 · [saadkamal/opensky v0.9.11](https://github.com/saadkamal/opensky/releases/tag/v0.9.11)
 - 2026-12-23 · [qybaihe/skyphone v0.3.1](https://github.com/qybaihe/skyphone/releases/tag/v0.3.1)
-- 2026-12-23 · [icodehq/icode-dive v0.5.11](https://github.com/icodehq/icode-dive/releases/tag/v0.5.11)
+- 2026-12-23 · [icodehq/icode-dive v0.5.12](https://github.com/icodehq/icode-dive/releases/tag/v0.5.12)
+- 2026-12-23 · [huangciallo67-dotcom/freefall-windows v3.6.3](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.3)
 - 2026-12-23 · [elreco/opendive v1.11.10](https://github.com/elreco/opendive/releases/tag/v1.11.10)
-- 2026-12-23 · [colonelpanic8/freefall v0.16.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.16.0)
+- 2026-12-23 · [colonelpanic8/freefall v0.17.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.17.0)
 - 2026-12-23 · [Valen-Team/open-skydive v0.6.4](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.4)
 - 2026-12-23 · [ThinkFlowLab/openSkydive v0.3.0](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.0)
 - 2026-12-23 · [OttoOps/opendyv v0.45.0](https://github.com/OttoOps/opendyv/releases/tag/v0.45.0)
 - 2026-12-23 · [ManiraM-1/spacejump build-74](https://github.com/ManiraM-1/spacejump/releases/tag/build-74)
 - 2026-12-23 · [AlexanderDetkov/droid v0.12](https://github.com/AlexanderDetkov/droid/releases/tag/v0.12)
+- 2026-12-22 · [wxx7777/dex-skydive v0.1.0](https://github.com/wxx7777/dex-skydive/releases/tag/v0.1.0)
 - 2026-12-22 · [wr-web/openskydive v0.1.0](https://github.com/wr-web/openskydive/releases/tag/v0.1.0)
 - 2026-12-22 · [terencela/spacedive v0.5.10](https://github.com/terencela/spacedive/releases/tag/v0.5.10)
 - 2026-12-22 · [shreyvaughn/osmodive v0.7.0](https://github.com/shreyvaughn/osmodive/releases/tag/v0.7.0)
@@ -101,7 +105,6 @@ No new entries yet.
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
 - 2026-12-21 · [lymvista/DeskDive v0.4.2](https://github.com/lymvista/DeskDive/releases/tag/v0.4.2)
 - 2026-12-21 · [lose4578/skyduplex demos-v2](https://github.com/lose4578/skyduplex/releases/tag/demos-v2)
-- 2026-12-21 · [huangciallo67-dotcom/freefall-windows v3.6.2](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.2)
 - 2026-12-21 · [dhanushscience/PROJECT-OASIS v0.3.5](https://github.com/dhanushscience/PROJECT-OASIS/releases/tag/v0.3.5)
 - 2026-12-21 · [anycua/kalino v0.1.0](https://github.com/anycua/kalino/releases/tag/v0.1.0)
 - 2026-12-21 · [ReallyFloppyPenguin/UltraDive v0.8.0](https://github.com/ReallyFloppyPenguin/UltraDive/releases/tag/v0.8.0)
