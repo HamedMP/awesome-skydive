@@ -77,7 +77,7 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-23 · [web-casa/divemakeup v0.8.0](https://github.com/web-casa/divemakeup/releases/tag/v0.8.0)
-- 2026-12-23 · [saadkamal/opensky v0.9.11](https://github.com/saadkamal/opensky/releases/tag/v0.9.11)
+- 2026-12-23 · [saadkamal/opensky v0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12)
 - 2026-12-23 · [qybaihe/skyphone v0.3.1](https://github.com/qybaihe/skyphone/releases/tag/v0.3.1)
 - 2026-12-23 · [icodehq/icode-dive v0.5.12](https://github.com/icodehq/icode-dive/releases/tag/v0.5.12)
 - 2026-12-23 · [huangciallo67-dotcom/freefall-windows v3.6.3](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.3)
