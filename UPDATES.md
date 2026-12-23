@@ -74,8 +74,9 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-23 · [web-casa/divemakeup v0.7.14](https://github.com/web-casa/divemakeup/releases/tag/v0.7.14)
+- 2026-12-23 · [ThinkFlowLab/openSkydive v0.3.0](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.0)
 - 2026-12-22 · [wr-web/openskydive v0.1.0](https://github.com/wr-web/openskydive/releases/tag/v0.1.0)
-- 2026-12-22 · [web-casa/divemakeup v0.7.13](https://github.com/web-casa/divemakeup/releases/tag/v0.7.13)
 - 2026-12-22 · [terencela/spacedive v0.5.10](https://github.com/terencela/spacedive/releases/tag/v0.5.10)
 - 2026-12-22 · [shreyvaughn/osmodive v0.7.0](https://github.com/shreyvaughn/osmodive/releases/tag/v0.7.0)
 - 2026-12-22 · [saadkamal/opensky v0.9.10](https://github.com/saadkamal/opensky/releases/tag/v0.9.10)
@@ -87,7 +88,6 @@ No new entries yet.
 - 2026-12-22 · [icodehq/icode-dive v0.5.8](https://github.com/icodehq/icode-dive/releases/tag/v0.5.8)
 - 2026-12-22 · [elreco/opendive v1.11.9](https://github.com/elreco/opendive/releases/tag/v1.11.9)
 - 2026-12-22 · [colonelpanic8/freefall v0.15.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.15.0)
-- 2026-12-22 · [ThinkFlowLab/openSkydive v0.2.1](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.2.1)
 - 2026-12-22 · [Sh1fuIs/urPal fast-v0.2.0](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.2.0)
 - 2026-12-22 · [OttoOps/opendyv v0.44.0](https://github.com/OttoOps/opendyv/releases/tag/v0.44.0)
 - 2026-12-22 · [Nexting-ai/open-skydive v0.9.1](https://github.com/Nexting-ai/open-skydive/releases/tag/v0.9.1)
