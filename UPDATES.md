@@ -83,7 +83,7 @@ No new entries yet.
 - 2026-12-23 · [icodehq/icode-dive v0.5.12](https://github.com/icodehq/icode-dive/releases/tag/v0.5.12)
 - 2026-12-23 · [huangciallo67-dotcom/freefall-windows v3.6.3](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.3)
 - 2026-12-23 · [elreco/opendive v1.11.12](https://github.com/elreco/opendive/releases/tag/v1.11.12)
-- 2026-12-23 · [colonelpanic8/freefall v0.18.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.18.0)
+- 2026-12-23 · [colonelpanic8/freefall v0.18.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.18.1)
 - 2026-12-23 · [anycua/kalino v0.2.0](https://github.com/anycua/kalino/releases/tag/v0.2.0)
 - 2026-12-23 · [Valen-Team/open-skydive v0.6.4](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.4)
 - 2026-12-23 · [ThinkFlowLab/openSkydive v0.3.0](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.0)
