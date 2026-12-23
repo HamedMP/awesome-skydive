@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [portpowered/Wifedive](https://github.com/portpowered/Wifedive) · Rust · Apache-2.0 · Client or integration
 - [vicfei/Skydive](https://github.com/vicfei/Skydive) · Rust · MIT · Related project
 - [abhinv98/blink](https://github.com/abhinv98/blink) · HTML · MIT · Related project
 - [aezizhu/skydive-reverse-engineering](https://github.com/aezizhu/skydive-reverse-engineering) · C · MIT · Related project
@@ -84,7 +85,7 @@ No new entries yet.
 - 2026-12-22 · [kenveroworks/benson v0.5.14](https://github.com/kenveroworks/benson/releases/tag/v0.5.14)
 - 2026-12-22 · [isonlycoolie/starfall v0.1.9](https://github.com/isonlycoolie/starfall/releases/tag/v0.1.9)
 - 2026-12-22 · [icodehq/icode-dive v0.5.8](https://github.com/icodehq/icode-dive/releases/tag/v0.5.8)
-- 2026-12-22 · [elreco/opendive v1.11.8](https://github.com/elreco/opendive/releases/tag/v1.11.8)
+- 2026-12-22 · [elreco/opendive v1.11.9](https://github.com/elreco/opendive/releases/tag/v1.11.9)
 - 2026-12-22 · [colonelpanic8/freefall v0.15.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.15.0)
 - 2026-12-22 · [ThinkFlowLab/openSkydive v0.2.1](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.2.1)
 - 2026-12-22 · [Sh1fuIs/urPal fast-v0.2.0](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.2.0)
