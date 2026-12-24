@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [cyanseek/OpenSkydive-Windows](https://github.com/cyanseek/OpenSkydive-Windows) · C&#35; · MIT · Related project
 - [gulucaptain/DexSkydive](https://github.com/gulucaptain/DexSkydive) · HTML · Apache-2.0 · Related project
 - [wxx7777/dex-skydive](https://github.com/wxx7777/dex-skydive) · Python · MIT · Related project
 - [portpowered/Wifedive](https://github.com/portpowered/Wifedive) · Rust · Apache-2.0 · Client or integration
@@ -78,8 +79,9 @@ No new entries yet.
 
 - 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
 - 2026-12-24 · [portpowered/Wifedive v0.9.0](https://github.com/portpowered/Wifedive/releases/tag/v0.9.0)
+- 2026-12-24 · [cyanseek/OpenSkydive-Windows v0.9.1](https://github.com/cyanseek/OpenSkydive-Windows/releases/tag/v0.9.1)
 - 2026-12-24 · [ThinkFlowLab/openSkydive v0.3.1](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.1)
-- 2026-12-24 · [Mars-CRM-Agent/OpenSkydive v0.1.51](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.51)
+- 2026-12-24 · [Mars-CRM-Agent/OpenSkydive v0.1.52](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.52)
 - 2026-12-24 · [HosniBelfeki/actilo v0.1.2](https://github.com/HosniBelfeki/actilo/releases/tag/v0.1.2)
 - 2026-12-23 · [walidboulanouar/freefall v0.3.1](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.1)
 - 2026-12-23 · [saadkamal/opensky v0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12)
