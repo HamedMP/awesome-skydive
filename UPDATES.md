@@ -78,11 +78,11 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
-- 2026-12-24 · [saadkamal/opensky v0.9.13](https://github.com/saadkamal/opensky/releases/tag/v0.9.13)
+- 2026-12-24 · [saadkamal/opensky v0.9.14](https://github.com/saadkamal/opensky/releases/tag/v0.9.14)
 - 2026-12-24 · [portpowered/Wifedive v0.9.0](https://github.com/portpowered/Wifedive/releases/tag/v0.9.0)
 - 2026-12-24 · [kenveroworks/benson v0.9.0](https://github.com/kenveroworks/benson/releases/tag/v0.9.0)
 - 2026-12-24 · [icodehq/icode-dive v0.5.13](https://github.com/icodehq/icode-dive/releases/tag/v0.5.13)
-- 2026-12-24 · [elreco/opendive v1.11.13](https://github.com/elreco/opendive/releases/tag/v1.11.13)
+- 2026-12-24 · [elreco/opendive v1.11.14](https://github.com/elreco/opendive/releases/tag/v1.11.14)
 - 2026-12-24 · [cyanseek/OpenSkydive-Windows v0.12.0](https://github.com/cyanseek/OpenSkydive-Windows/releases/tag/v0.12.0)
 - 2026-12-24 · [Valen-Team/open-skydive v0.6.5](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.5)
 - 2026-12-24 · [ThinkFlowLab/openSkydive v0.3.1](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.1)
