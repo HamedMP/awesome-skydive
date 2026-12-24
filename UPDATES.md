@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [shivatmax/heymint](https://github.com/shivatmax/heymint) · Python · GPL-3.0 · Related project
 - [cyanseek/OpenSkydive-Windows](https://github.com/cyanseek/OpenSkydive-Windows) · C&#35; · MIT · Related project
 - [gulucaptain/DexSkydive](https://github.com/gulucaptain/DexSkydive) · HTML · Apache-2.0 · Related project
 - [wxx7777/dex-skydive](https://github.com/wxx7777/dex-skydive) · Python · MIT · Related project
@@ -78,6 +79,7 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
+- 2026-12-24 · [shivatmax/heymint v1.8.0](https://github.com/shivatmax/heymint/releases/tag/v1.8.0)
 - 2026-12-24 · [saadkamal/opensky v0.9.14](https://github.com/saadkamal/opensky/releases/tag/v0.9.14)
 - 2026-12-24 · [portpowered/Wifedive v0.9.0](https://github.com/portpowered/Wifedive/releases/tag/v0.9.0)
 - 2026-12-24 · [kenveroworks/benson v0.9.0](https://github.com/kenveroworks/benson/releases/tag/v0.9.0)
@@ -87,7 +89,7 @@ No new entries yet.
 - 2026-12-24 · [Valen-Team/open-skydive v0.6.5](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.5)
 - 2026-12-24 · [ThinkFlowLab/openSkydive v0.3.1](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.1)
 - 2026-12-24 · [Sh1fuIs/urPal fast-v0.4.0](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.4.0)
-- 2026-12-24 · [Mars-CRM-Agent/OpenSkydive v0.1.53](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.53)
+- 2026-12-24 · [Mars-CRM-Agent/OpenSkydive v0.1.54](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.54)
 - 2026-12-24 · [HosniBelfeki/actilo v0.1.2](https://github.com/HosniBelfeki/actilo/releases/tag/v0.1.2)
 - 2026-12-24 · [AryaBandhu/jiwa v0.9.5](https://github.com/AryaBandhu/jiwa/releases/tag/v0.9.5)
 - 2026-12-23 · [walidboulanouar/freefall v0.3.1](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.1)
