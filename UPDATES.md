@@ -79,7 +79,7 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
-- 2026-12-24 · [shivatmax/heymint v1.8.0](https://github.com/shivatmax/heymint/releases/tag/v1.8.0)
+- 2026-12-24 · [shivatmax/heymint v1.9.0](https://github.com/shivatmax/heymint/releases/tag/v1.9.0)
 - 2026-12-24 · [saadkamal/opensky v0.9.14](https://github.com/saadkamal/opensky/releases/tag/v0.9.14)
 - 2026-12-24 · [portpowered/Wifedive v0.9.0](https://github.com/portpowered/Wifedive/releases/tag/v0.9.0)
 - 2026-12-24 · [kenveroworks/benson v0.9.0](https://github.com/kenveroworks/benson/releases/tag/v0.9.0)
