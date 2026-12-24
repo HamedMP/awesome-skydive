@@ -76,11 +76,11 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
 - 2026-12-24 · [portpowered/Wifedive v0.9.0](https://github.com/portpowered/Wifedive/releases/tag/v0.9.0)
 - 2026-12-24 · [ThinkFlowLab/openSkydive v0.3.1](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.1)
-- 2026-12-24 · [Mars-CRM-Agent/OpenSkydive v0.1.50](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.50)
+- 2026-12-24 · [Mars-CRM-Agent/OpenSkydive v0.1.51](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.51)
 - 2026-12-24 · [HosniBelfeki/actilo v0.1.2](https://github.com/HosniBelfeki/actilo/releases/tag/v0.1.2)
-- 2026-12-23 · [web-casa/divemakeup v0.9.0](https://github.com/web-casa/divemakeup/releases/tag/v0.9.0)
 - 2026-12-23 · [walidboulanouar/freefall v0.3.1](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.1)
 - 2026-12-23 · [saadkamal/opensky v0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12)
 - 2026-12-23 · [qybaihe/skyphone v0.3.1](https://github.com/qybaihe/skyphone/releases/tag/v0.3.1)
