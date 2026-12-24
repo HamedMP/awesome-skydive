@@ -76,6 +76,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-24 · [HosniBelfeki/actilo v0.1.2](https://github.com/HosniBelfeki/actilo/releases/tag/v0.1.2)
 - 2026-12-23 · [web-casa/divemakeup v0.9.0](https://github.com/web-casa/divemakeup/releases/tag/v0.9.0)
 - 2026-12-23 · [walidboulanouar/freefall v0.3.1](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.1)
 - 2026-12-23 · [saadkamal/opensky v0.9.12](https://github.com/saadkamal/opensky/releases/tag/v0.9.12)
@@ -103,7 +104,6 @@ No new entries yet.
 - 2026-12-22 · [ppmpreetham/plonk v0.1.2](https://github.com/ppmpreetham/plonk/releases/tag/v0.1.2)
 - 2026-12-22 · [isonlycoolie/starfall v0.1.9](https://github.com/isonlycoolie/starfall/releases/tag/v0.1.9)
 - 2026-12-22 · [Nexting-ai/open-skydive v0.9.1](https://github.com/Nexting-ai/open-skydive/releases/tag/v0.9.1)
-- 2026-12-22 · [HosniBelfeki/actilo v0.1.1](https://github.com/HosniBelfeki/actilo/releases/tag/v0.1.1)
 - 2026-12-21 · [priyanshusta/ZEHEN v0.5.13](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.5.13)
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
 - 2026-12-21 · [lymvista/DeskDive v0.4.2](https://github.com/lymvista/DeskDive/releases/tag/v0.4.2)
