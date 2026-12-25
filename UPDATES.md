@@ -128,10 +128,10 @@ No new entries yet.
 
 - 2026-12-25 · [wawo-123/freedive v0.2.1](https://github.com/wawo-123/freedive/releases/tag/v0.2.1)
 - 2026-12-25 · [simplexai-labs/linger-skydive v0.3.1](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.1)
-- 2026-12-25 · [shivatmax/heymint v1.10.0](https://github.com/shivatmax/heymint/releases/tag/v1.10.0)
+- 2026-12-25 · [shivatmax/heymint v1.11.0](https://github.com/shivatmax/heymint/releases/tag/v1.11.0)
 - 2026-12-25 · [saadkamal/opensky v0.9.16](https://github.com/saadkamal/opensky/releases/tag/v0.9.16)
 - 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
-- 2026-12-25 · [manurueda/dardo v0.4.86](https://github.com/manurueda/dardo/releases/tag/v0.4.86)
+- 2026-12-25 · [manurueda/dardo v0.4.87](https://github.com/manurueda/dardo/releases/tag/v0.4.87)
 - 2026-12-25 · [lzx6133-cloud-all/dsh-skydive-win v3.1.11](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.1.11)
 - 2026-12-25 · [lymvista/DeskDive v0.5.1](https://github.com/lymvista/DeskDive/releases/tag/v0.5.1)
 - 2026-12-25 · [kenveroworks/benson v0.9.2](https://github.com/kenveroworks/benson/releases/tag/v0.9.2)
