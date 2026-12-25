@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [manurueda/dardo](https://github.com/manurueda/dardo) · Rust · MIT · Related project
 - [tony-sha/opendive](https://github.com/tony-sha/opendive) · TypeScript · MIT · Related project
 - [voyager67/freefall-windows](https://github.com/voyager67/freefall-windows) · Python · MIT · Related project
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) · HTML · MIT · Related project
@@ -127,20 +128,22 @@ No new entries yet.
 
 - 2026-12-25 · [wawo-123/freedive v0.2.1](https://github.com/wawo-123/freedive/releases/tag/v0.2.1)
 - 2026-12-25 · [simplexai-labs/linger-skydive v0.3.1](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.1)
-- 2026-12-25 · [shivatmax/heymint v1.9.2](https://github.com/shivatmax/heymint/releases/tag/v1.9.2)
-- 2026-12-25 · [saadkamal/opensky v0.9.15](https://github.com/saadkamal/opensky/releases/tag/v0.9.15)
+- 2026-12-25 · [shivatmax/heymint v1.10.0](https://github.com/shivatmax/heymint/releases/tag/v1.10.0)
+- 2026-12-25 · [saadkamal/opensky v0.9.16](https://github.com/saadkamal/opensky/releases/tag/v0.9.16)
 - 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
+- 2026-12-25 · [manurueda/dardo v0.4.85](https://github.com/manurueda/dardo/releases/tag/v0.4.85)
 - 2026-12-25 · [lzx6133-cloud-all/dsh-skydive-win v3.1.11](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.1.11)
 - 2026-12-25 · [lymvista/DeskDive v0.5.1](https://github.com/lymvista/DeskDive/releases/tag/v0.5.1)
 - 2026-12-25 · [kenveroworks/benson v0.9.2](https://github.com/kenveroworks/benson/releases/tag/v0.9.2)
+- 2026-12-25 · [icodehq/icode-dive v0.5.14](https://github.com/icodehq/icode-dive/releases/tag/v0.5.14)
 - 2026-12-25 · [huangciallo67-dotcom/freefall-windows v3.7.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.7.0)
 - 2026-12-25 · [eccstartup/desktop-ai v0.14.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.14.1)
 - 2026-12-25 · [chongyangzhang92-hub/codex-go v0.3.8-build.1103](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.8-build.1103)
 - 2026-12-25 · [anycua/kalino v0.2.1](https://github.com/anycua/kalino/releases/tag/v0.2.1)
 - 2026-12-25 · [Yusuf-Yonturk/skytux v0.2.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.2.0)
 - 2026-12-25 · [ThinkFlowLab/openSkydive v0.3.2](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.2)
-- 2026-12-25 · [Sh1fuIs/urPal fast-v0.4.2](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.4.2)
-- 2026-12-25 · [Mars-CRM-Agent/OpenSkydive v0.1.57](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.57)
+- 2026-12-25 · [Sh1fuIs/urPal fast-v0.5.0](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.5.0)
+- 2026-12-25 · [Mars-CRM-Agent/OpenSkydive v0.1.58](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.58)
 - 2026-12-25 · [GeekLuffy/ZeroDrag v1.4.1](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.4.1)
 - 2026-12-25 · [AlexanderDetkov/droid v0.13](https://github.com/AlexanderDetkov/droid/releases/tag/v0.13)
 - 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
@@ -149,7 +152,6 @@ No new entries yet.
 - 2026-12-24 · [lexmount/livestage v0.5.2](https://github.com/lexmount/livestage/releases/tag/v0.5.2)
 - 2026-12-24 · [krishbuilds01/skyglide v1.8.2](https://github.com/krishbuilds01/skyglide/releases/tag/v1.8.2)
 - 2026-12-24 · [joshdeanski/skyfall v0.2.3](https://github.com/joshdeanski/skyfall/releases/tag/v0.2.3)
-- 2026-12-24 · [icodehq/icode-dive v0.5.13](https://github.com/icodehq/icode-dive/releases/tag/v0.5.13)
 - 2026-12-24 · [hridaya423/perry v0.2.0](https://github.com/hridaya423/perry/releases/tag/v0.2.0)
 - 2026-12-24 · [elreco/opendive v1.11.14](https://github.com/elreco/opendive/releases/tag/v1.11.14)
 - 2026-12-24 · [cyanseek/OpenSkydive-Windows v0.12.0](https://github.com/cyanseek/OpenSkydive-Windows/releases/tag/v0.12.0)
