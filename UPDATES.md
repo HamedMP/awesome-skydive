@@ -125,6 +125,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-25 · [simplexai-labs/linger-skydive v0.3.0](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.0)
 - 2026-12-25 · [shivatmax/heymint v1.9.1](https://github.com/shivatmax/heymint/releases/tag/v1.9.1)
 - 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
 - 2026-12-25 · [kenveroworks/benson v0.9.2](https://github.com/kenveroworks/benson/releases/tag/v0.9.2)
@@ -134,7 +135,7 @@ No new entries yet.
 - 2026-12-25 · [anycua/kalino v0.2.1](https://github.com/anycua/kalino/releases/tag/v0.2.1)
 - 2026-12-25 · [ThinkFlowLab/openSkydive v0.3.2](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.2)
 - 2026-12-25 · [Sh1fuIs/urPal fast-v0.4.1](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.4.1)
-- 2026-12-25 · [Mars-CRM-Agent/OpenSkydive v0.1.56](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.56)
+- 2026-12-25 · [Mars-CRM-Agent/OpenSkydive v0.1.57](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.57)
 - 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
 - 2026-12-24 · [saadkamal/opensky v0.9.14](https://github.com/saadkamal/opensky/releases/tag/v0.9.14)
 - 2026-12-24 · [roomkit-live/roomkit-oskv v0.3.0](https://github.com/roomkit-live/roomkit-oskv/releases/tag/v0.3.0)
