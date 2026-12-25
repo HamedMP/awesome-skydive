@@ -124,8 +124,10 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
 - 2026-12-25 · [kenveroworks/benson v0.9.2](https://github.com/kenveroworks/benson/releases/tag/v0.9.2)
 - 2026-12-25 · [huangciallo67-dotcom/freefall-windows v3.7.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.7.0)
+- 2026-12-25 · [eccstartup/desktop-ai v0.14.0](https://github.com/eccstartup/desktop-ai/releases/tag/v0.14.0)
 - 2026-12-25 · [chongyangzhang92-hub/codex-go v0.3.8-build.1101](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.8-build.1101)
 - 2026-12-25 · [anycua/kalino v0.2.1](https://github.com/anycua/kalino/releases/tag/v0.2.1)
 - 2026-12-25 · [ThinkFlowLab/openSkydive v0.3.2](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.2)
@@ -142,7 +144,6 @@ No new entries yet.
 - 2026-12-24 · [icodehq/icode-dive v0.5.13](https://github.com/icodehq/icode-dive/releases/tag/v0.5.13)
 - 2026-12-24 · [hridaya423/perry v0.2.0](https://github.com/hridaya423/perry/releases/tag/v0.2.0)
 - 2026-12-24 · [elreco/opendive v1.11.14](https://github.com/elreco/opendive/releases/tag/v1.11.14)
-- 2026-12-24 · [eccstartup/desktop-ai v0.13.4](https://github.com/eccstartup/desktop-ai/releases/tag/v0.13.4)
 - 2026-12-24 · [cyanseek/OpenSkydive-Windows v0.12.0](https://github.com/cyanseek/OpenSkydive-Windows/releases/tag/v0.12.0)
 - 2026-12-24 · [YuyanYYt/AirCue v0.3.1](https://github.com/YuyanYYt/AirCue/releases/tag/v0.3.1)
 - 2026-12-24 · [Valen-Team/open-skydive v0.6.5](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.5)
@@ -150,7 +151,6 @@ No new entries yet.
 - 2026-12-24 · [AryaBandhu/jiwa v0.9.5](https://github.com/AryaBandhu/jiwa/releases/tag/v0.9.5)
 - 2026-12-23 · [wawo-123/freedive v0.2.0](https://github.com/wawo-123/freedive/releases/tag/v0.2.0)
 - 2026-12-23 · [walidboulanouar/freefall v0.3.1](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.1)
-- 2026-12-23 · [qybaihe/skyphone v0.3.1](https://github.com/qybaihe/skyphone/releases/tag/v0.3.1)
 - 2026-12-23 · [lzx6133-cloud-all/dsh-skydive-win v3.1.8](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.1.8)
 - 2026-12-23 · [lusknchars/free-dive v0.7.0](https://github.com/lusknchars/free-dive/releases/tag/v0.7.0)
 - 2026-12-23 · [fountainnnnn/FountainDive v0.5.2](https://github.com/fountainnnnn/FountainDive/releases/tag/v0.5.2)
