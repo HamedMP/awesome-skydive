@@ -131,7 +131,7 @@ No new entries yet.
 - 2026-12-25 · [saadkamal/opensky v0.9.15](https://github.com/saadkamal/opensky/releases/tag/v0.9.15)
 - 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
 - 2026-12-25 · [lzx6133-cloud-all/dsh-skydive-win v3.1.11](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.1.11)
-- 2026-12-25 · [lymvista/DeskDive v0.5.0](https://github.com/lymvista/DeskDive/releases/tag/v0.5.0)
+- 2026-12-25 · [lymvista/DeskDive v0.5.1](https://github.com/lymvista/DeskDive/releases/tag/v0.5.1)
 - 2026-12-25 · [kenveroworks/benson v0.9.2](https://github.com/kenveroworks/benson/releases/tag/v0.9.2)
 - 2026-12-25 · [huangciallo67-dotcom/freefall-windows v3.7.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.7.0)
 - 2026-12-25 · [eccstartup/desktop-ai v0.14.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.14.1)
