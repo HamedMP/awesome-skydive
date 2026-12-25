@@ -12,6 +12,20 @@ No new entries yet.
 
 ## New projects
 
+- [LumenJSN/Aris](https://github.com/LumenJSN/Aris) · Swift · Apache-2.0 · Related project
+- [lusknchars/free-dive](https://github.com/lusknchars/free-dive) · JavaScript · Apache-2.0 · Related project
+- [lzx6133-cloud-all/dsh-skydive-win](https://github.com/lzx6133-cloud-all/dsh-skydive-win) · JavaScript · MIT · Related project
+- [MrArun005/FriedLiver-Code](https://github.com/MrArun005/FriedLiver-Code) · TypeScript · MIT · Related project
+- [neel542/glide](https://github.com/neel542/glide) · Swift · MIT · Related project
+- [okyssta/opendive](https://github.com/okyssta/opendive) · Python · MIT · Related project
+- [Open-Dev-Society/OpenSkydive](https://github.com/Open-Dev-Society/OpenSkydive) · Swift · AGPL-3.0 · Related project
+- [ramgopal99/saydo](https://github.com/ramgopal99/saydo) · TypeScript · MIT · Related project
+- [ramitbuilds/OpenSkydive](https://github.com/ramitbuilds/OpenSkydive) · Python · MIT · Related project
+- [roomkit-live/roomkit-oskv](https://github.com/roomkit-live/roomkit-oskv) · Rust · MIT · Related project
+- [Siim/superdive](https://github.com/Siim/superdive) · Swift · MIT · Related project
+- [swimchicken777/Freefall-for-Windows-GPU-edition-](https://github.com/swimchicken777/Freefall-for-Windows-GPU-edition-) · Python · MIT · Related project
+- [Vansh-Sharmaa/voxclick](https://github.com/Vansh-Sharmaa/voxclick) · Python · MIT · Related project
+- [vipulgote1999/openskydive](https://github.com/vipulgote1999/openskydive) · Python · MIT · Related project
 - [00mn/my-skydive](https://github.com/00mn/my-skydive) · Python · MIT · Related project
 - [1510207073/skydive-bridge](https://github.com/1510207073/skydive-bridge) · Python · MIT · Related project
 - [Alezander9/OpenDive](https://github.com/Alezander9/OpenDive) · Go · MIT · Related project
@@ -111,6 +125,7 @@ No new entries yet.
 - 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
 - 2026-12-24 · [shivatmax/heymint v1.9.0](https://github.com/shivatmax/heymint/releases/tag/v1.9.0)
 - 2026-12-24 · [saadkamal/opensky v0.9.14](https://github.com/saadkamal/opensky/releases/tag/v0.9.14)
+- 2026-12-24 · [roomkit-live/roomkit-oskv v0.3.0](https://github.com/roomkit-live/roomkit-oskv/releases/tag/v0.3.0)
 - 2026-12-24 · [portpowered/Wifedive v0.9.0](https://github.com/portpowered/Wifedive/releases/tag/v0.9.0)
 - 2026-12-24 · [lexmount/livestage v0.5.2](https://github.com/lexmount/livestage/releases/tag/v0.5.2)
 - 2026-12-24 · [krishbuilds01/skyglide v1.8.2](https://github.com/krishbuilds01/skyglide/releases/tag/v1.8.2)
@@ -127,11 +142,14 @@ No new entries yet.
 - 2026-12-24 · [AryaBandhu/jiwa v0.9.5](https://github.com/AryaBandhu/jiwa/releases/tag/v0.9.5)
 - 2026-12-23 · [walidboulanouar/freefall v0.3.1](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.1)
 - 2026-12-23 · [qybaihe/skyphone v0.3.1](https://github.com/qybaihe/skyphone/releases/tag/v0.3.1)
+- 2026-12-23 · [lzx6133-cloud-all/dsh-skydive-win v3.1.8](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.1.8)
+- 2026-12-23 · [lusknchars/free-dive v0.7.0](https://github.com/lusknchars/free-dive/releases/tag/v0.7.0)
 - 2026-12-23 · [huangciallo67-dotcom/freefall-windows v3.6.3](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.6.3)
 - 2026-12-23 · [fountainnnnn/FountainDive v0.5.2](https://github.com/fountainnnnn/FountainDive/releases/tag/v0.5.2)
 - 2026-12-23 · [colonelpanic8/freefall v0.18.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.18.1)
 - 2026-12-23 · [anycua/kalino v0.2.0](https://github.com/anycua/kalino/releases/tag/v0.2.0)
 - 2026-12-23 · [Souravdey777/notchling v0.0.5](https://github.com/Souravdey777/notchling/releases/tag/v0.0.5)
+- 2026-12-23 · [Siim/superdive v0.3.0](https://github.com/Siim/superdive/releases/tag/v0.3.0)
 - 2026-12-23 · [OttoOps/opendyv v0.45.0](https://github.com/OttoOps/opendyv/releases/tag/v0.45.0)
 - 2026-12-23 · [ManiraM-1/spacejump build-74](https://github.com/ManiraM-1/spacejump/releases/tag/build-74)
 - 2026-12-23 · [GeekLuffy/ZeroDrag v1.4.0](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.4.0)
