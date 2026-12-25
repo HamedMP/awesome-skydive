@@ -126,12 +126,12 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-25 · [simplexai-labs/linger-skydive v0.3.0](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.0)
-- 2026-12-25 · [shivatmax/heymint v1.9.1](https://github.com/shivatmax/heymint/releases/tag/v1.9.1)
+- 2026-12-25 · [shivatmax/heymint v1.9.2](https://github.com/shivatmax/heymint/releases/tag/v1.9.2)
 - 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
 - 2026-12-25 · [kenveroworks/benson v0.9.2](https://github.com/kenveroworks/benson/releases/tag/v0.9.2)
 - 2026-12-25 · [huangciallo67-dotcom/freefall-windows v3.7.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.7.0)
 - 2026-12-25 · [eccstartup/desktop-ai v0.14.0](https://github.com/eccstartup/desktop-ai/releases/tag/v0.14.0)
-- 2026-12-25 · [chongyangzhang92-hub/codex-go v0.3.8-build.1101](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.8-build.1101)
+- 2026-12-25 · [chongyangzhang92-hub/codex-go v0.3.8-build.1102](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.8-build.1102)
 - 2026-12-25 · [anycua/kalino v0.2.1](https://github.com/anycua/kalino/releases/tag/v0.2.1)
 - 2026-12-25 · [ThinkFlowLab/openSkydive v0.3.2](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.2)
 - 2026-12-25 · [Sh1fuIs/urPal fast-v0.4.1](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.4.1)
