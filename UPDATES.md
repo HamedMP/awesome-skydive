@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [tony-sha/opendive](https://github.com/tony-sha/opendive) · TypeScript · MIT · Related project
 - [voyager67/freefall-windows](https://github.com/voyager67/freefall-windows) · Python · MIT · Related project
 - [waple0820/skydive-game-bench](https://github.com/waple0820/skydive-game-bench) · HTML · MIT · Related project
 - [wawo-123/freedive](https://github.com/wawo-123/freedive) · Python · AGPL-3.0 · Related project
@@ -124,6 +125,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-25 · [shivatmax/heymint v1.9.1](https://github.com/shivatmax/heymint/releases/tag/v1.9.1)
 - 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
 - 2026-12-25 · [kenveroworks/benson v0.9.2](https://github.com/kenveroworks/benson/releases/tag/v0.9.2)
 - 2026-12-25 · [huangciallo67-dotcom/freefall-windows v3.7.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.7.0)
@@ -134,7 +136,6 @@ No new entries yet.
 - 2026-12-25 · [Sh1fuIs/urPal fast-v0.4.1](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.4.1)
 - 2026-12-25 · [Mars-CRM-Agent/OpenSkydive v0.1.56](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.56)
 - 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
-- 2026-12-24 · [shivatmax/heymint v1.9.0](https://github.com/shivatmax/heymint/releases/tag/v1.9.0)
 - 2026-12-24 · [saadkamal/opensky v0.9.14](https://github.com/saadkamal/opensky/releases/tag/v0.9.14)
 - 2026-12-24 · [roomkit-live/roomkit-oskv v0.3.0](https://github.com/roomkit-live/roomkit-oskv/releases/tag/v0.3.0)
 - 2026-12-24 · [portpowered/Wifedive v0.9.0](https://github.com/portpowered/Wifedive/releases/tag/v0.9.0)
@@ -172,6 +173,7 @@ No new entries yet.
 - 2026-12-22 · [fursonek/wingmode v0.1.0](https://github.com/fursonek/wingmode/releases/tag/v0.1.0)
 - 2026-12-22 · [erusev/Dive v0.1.0](https://github.com/erusev/Dive/releases/tag/v0.1.0)
 - 2026-12-22 · [Nexting-ai/open-skydive v0.9.1](https://github.com/Nexting-ai/open-skydive/releases/tag/v0.9.1)
+- 2026-12-21 · [tony-sha/opendive v1.3.0](https://github.com/tony-sha/opendive/releases/tag/v1.3.0)
 - 2026-12-21 · [priyanshusta/ZEHEN v0.5.13](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.5.13)
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
 - 2026-12-21 · [lymvista/DeskDive v0.4.2](https://github.com/lymvista/DeskDive/releases/tag/v0.4.2)
