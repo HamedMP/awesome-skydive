@@ -127,18 +127,18 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-26 · [saadkamal/opensky v0.9.17](https://github.com/saadkamal/opensky/releases/tag/v0.9.17)
 - 2026-12-26 · [kenveroworks/benson v1.1.0](https://github.com/kenveroworks/benson/releases/tag/v1.1.0)
+- 2026-12-26 · [icodehq/icode-dive v0.5.15](https://github.com/icodehq/icode-dive/releases/tag/v0.5.15)
 - 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
 - 2026-12-26 · [Mars-CRM-Agent/OpenSkydive v0.1.60](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.60)
 - 2026-12-25 · [wawo-123/freedive v0.2.1](https://github.com/wawo-123/freedive/releases/tag/v0.2.1)
 - 2026-12-25 · [simplexai-labs/linger-skydive v0.3.1](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.1)
 - 2026-12-25 · [shivatmax/heymint v1.11.0](https://github.com/shivatmax/heymint/releases/tag/v1.11.0)
-- 2026-12-25 · [saadkamal/opensky v0.9.16](https://github.com/saadkamal/opensky/releases/tag/v0.9.16)
 - 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
 - 2026-12-25 · [manurueda/dardo v0.4.88](https://github.com/manurueda/dardo/releases/tag/v0.4.88)
 - 2026-12-25 · [lzx6133-cloud-all/dsh-skydive-win v3.1.11](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.1.11)
 - 2026-12-25 · [lymvista/DeskDive v0.5.1](https://github.com/lymvista/DeskDive/releases/tag/v0.5.1)
-- 2026-12-25 · [icodehq/icode-dive v0.5.14](https://github.com/icodehq/icode-dive/releases/tag/v0.5.14)
 - 2026-12-25 · [huangciallo67-dotcom/freefall-windows v3.7.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.7.0)
 - 2026-12-25 · [fursonek/wingmode v0.2.0](https://github.com/fursonek/wingmode/releases/tag/v0.2.0)
 - 2026-12-25 · [elreco/opendive v1.11.15](https://github.com/elreco/opendive/releases/tag/v1.11.15)
