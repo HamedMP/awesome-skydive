@@ -12,6 +12,17 @@ No new entries yet.
 
 ## New projects
 
+- [999000000/openarm_skydive](https://github.com/999000000/openarm_skydive) · Python · MIT · Related project
+- [basionwang-bot/mosen](https://github.com/basionwang-bot/mosen) · Kotlin · Apache-2.0 · Related project
+- [DollarAkshay/Windows-Skydive](https://github.com/DollarAkshay/Windows-Skydive) · Rust · MIT · Related project
+- [hackoilll000/TRB-FLOW](https://github.com/hackoilll000/TRB-FLOW) · Kotlin · MIT · Related project
+- [jamesstringer90/appsandbox](https://github.com/jamesstringer90/appsandbox) · C · MIT · Related project
+- [Jihoo125/skydive](https://github.com/Jihoo125/skydive) · Rust · MIT · Related project
+- [plazatm/skydive-jarvis-voice](https://github.com/plazatm/skydive-jarvis-voice) · Swift · MIT · Related project
+- [Projectmonetspace/Jester](https://github.com/Projectmonetspace/Jester) · Python · Apache-2.0 · Related project
+- [ribeck18/omadive](https://github.com/ribeck18/omadive) · Go · Apache-2.0 · Related project
+- [samvidh75/Skyfall](https://github.com/samvidh75/Skyfall) · Python · MIT · Related project
+- [StopBanning/wilco](https://github.com/StopBanning/wilco) · Rust · MIT · Related project
 - [FangKuaiAAA/DSDiveX](https://github.com/FangKuaiAAA/DSDiveX) · JavaScript · GPL-3.0 · Related project
 - [ManojDevarajulu/PocketAgent](https://github.com/ManojDevarajulu/PocketAgent) · Kotlin · AGPL-3.0 · Related project
 - [dafaaifiando/skydive-fold](https://github.com/dafaaifiando/skydive-fold) · Kotlin · MIT · Related project
@@ -130,6 +141,7 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-26 · [wr-web/openskydive v0.1.2](https://github.com/wr-web/openskydive/releases/tag/v0.1.2)
+- 2026-12-26 · [web-casa/divemakeup v0.10.0](https://github.com/web-casa/divemakeup/releases/tag/v0.10.0)
 - 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
 - 2026-12-26 · [walidboulanouar/freefall v0.3.2](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2)
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
@@ -145,6 +157,7 @@ No new entries yet.
 - 2026-12-26 · [YuyanYYt/AirCue v0.3.3](https://github.com/YuyanYYt/AirCue/releases/tag/v0.3.3)
 - 2026-12-26 · [Yusuf-Yonturk/skytux v0.3.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.3.0)
 - 2026-12-26 · [ThinkFlowLab/openSkydive v0.3.3](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.3)
+- 2026-12-26 · [StopBanning/wilco v0.2.3](https://github.com/StopBanning/wilco/releases/tag/v0.2.3)
 - 2026-12-26 · [Sh1fuIs/urPal fast-v0.5.1](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.5.1)
 - 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
 - 2026-12-26 · [Mars-CRM-Agent/OpenSkydive v0.1.60](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.60)
@@ -158,18 +171,22 @@ No new entries yet.
 - 2026-12-25 · [fursonek/wingmode v0.2.0](https://github.com/fursonek/wingmode/releases/tag/v0.2.0)
 - 2026-12-25 · [elreco/opendive v1.11.15](https://github.com/elreco/opendive/releases/tag/v1.11.15)
 - 2026-12-25 · [anycua/kalino v0.2.1](https://github.com/anycua/kalino/releases/tag/v0.2.1)
+- 2026-12-25 · [Projectmonetspace/Jester v0.7.1](https://github.com/Projectmonetspace/Jester/releases/tag/v0.7.1)
+- 2026-12-25 · [Jihoo125/skydive v0.8.2](https://github.com/Jihoo125/skydive/releases/tag/v0.8.2)
 - 2026-12-25 · [AlexanderDetkov/droid v0.13](https://github.com/AlexanderDetkov/droid/releases/tag/v0.13)
-- 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
 - 2026-12-24 · [roomkit-live/roomkit-oskv v0.3.0](https://github.com/roomkit-live/roomkit-oskv/releases/tag/v0.3.0)
+- 2026-12-24 · [ribeck18/omadive v0.3.1](https://github.com/ribeck18/omadive/releases/tag/v0.3.1)
 - 2026-12-24 · [portpowered/Wifedive v0.9.0](https://github.com/portpowered/Wifedive/releases/tag/v0.9.0)
 - 2026-12-24 · [lexmount/livestage v0.5.2](https://github.com/lexmount/livestage/releases/tag/v0.5.2)
 - 2026-12-24 · [krishbuilds01/skyglide v1.8.2](https://github.com/krishbuilds01/skyglide/releases/tag/v1.8.2)
 - 2026-12-24 · [joshdeanski/skyfall v0.2.3](https://github.com/joshdeanski/skyfall/releases/tag/v0.2.3)
 - 2026-12-24 · [hridaya423/perry v0.2.0](https://github.com/hridaya423/perry/releases/tag/v0.2.0)
+- 2026-12-24 · [hackoilll000/TRB-FLOW V1.0.0](https://github.com/hackoilll000/TRB-FLOW/releases/tag/V1.0.0)
 - 2026-12-24 · [cyanseek/OpenSkydive-Windows v0.12.0](https://github.com/cyanseek/OpenSkydive-Windows/releases/tag/v0.12.0)
 - 2026-12-24 · [Valen-Team/open-skydive v0.6.5](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.5)
 - 2026-12-24 · [ManojDevarajulu/PocketAgent v0.3.0](https://github.com/ManojDevarajulu/PocketAgent/releases/tag/v0.3.0)
 - 2026-12-24 · [AryaBandhu/jiwa v0.9.5](https://github.com/AryaBandhu/jiwa/releases/tag/v0.9.5)
+- 2026-12-23 · [samvidh75/Skyfall v1.0.1](https://github.com/samvidh75/Skyfall/releases/tag/v1.0.1)
 - 2026-12-23 · [lusknchars/free-dive v0.7.0](https://github.com/lusknchars/free-dive/releases/tag/v0.7.0)
 - 2026-12-23 · [fountainnnnn/FountainDive v0.5.2](https://github.com/fountainnnnn/FountainDive/releases/tag/v0.5.2)
 - 2026-12-23 · [colonelpanic8/freefall v0.18.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.18.1)
@@ -184,6 +201,7 @@ No new entries yet.
 - 2026-12-22 · [isonlycoolie/starfall v0.1.9](https://github.com/isonlycoolie/starfall/releases/tag/v0.1.9)
 - 2026-12-22 · [erusev/Dive v0.1.0](https://github.com/erusev/Dive/releases/tag/v0.1.0)
 - 2026-12-22 · [Nexting-ai/open-skydive v0.9.1](https://github.com/Nexting-ai/open-skydive/releases/tag/v0.9.1)
+- 2026-12-22 · [DollarAkshay/Windows-Skydive v0.2.3](https://github.com/DollarAkshay/Windows-Skydive/releases/tag/v0.2.3)
 - 2026-12-21 · [tony-sha/opendive v1.3.0](https://github.com/tony-sha/opendive/releases/tag/v1.3.0)
 - 2026-12-21 · [priyanshusta/ZEHEN v0.5.13](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.5.13)
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
@@ -192,4 +210,5 @@ No new entries yet.
 - 2026-12-21 · [ReallyFloppyPenguin/UltraDive v0.8.0](https://github.com/ReallyFloppyPenguin/UltraDive/releases/tag/v0.8.0)
 - 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
+- 2026-12-20 · [jamesstringer90/appsandbox v0.1.19](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.19)
 - 2026-12-20 · [fundotinc/joyride v0.1.27](https://github.com/fundotinc/joyride/releases/tag/v0.1.27)
