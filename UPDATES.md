@@ -127,6 +127,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
 - 2026-12-26 · [saadkamal/opensky v0.9.17](https://github.com/saadkamal/opensky/releases/tag/v0.9.17)
 - 2026-12-26 · [kenveroworks/benson v1.1.0](https://github.com/kenveroworks/benson/releases/tag/v1.1.0)
 - 2026-12-26 · [icodehq/icode-dive v0.5.15](https://github.com/icodehq/icode-dive/releases/tag/v0.5.15)
@@ -134,7 +135,6 @@ No new entries yet.
 - 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
 - 2026-12-26 · [Mars-CRM-Agent/OpenSkydive v0.1.60](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.60)
 - 2026-12-26 · [ManiraM-1/spacejump build-139](https://github.com/ManiraM-1/spacejump/releases/tag/build-139)
-- 2026-12-25 · [wawo-123/freedive v0.2.1](https://github.com/wawo-123/freedive/releases/tag/v0.2.1)
 - 2026-12-25 · [simplexai-labs/linger-skydive v0.3.1](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.1)
 - 2026-12-25 · [shivatmax/heymint v1.11.0](https://github.com/shivatmax/heymint/releases/tag/v1.11.0)
 - 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
