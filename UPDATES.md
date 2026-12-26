@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [akhileshchandaluri/Tara](https://github.com/akhileshchandaluri/Tara) · Kotlin · Apache-2.0 · Related project
 - [999000000/openarm_skydive](https://github.com/999000000/openarm_skydive) · Python · MIT · Related project
 - [basionwang-bot/mosen](https://github.com/basionwang-bot/mosen) · Kotlin · Apache-2.0 · Related project
 - [DollarAkshay/Windows-Skydive](https://github.com/DollarAkshay/Windows-Skydive) · Rust · MIT · Related project
@@ -145,7 +146,7 @@ No new entries yet.
 - 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
 - 2026-12-26 · [walidboulanouar/freefall v0.3.2](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2)
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
-- 2026-12-26 · [shivatmax/hey-mint v1.13.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.13.0)
+- 2026-12-26 · [shivatmax/hey-mint v1.13.1](https://github.com/shivatmax/hey-mint/releases/tag/v1.13.1)
 - 2026-12-26 · [saadkamal/opensky v0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18)
 - 2026-12-26 · [raihankhan-rk/glide v0.10.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.10.0)
 - 2026-12-26 · [manurueda/dardo v0.5.1](https://github.com/manurueda/dardo/releases/tag/v0.5.1)
@@ -154,7 +155,7 @@ No new entries yet.
 - 2026-12-26 · [kenveroworks/benson v1.1.1](https://github.com/kenveroworks/benson/releases/tag/v1.1.1)
 - 2026-12-26 · [icodehq/icode-dive v0.5.16](https://github.com/icodehq/icode-dive/releases/tag/v0.5.16)
 - 2026-12-26 · [fivetaku/bungee v0.1.1](https://github.com/fivetaku/bungee/releases/tag/v0.1.1)
-- 2026-12-26 · [elreco/opendive v1.11.16](https://github.com/elreco/opendive/releases/tag/v1.11.16)
+- 2026-12-26 · [elreco/opendive v1.11.17](https://github.com/elreco/opendive/releases/tag/v1.11.17)
 - 2026-12-26 · [eccstartup/desktop-ai v0.15.0](https://github.com/eccstartup/desktop-ai/releases/tag/v0.15.0)
 - 2026-12-26 · [chongyangzhang92-hub/codex-go v0.3.8-build.1108](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.8-build.1108)
 - 2026-12-26 · [YuyanYYt/AirCue v0.3.3](https://github.com/YuyanYYt/AirCue/releases/tag/v0.3.3)
@@ -174,6 +175,7 @@ No new entries yet.
 - 2026-12-25 · [huangciallo67-dotcom/freefall-windows v3.7.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.7.0)
 - 2026-12-25 · [fursonek/wingmode v0.2.0](https://github.com/fursonek/wingmode/releases/tag/v0.2.0)
 - 2026-12-25 · [anycua/kalino v0.2.1](https://github.com/anycua/kalino/releases/tag/v0.2.1)
+- 2026-12-25 · [akhileshchandaluri/Tara v0.10.7](https://github.com/akhileshchandaluri/Tara/releases/tag/v0.10.7)
 - 2026-12-25 · [Projectmonetspace/Jester v0.7.1](https://github.com/Projectmonetspace/Jester/releases/tag/v0.7.1)
 - 2026-12-25 · [Jihoo125/skydive v0.8.2](https://github.com/Jihoo125/skydive/releases/tag/v0.8.2)
 - 2026-12-25 · [AlexanderDetkov/droid v0.13](https://github.com/AlexanderDetkov/droid/releases/tag/v0.13)
