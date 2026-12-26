@@ -12,6 +12,8 @@ No new entries yet.
 
 ## New projects
 
+- [FangKuaiAAA/DSDiveX](https://github.com/FangKuaiAAA/DSDiveX) · JavaScript · GPL-3.0 · Related project
+- [ManojDevarajulu/PocketAgent](https://github.com/ManojDevarajulu/PocketAgent) · Kotlin · AGPL-3.0 · Related project
 - [dafaaifiando/skydive-fold](https://github.com/dafaaifiando/skydive-fold) · Kotlin · MIT · Related project
 - [manurueda/dardo](https://github.com/manurueda/dardo) · Rust · MIT · Related project
 - [tony-sha/opendive](https://github.com/tony-sha/opendive) · TypeScript · MIT · Related project
@@ -131,8 +133,9 @@ No new entries yet.
 - 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
 - 2026-12-26 · [walidboulanouar/freefall v0.3.2](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2)
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
+- 2026-12-26 · [shivatmax/hey-mint v1.12.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.12.0)
 - 2026-12-26 · [saadkamal/opensky v0.9.17](https://github.com/saadkamal/opensky/releases/tag/v0.9.17)
-- 2026-12-26 · [manurueda/dardo v0.4.89](https://github.com/manurueda/dardo/releases/tag/v0.4.89)
+- 2026-12-26 · [manurueda/dardo v0.5.0](https://github.com/manurueda/dardo/releases/tag/v0.5.0)
 - 2026-12-26 · [lzx6133-cloud-all/dsh-skydive-win v3.5.4](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.5.4)
 - 2026-12-26 · [kenveroworks/benson v1.1.1](https://github.com/kenveroworks/benson/releases/tag/v1.1.1)
 - 2026-12-26 · [icodehq/icode-dive v0.5.16](https://github.com/icodehq/icode-dive/releases/tag/v0.5.16)
@@ -145,6 +148,8 @@ No new entries yet.
 - 2026-12-26 · [Mars-CRM-Agent/OpenSkydive v0.1.60](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.60)
 - 2026-12-26 · [ManiraM-1/spacejump build-139](https://github.com/ManiraM-1/spacejump/releases/tag/build-139)
 - 2026-12-26 · [HosniBelfeki/actilo v0.2.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.2.0)
+- 2026-12-26 · [GeekLuffy/ZeroDrag v1.5.0](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.5.0)
+- 2026-12-26 · [FangKuaiAAA/DSDiveX 0.3.0](https://github.com/FangKuaiAAA/DSDiveX/releases/tag/0.3.0)
 - 2026-12-25 · [simplexai-labs/linger-skydive v0.3.1](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.1)
 - 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
 - 2026-12-25 · [lymvista/DeskDive v0.5.1](https://github.com/lymvista/DeskDive/releases/tag/v0.5.1)
@@ -153,7 +158,6 @@ No new entries yet.
 - 2026-12-25 · [elreco/opendive v1.11.15](https://github.com/elreco/opendive/releases/tag/v1.11.15)
 - 2026-12-25 · [anycua/kalino v0.2.1](https://github.com/anycua/kalino/releases/tag/v0.2.1)
 - 2026-12-25 · [ThinkFlowLab/openSkydive v0.3.2](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.2)
-- 2026-12-25 · [GeekLuffy/ZeroDrag v1.4.1](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.4.1)
 - 2026-12-25 · [AlexanderDetkov/droid v0.13](https://github.com/AlexanderDetkov/droid/releases/tag/v0.13)
 - 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
 - 2026-12-24 · [roomkit-live/roomkit-oskv v0.3.0](https://github.com/roomkit-live/roomkit-oskv/releases/tag/v0.3.0)
@@ -164,6 +168,7 @@ No new entries yet.
 - 2026-12-24 · [hridaya423/perry v0.2.0](https://github.com/hridaya423/perry/releases/tag/v0.2.0)
 - 2026-12-24 · [cyanseek/OpenSkydive-Windows v0.12.0](https://github.com/cyanseek/OpenSkydive-Windows/releases/tag/v0.12.0)
 - 2026-12-24 · [Valen-Team/open-skydive v0.6.5](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.5)
+- 2026-12-24 · [ManojDevarajulu/PocketAgent v0.3.0](https://github.com/ManojDevarajulu/PocketAgent/releases/tag/v0.3.0)
 - 2026-12-24 · [AryaBandhu/jiwa v0.9.5](https://github.com/AryaBandhu/jiwa/releases/tag/v0.9.5)
 - 2026-12-23 · [lusknchars/free-dive v0.7.0](https://github.com/lusknchars/free-dive/releases/tag/v0.7.0)
 - 2026-12-23 · [fountainnnnn/FountainDive v0.5.2](https://github.com/fountainnnnn/FountainDive/releases/tag/v0.5.2)
