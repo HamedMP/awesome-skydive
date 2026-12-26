@@ -126,6 +126,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
 - 2026-12-25 · [wawo-123/freedive v0.2.1](https://github.com/wawo-123/freedive/releases/tag/v0.2.1)
 - 2026-12-25 · [simplexai-labs/linger-skydive v0.3.1](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.1)
 - 2026-12-25 · [shivatmax/heymint v1.11.0](https://github.com/shivatmax/heymint/releases/tag/v1.11.0)
@@ -183,7 +184,6 @@ No new entries yet.
 - 2026-12-21 · [lose4578/skyduplex demos-v2](https://github.com/lose4578/skyduplex/releases/tag/demos-v2)
 - 2026-12-21 · [dhanushscience/PROJECT-OASIS v0.3.5](https://github.com/dhanushscience/PROJECT-OASIS/releases/tag/v0.3.5)
 - 2026-12-21 · [ReallyFloppyPenguin/UltraDive v0.8.0](https://github.com/ReallyFloppyPenguin/UltraDive/releases/tag/v0.8.0)
-- 2026-12-21 · [Nanodiveapp/nanodive v0.1.6](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.6)
 - 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
 - 2026-12-20 · [fundotinc/joyride v0.1.27](https://github.com/fundotinc/joyride/releases/tag/v0.1.27)
