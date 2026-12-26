@@ -165,6 +165,7 @@ No new entries yet.
 - 2026-12-26 · [HosniBelfeki/actilo v0.2.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.2.0)
 - 2026-12-26 · [GeekLuffy/ZeroDrag v1.5.0](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.5.0)
 - 2026-12-26 · [FangKuaiAAA/DSDiveX 0.3.0](https://github.com/FangKuaiAAA/DSDiveX/releases/tag/0.3.0)
+- 2026-12-26 · [EschatiaLabs/localdive v0.3.0](https://github.com/EschatiaLabs/localdive/releases/tag/v0.3.0)
 - 2026-12-25 · [simplexai-labs/linger-skydive v0.3.1](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.1)
 - 2026-12-25 · [qybaihe/skyphone v0.3.2](https://github.com/qybaihe/skyphone/releases/tag/v0.3.2)
 - 2026-12-25 · [huangciallo67-dotcom/freefall-windows v3.7.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.7.0)
