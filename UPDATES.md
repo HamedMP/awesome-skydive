@@ -130,7 +130,7 @@ No new entries yet.
 - 2026-12-26 · [wr-web/openskydive v0.1.2](https://github.com/wr-web/openskydive/releases/tag/v0.1.2)
 - 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
 - 2026-12-26 · [saadkamal/opensky v0.9.17](https://github.com/saadkamal/opensky/releases/tag/v0.9.17)
-- 2026-12-26 · [kenveroworks/benson v1.1.0](https://github.com/kenveroworks/benson/releases/tag/v1.1.0)
+- 2026-12-26 · [kenveroworks/benson v1.1.1](https://github.com/kenveroworks/benson/releases/tag/v1.1.1)
 - 2026-12-26 · [icodehq/icode-dive v0.5.15](https://github.com/icodehq/icode-dive/releases/tag/v0.5.15)
 - 2026-12-26 · [Sh1fuIs/urPal fast-v0.5.1](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.5.1)
 - 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
