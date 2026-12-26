@@ -127,6 +127,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-26 · [wr-web/openskydive v0.1.2](https://github.com/wr-web/openskydive/releases/tag/v0.1.2)
 - 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
 - 2026-12-26 · [saadkamal/opensky v0.9.17](https://github.com/saadkamal/opensky/releases/tag/v0.9.17)
 - 2026-12-26 · [kenveroworks/benson v1.1.0](https://github.com/kenveroworks/benson/releases/tag/v1.1.0)
@@ -171,7 +172,6 @@ No new entries yet.
 - 2026-12-23 · [Siim/superdive v0.3.0](https://github.com/Siim/superdive/releases/tag/v0.3.0)
 - 2026-12-23 · [OttoOps/opendyv v0.45.0](https://github.com/OttoOps/opendyv/releases/tag/v0.45.0)
 - 2026-12-22 · [wxx7777/dex-skydive v0.1.0](https://github.com/wxx7777/dex-skydive/releases/tag/v0.1.0)
-- 2026-12-22 · [wr-web/openskydive v0.1.0](https://github.com/wr-web/openskydive/releases/tag/v0.1.0)
 - 2026-12-22 · [terencela/spacedive v0.5.10](https://github.com/terencela/spacedive/releases/tag/v0.5.10)
 - 2026-12-22 · [shreyvaughn/osmodive v0.7.0](https://github.com/shreyvaughn/osmodive/releases/tag/v0.7.0)
 - 2026-12-22 · [raihankhan-rk/glide v0.9.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.9.0)
