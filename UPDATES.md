@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [dafaaifiando/skydive-fold](https://github.com/dafaaifiando/skydive-fold) · Kotlin · MIT · Related project
 - [manurueda/dardo](https://github.com/manurueda/dardo) · Rust · MIT · Related project
 - [tony-sha/opendive](https://github.com/tony-sha/opendive) · TypeScript · MIT · Related project
 - [voyager67/freefall-windows](https://github.com/voyager67/freefall-windows) · Python · MIT · Related project
@@ -126,7 +127,9 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-26 · [kenveroworks/benson v1.1.0](https://github.com/kenveroworks/benson/releases/tag/v1.1.0)
 - 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
+- 2026-12-26 · [Mars-CRM-Agent/OpenSkydive v0.1.60](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.60)
 - 2026-12-25 · [wawo-123/freedive v0.2.1](https://github.com/wawo-123/freedive/releases/tag/v0.2.1)
 - 2026-12-25 · [simplexai-labs/linger-skydive v0.3.1](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.1)
 - 2026-12-25 · [shivatmax/heymint v1.11.0](https://github.com/shivatmax/heymint/releases/tag/v1.11.0)
@@ -135,7 +138,6 @@ No new entries yet.
 - 2026-12-25 · [manurueda/dardo v0.4.88](https://github.com/manurueda/dardo/releases/tag/v0.4.88)
 - 2026-12-25 · [lzx6133-cloud-all/dsh-skydive-win v3.1.11](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.1.11)
 - 2026-12-25 · [lymvista/DeskDive v0.5.1](https://github.com/lymvista/DeskDive/releases/tag/v0.5.1)
-- 2026-12-25 · [kenveroworks/benson v0.9.2](https://github.com/kenveroworks/benson/releases/tag/v0.9.2)
 - 2026-12-25 · [icodehq/icode-dive v0.5.14](https://github.com/icodehq/icode-dive/releases/tag/v0.5.14)
 - 2026-12-25 · [huangciallo67-dotcom/freefall-windows v3.7.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.7.0)
 - 2026-12-25 · [fursonek/wingmode v0.2.0](https://github.com/fursonek/wingmode/releases/tag/v0.2.0)
@@ -146,7 +148,6 @@ No new entries yet.
 - 2026-12-25 · [Yusuf-Yonturk/skytux v0.2.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.2.0)
 - 2026-12-25 · [ThinkFlowLab/openSkydive v0.3.2](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.2)
 - 2026-12-25 · [Sh1fuIs/urPal fast-v0.5.0](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.5.0)
-- 2026-12-25 · [Mars-CRM-Agent/OpenSkydive v0.1.59](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.59)
 - 2026-12-25 · [GeekLuffy/ZeroDrag v1.4.1](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.4.1)
 - 2026-12-25 · [AlexanderDetkov/droid v0.13](https://github.com/AlexanderDetkov/droid/releases/tag/v0.13)
 - 2026-12-24 · [web-casa/divemakeup v0.9.1](https://github.com/web-casa/divemakeup/releases/tag/v0.9.1)
