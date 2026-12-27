@@ -2,7 +2,7 @@
 
 [Home](README.md) · [Use cases](USE-CASES.md) · [Review method](SOURCES.md)
 
-20 December 2026 snapshot. Stars are cumulative. Open issues include questions and requests. A blank credit means we could not confirm an X account.
+20 December 2026 snapshot, with Kalino checked on 21 December 2026. Stars are cumulative. Open issues include questions and requests. A blank credit means we could not confirm an X account.
 
 ## Alternatives
 
@@ -53,6 +53,7 @@
 | [jaywyawhare/ScubaDive](https://github.com/jaywyawhare/ScubaDive) · [@jaywyawhare](https://x.com/jaywyawhare) | Rust · Apache-2.0 | 5 | [0](https://github.com/jaywyawhare/ScubaDive/issues) | Uses an existing Claude Code or Codex setup. Distinct from HamedMP/scubadive. | The author reports Linux testing, little macOS testing and no Windows testing. |
 | [HamedMP/scubadive](https://github.com/HamedMP/scubadive) · [@scubadive_dev](https://x.com/scubadive_dev) | Swift + Rust · Apache-2.0 | 2 | [0](https://github.com/HamedMP/scubadive/issues) | Use an iPhone as a wireless microphone for the Mac alpha. The native companion can control newer Mac builds. | Hamed’s project. Mac control requires Mac build 17+ and iPhone build 14+. The alpha.6 Mac download is build 16. |
 | [raihankhan-rk/glide](https://github.com/raihankhan-rk/glide) · [@raihankhan_rk](https://x.com/raihankhan_rk) | Python + Swift · MIT | 1 | [0](https://github.com/raihankhan-rk/glide/issues) | Marks the next click. | Mac preview, M1+. |
+| [anycua/kalino](https://github.com/anycua/kalino) | Python + Swift · Apache-2.0 | 1 | [0](https://github.com/anycua/kalino/issues) | Give spoken instructions and correct them as the agent works across desktop apps. | Linux requires X11. Windows is a source preview. |
 
 ## Specialized tools
 
