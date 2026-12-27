@@ -154,7 +154,7 @@ No new entries yet.
 - 2026-12-27 · [huangciallo67-dotcom/freefall-windows v3.8.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.8.0)
 - 2026-12-27 · [gvbytes/BlueSki windows-v1.1.0](https://github.com/gvbytes/BlueSki/releases/tag/windows-v1.1.0)
 - 2026-12-27 · [fundotinc/joyride v0.1.28](https://github.com/fundotinc/joyride/releases/tag/v0.1.28)
-- 2026-12-27 · [elreco/opendive v1.11.23](https://github.com/elreco/opendive/releases/tag/v1.11.23)
+- 2026-12-27 · [elreco/opendive v1.11.24](https://github.com/elreco/opendive/releases/tag/v1.11.24)
 - 2026-12-27 · [eccstartup/desktop-ai v0.15.6](https://github.com/eccstartup/desktop-ai/releases/tag/v0.15.6)
 - 2026-12-27 · [colonelpanic8/freefall v0.19.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.19.0)
 - 2026-12-27 · [chongyangzhang92-hub/codex-go v0.3.8-build.1109](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.8-build.1109)
