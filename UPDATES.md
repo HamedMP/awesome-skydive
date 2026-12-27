@@ -141,12 +141,13 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-27 · [wr-web/openskydive v0.1.3](https://github.com/wr-web/openskydive/releases/tag/v0.1.3)
 - 2026-12-27 · [manurueda/dardo v0.5.3](https://github.com/manurueda/dardo/releases/tag/v0.5.3)
 - 2026-12-27 · [elreco/opendive v1.11.19](https://github.com/elreco/opendive/releases/tag/v1.11.19)
+- 2026-12-27 · [colonelpanic8/freefall v0.19.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.19.0)
 - 2026-12-27 · [StopBanning/wilco v0.4.0](https://github.com/StopBanning/wilco/releases/tag/v0.4.0)
-- 2026-12-27 · [Mars-CRM-Agent/OpenSkydive v0.1.61](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.61)
+- 2026-12-27 · [Mars-CRM-Agent/OpenSkydive v0.1.62](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.62)
 - 2026-12-27 · [Jihoo125/skydive v0.8.3](https://github.com/Jihoo125/skydive/releases/tag/v0.8.3)
-- 2026-12-26 · [wr-web/openskydive v0.1.2](https://github.com/wr-web/openskydive/releases/tag/v0.1.2)
 - 2026-12-26 · [web-casa/divemakeup v0.10.0](https://github.com/web-casa/divemakeup/releases/tag/v0.10.0)
 - 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
 - 2026-12-26 · [walidboulanouar/freefall v0.3.2](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2)
@@ -194,7 +195,6 @@ No new entries yet.
 - 2026-12-23 · [samvidh75/Skyfall v1.0.1](https://github.com/samvidh75/Skyfall/releases/tag/v1.0.1)
 - 2026-12-23 · [lusknchars/free-dive v0.7.0](https://github.com/lusknchars/free-dive/releases/tag/v0.7.0)
 - 2026-12-23 · [fountainnnnn/FountainDive v0.5.2](https://github.com/fountainnnnn/FountainDive/releases/tag/v0.5.2)
-- 2026-12-23 · [colonelpanic8/freefall v0.18.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.18.1)
 - 2026-12-23 · [Souravdey777/notchling v0.0.5](https://github.com/Souravdey777/notchling/releases/tag/v0.0.5)
 - 2026-12-23 · [Siim/superdive v0.3.0](https://github.com/Siim/superdive/releases/tag/v0.3.0)
 - 2026-12-23 · [OttoOps/opendyv v0.45.0](https://github.com/OttoOps/opendyv/releases/tag/v0.45.0)
