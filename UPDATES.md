@@ -147,7 +147,7 @@ No new entries yet.
 - 2026-12-27 · [manurueda/dardo v0.5.5](https://github.com/manurueda/dardo/releases/tag/v0.5.5)
 - 2026-12-27 · [lexmount/livestage v0.6.1](https://github.com/lexmount/livestage/releases/tag/v0.6.1)
 - 2026-12-27 · [icodehq/icode-dive v0.5.19](https://github.com/icodehq/icode-dive/releases/tag/v0.5.19)
-- 2026-12-27 · [elreco/opendive v1.11.20](https://github.com/elreco/opendive/releases/tag/v1.11.20)
+- 2026-12-27 · [elreco/opendive v1.11.21](https://github.com/elreco/opendive/releases/tag/v1.11.21)
 - 2026-12-27 · [eccstartup/desktop-ai v0.15.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.15.1)
 - 2026-12-27 · [colonelpanic8/freefall v0.19.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.19.0)
 - 2026-12-27 · [akhileshchandaluri/Tara v0.10.8](https://github.com/akhileshchandaluri/Tara/releases/tag/v0.10.8)
