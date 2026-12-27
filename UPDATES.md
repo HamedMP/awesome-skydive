@@ -162,7 +162,7 @@ No new entries yet.
 - 2026-12-27 · [YuyanYYt/AirCue v0.6.3](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.3)
 - 2026-12-27 · [Wangnov/skydive-cli v0.3.1](https://github.com/Wangnov/skydive-cli/releases/tag/v0.3.1)
 - 2026-12-27 · [Valen-Team/open-skydive v0.6.6](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.6)
-- 2026-12-27 · [StopBanning/wilco v0.4.0](https://github.com/StopBanning/wilco/releases/tag/v0.4.0)
+- 2026-12-27 · [StopBanning/wilco v0.4.1](https://github.com/StopBanning/wilco/releases/tag/v0.4.1)
 - 2026-12-27 · [Sh1fuIs/urPal fast-v0.6.0](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.6.0)
 - 2026-12-27 · [ReallyFloppyPenguin/UltraDive v0.8.1](https://github.com/ReallyFloppyPenguin/UltraDive/releases/tag/v0.8.1)
 - 2026-12-27 · [Projectmonetspace/Jester v0.8.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.8.0)
