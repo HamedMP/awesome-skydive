@@ -141,7 +141,10 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-27 · [manurueda/dardo v0.5.3](https://github.com/manurueda/dardo/releases/tag/v0.5.3)
 - 2026-12-27 · [elreco/opendive v1.11.19](https://github.com/elreco/opendive/releases/tag/v1.11.19)
+- 2026-12-27 · [StopBanning/wilco v0.4.0](https://github.com/StopBanning/wilco/releases/tag/v0.4.0)
+- 2026-12-27 · [Mars-CRM-Agent/OpenSkydive v0.1.61](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.61)
 - 2026-12-26 · [wr-web/openskydive v0.1.2](https://github.com/wr-web/openskydive/releases/tag/v0.1.2)
 - 2026-12-26 · [web-casa/divemakeup v0.10.0](https://github.com/web-casa/divemakeup/releases/tag/v0.10.0)
 - 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
@@ -150,7 +153,6 @@ No new entries yet.
 - 2026-12-26 · [shivatmax/hey-mint v1.13.1](https://github.com/shivatmax/hey-mint/releases/tag/v1.13.1)
 - 2026-12-26 · [saadkamal/opensky v0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18)
 - 2026-12-26 · [raihankhan-rk/glide v0.10.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.10.0)
-- 2026-12-26 · [manurueda/dardo v0.5.2](https://github.com/manurueda/dardo/releases/tag/v0.5.2)
 - 2026-12-26 · [lzx6133-cloud-all/dsh-skydive-win v3.6.1](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.6.1)
 - 2026-12-26 · [lymvista/DeskDive v0.5.2](https://github.com/lymvista/DeskDive/releases/tag/v0.5.2)
 - 2026-12-26 · [kenveroworks/benson v1.1.1](https://github.com/kenveroworks/benson/releases/tag/v1.1.1)
@@ -161,10 +163,8 @@ No new entries yet.
 - 2026-12-26 · [YuyanYYt/AirCue v0.3.3](https://github.com/YuyanYYt/AirCue/releases/tag/v0.3.3)
 - 2026-12-26 · [Yusuf-Yonturk/skytux v0.3.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.3.0)
 - 2026-12-26 · [ThinkFlowLab/openSkydive v0.3.3](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.3)
-- 2026-12-26 · [StopBanning/wilco v0.3.0](https://github.com/StopBanning/wilco/releases/tag/v0.3.0)
 - 2026-12-26 · [Sh1fuIs/urPal fast-v0.5.1](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.5.1)
 - 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
-- 2026-12-26 · [Mars-CRM-Agent/OpenSkydive v0.1.60](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.60)
 - 2026-12-26 · [ManiraM-1/spacejump build-139](https://github.com/ManiraM-1/spacejump/releases/tag/build-139)
 - 2026-12-26 · [HosniBelfeki/actilo v0.2.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.2.0)
 - 2026-12-26 · [GeekLuffy/ZeroDrag v1.5.1](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.5.1)
