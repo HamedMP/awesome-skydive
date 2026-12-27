@@ -141,6 +141,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-27 · [elreco/opendive v1.11.19](https://github.com/elreco/opendive/releases/tag/v1.11.19)
 - 2026-12-26 · [wr-web/openskydive v0.1.2](https://github.com/wr-web/openskydive/releases/tag/v0.1.2)
 - 2026-12-26 · [web-casa/divemakeup v0.10.0](https://github.com/web-casa/divemakeup/releases/tag/v0.10.0)
 - 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
@@ -155,7 +156,6 @@ No new entries yet.
 - 2026-12-26 · [kenveroworks/benson v1.1.1](https://github.com/kenveroworks/benson/releases/tag/v1.1.1)
 - 2026-12-26 · [icodehq/icode-dive v0.5.16](https://github.com/icodehq/icode-dive/releases/tag/v0.5.16)
 - 2026-12-26 · [fivetaku/bungee v0.1.1](https://github.com/fivetaku/bungee/releases/tag/v0.1.1)
-- 2026-12-26 · [elreco/opendive v1.11.18](https://github.com/elreco/opendive/releases/tag/v1.11.18)
 - 2026-12-26 · [eccstartup/desktop-ai v0.15.0](https://github.com/eccstartup/desktop-ai/releases/tag/v0.15.0)
 - 2026-12-26 · [chongyangzhang92-hub/codex-go v0.3.8-build.1108](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.8-build.1108)
 - 2026-12-26 · [YuyanYYt/AirCue v0.3.3](https://github.com/YuyanYYt/AirCue/releases/tag/v0.3.3)
