@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [lorenzo-leuck/pombagira-computer-use](https://github.com/lorenzo-leuck/pombagira-computer-use) · Python · MIT · Related project
 - [skydivelight/SkydiveLight](https://github.com/skydivelight/SkydiveLight) · Python · Apache-2.0 · Related project
 - [akhileshchandaluri/Tara](https://github.com/akhileshchandaluri/Tara) · Kotlin · Apache-2.0 · Related project
 - [999000000/openarm_skydive](https://github.com/999000000/openarm_skydive) · Python · MIT · Related project
@@ -218,6 +219,7 @@ No new entries yet.
 - 2026-12-21 · [tony-sha/opendive v1.3.0](https://github.com/tony-sha/opendive/releases/tag/v1.3.0)
 - 2026-12-21 · [notef-neighbor/musedive-iphone ios-v0.1.3-build12](https://github.com/notef-neighbor/musedive-iphone/releases/tag/ios-v0.1.3-build12)
 - 2026-12-21 · [lose4578/skyduplex demos-v2](https://github.com/lose4578/skyduplex/releases/tag/demos-v2)
+- 2026-12-21 · [lorenzo-leuck/pombagira-computer-use v0.1.0](https://github.com/lorenzo-leuck/pombagira-computer-use/releases/tag/v0.1.0)
 - 2026-12-21 · [dhanushscience/PROJECT-OASIS v0.3.5](https://github.com/dhanushscience/PROJECT-OASIS/releases/tag/v0.3.5)
 - 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
