@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [skydivelight/SkydiveLight](https://github.com/skydivelight/SkydiveLight) · Python · Apache-2.0 · Related project
 - [akhileshchandaluri/Tara](https://github.com/akhileshchandaluri/Tara) · Kotlin · Apache-2.0 · Related project
 - [999000000/openarm_skydive](https://github.com/999000000/openarm_skydive) · Python · MIT · Related project
 - [basionwang-bot/mosen](https://github.com/basionwang-bot/mosen) · Kotlin · Apache-2.0 · Related project
@@ -166,13 +167,14 @@ No new entries yet.
 - 2026-12-27 · [Sh1fuIs/urPal fast-v0.6.0](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.6.0)
 - 2026-12-27 · [ReallyFloppyPenguin/UltraDive v0.8.1](https://github.com/ReallyFloppyPenguin/UltraDive/releases/tag/v0.8.1)
 - 2026-12-27 · [Projectmonetspace/Jester v0.8.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.8.0)
-- 2026-12-27 · [OttoOps/opendyv v0.46.0](https://github.com/OttoOps/opendyv/releases/tag/v0.46.0)
+- 2026-12-27 · [OttoOps/opendyv v0.47.0](https://github.com/OttoOps/opendyv/releases/tag/v0.47.0)
 - 2026-12-27 · [Mars-CRM-Agent/OpenSkydive v0.1.63](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.63)
 - 2026-12-27 · [Jihoo125/skydive v0.8.9](https://github.com/Jihoo125/skydive/releases/tag/v0.8.9)
 - 2026-12-27 · [FangKuaiAAA/DSDiveX 0.4.1](https://github.com/FangKuaiAAA/DSDiveX/releases/tag/0.4.1)
 - 2026-12-26 · [web-casa/divemakeup v0.10.0](https://github.com/web-casa/divemakeup/releases/tag/v0.10.0)
 - 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
 - 2026-12-26 · [walidboulanouar/freefall v0.3.2](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2)
+- 2026-12-26 · [skydivelight/SkydiveLight native-linux-x64-rtc-0.25.0-767b0e8de69e](https://github.com/skydivelight/SkydiveLight/releases/tag/native-linux-x64-rtc-0.25.0-767b0e8de69e)
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
 - 2026-12-26 · [saadkamal/opensky v0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18)
 - 2026-12-26 · [raihankhan-rk/glide v0.10.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.10.0)
