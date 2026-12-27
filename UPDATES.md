@@ -142,13 +142,14 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-27 · [wr-web/openskydive v0.1.3](https://github.com/wr-web/openskydive/releases/tag/v0.1.3)
-- 2026-12-27 · [simplexai-labs/linger-skydive v0.3.2](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.2)
+- 2026-12-27 · [simplexai-labs/linger-skydive v0.3.3](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.3)
 - 2026-12-27 · [shivatmax/hey-mint v1.14.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.14.0)
 - 2026-12-27 · [roomkit-live/roomkit-oskv v0.4.0](https://github.com/roomkit-live/roomkit-oskv/releases/tag/v0.4.0)
 - 2026-12-27 · [priyanshusta/ZEHEN v0.6.0](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.6.0)
 - 2026-12-27 · [molly554/whiteboard-ai-tutor v0.5.0](https://github.com/molly554/whiteboard-ai-tutor/releases/tag/v0.5.0)
 - 2026-12-27 · [manurueda/dardo v0.5.6](https://github.com/manurueda/dardo/releases/tag/v0.5.6)
 - 2026-12-27 · [lexmount/livestage v0.6.1](https://github.com/lexmount/livestage/releases/tag/v0.6.1)
+- 2026-12-27 · [kenveroworks/benson v1.1.2](https://github.com/kenveroworks/benson/releases/tag/v1.1.2)
 - 2026-12-27 · [icodehq/icode-dive v0.5.19](https://github.com/icodehq/icode-dive/releases/tag/v0.5.19)
 - 2026-12-27 · [huangciallo67-dotcom/freefall-windows v3.8.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.8.0)
 - 2026-12-27 · [gvbytes/BlueSki windows-v1.1.0](https://github.com/gvbytes/BlueSki/releases/tag/windows-v1.1.0)
@@ -177,7 +178,6 @@ No new entries yet.
 - 2026-12-26 · [raihankhan-rk/glide v0.10.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.10.0)
 - 2026-12-26 · [lzx6133-cloud-all/dsh-skydive-win v3.6.1](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.6.1)
 - 2026-12-26 · [lymvista/DeskDive v0.5.2](https://github.com/lymvista/DeskDive/releases/tag/v0.5.2)
-- 2026-12-26 · [kenveroworks/benson v1.1.1](https://github.com/kenveroworks/benson/releases/tag/v1.1.1)
 - 2026-12-26 · [fivetaku/bungee v0.1.1](https://github.com/fivetaku/bungee/releases/tag/v0.1.1)
 - 2026-12-26 · [Yusuf-Yonturk/skytux v0.3.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.3.0)
 - 2026-12-26 · [ThinkFlowLab/openSkydive v0.3.3](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.3)
