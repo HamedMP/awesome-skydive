@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [nawalmnit/SkyPilot](https://github.com/nawalmnit/SkyPilot) · Kotlin · MIT · Related project
 - [FriedSushi87/mr-handy](https://github.com/FriedSushi87/mr-handy) · TypeScript · MIT · Related project
 - [shenwz1986/skyuse-win](https://github.com/shenwz1986/skyuse-win) · JavaScript · Apache-2.0 · Related project
 - [RitvikDayal/spacelaunch](https://github.com/RitvikDayal/spacelaunch) · Rust · MIT · Related project
@@ -159,11 +160,12 @@ No new entries yet.
 - 2026-12-28 · [priyanshusaini105/paraglide v0.4.0](https://github.com/priyanshusaini105/paraglide/releases/tag/v0.4.0)
 - 2026-12-28 · [lzx6133-cloud-all/dsh-skydive-win v3.6.2](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.6.2)
 - 2026-12-28 · [kenveroworks/benson v1.2.4](https://github.com/kenveroworks/benson/releases/tag/v1.2.4)
+- 2026-12-28 · [getkern/kern v0.63.8](https://github.com/getkern/kern/releases/tag/v0.63.8)
 - 2026-12-28 · [fundotinc/joyride v0.1.29](https://github.com/fundotinc/joyride/releases/tag/v0.1.29)
 - 2026-12-28 · [eccstartup/desktop-ai v0.16.3](https://github.com/eccstartup/desktop-ai/releases/tag/v0.16.3)
 - 2026-12-28 · [colonelpanic8/freefall v0.20.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.1)
 - 2026-12-28 · [chongyangzhang92-hub/codex-go v0.3.9-build.1110](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1110)
-- 2026-12-28 · [anycua/kalino v0.2.2](https://github.com/anycua/kalino/releases/tag/v0.2.2)
+- 2026-12-28 · [anycua/kalino v0.2.3](https://github.com/anycua/kalino/releases/tag/v0.2.3)
 - 2026-12-28 · [YuyanYYt/AirCue v0.6.5](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.5)
 - 2026-12-28 · [Valen-Team/open-skydive v0.6.7](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.7)
 - 2026-12-28 · [ThinkFlowLab/openSkydive v0.3.4](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.4)
@@ -221,6 +223,7 @@ No new entries yet.
 - 2026-12-22 · [wxx7777/dex-skydive v0.1.0](https://github.com/wxx7777/dex-skydive/releases/tag/v0.1.0)
 - 2026-12-22 · [terencela/spacedive v0.5.10](https://github.com/terencela/spacedive/releases/tag/v0.5.10)
 - 2026-12-22 · [ppmpreetham/plonk v0.1.2](https://github.com/ppmpreetham/plonk/releases/tag/v0.1.2)
+- 2026-12-22 · [nawalmnit/SkyPilot v1.1.0](https://github.com/nawalmnit/SkyPilot/releases/tag/v1.1.0)
 - 2026-12-22 · [isonlycoolie/starfall v0.1.9](https://github.com/isonlycoolie/starfall/releases/tag/v0.1.9)
 - 2026-12-22 · [erusev/Dive v0.1.0](https://github.com/erusev/Dive/releases/tag/v0.1.0)
 - 2026-12-22 · [Nexting-ai/open-skydive v0.9.1](https://github.com/Nexting-ai/open-skydive/releases/tag/v0.9.1)
