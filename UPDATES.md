@@ -143,6 +143,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-28 · [raihankhan-rk/glide v0.11.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.11.0)
 - 2026-12-27 · [wr-web/openskydive v0.1.3](https://github.com/wr-web/openskydive/releases/tag/v0.1.3)
 - 2026-12-27 · [simplexai-labs/linger-skydive v0.3.3](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.3)
 - 2026-12-27 · [shivatmax/hey-mint v1.14.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.14.0)
@@ -178,7 +179,6 @@ No new entries yet.
 - 2026-12-26 · [skydivelight/SkydiveLight native-linux-x64-rtc-0.25.0-767b0e8de69e](https://github.com/skydivelight/SkydiveLight/releases/tag/native-linux-x64-rtc-0.25.0-767b0e8de69e)
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
 - 2026-12-26 · [saadkamal/opensky v0.9.18](https://github.com/saadkamal/opensky/releases/tag/v0.9.18)
-- 2026-12-26 · [raihankhan-rk/glide v0.10.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.10.0)
 - 2026-12-26 · [lzx6133-cloud-all/dsh-skydive-win v3.6.1](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.6.1)
 - 2026-12-26 · [lymvista/DeskDive v0.5.2](https://github.com/lymvista/DeskDive/releases/tag/v0.5.2)
 - 2026-12-26 · [fivetaku/bungee v0.1.1](https://github.com/fivetaku/bungee/releases/tag/v0.1.1)
