@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [FriedSushi87/mr-handy](https://github.com/FriedSushi87/mr-handy) · TypeScript · MIT · Related project
 - [shenwz1986/skyuse-win](https://github.com/shenwz1986/skyuse-win) · JavaScript · Apache-2.0 · Related project
 - [RitvikDayal/spacelaunch](https://github.com/RitvikDayal/spacelaunch) · Rust · MIT · Related project
 - [Mosi-AI/SlimSkydive](https://github.com/Mosi-AI/SlimSkydive) · Swift · MIT · Related project
@@ -157,7 +158,7 @@ No new entries yet.
 - 2026-12-28 · [kenveroworks/benson v1.2.4](https://github.com/kenveroworks/benson/releases/tag/v1.2.4)
 - 2026-12-28 · [fundotinc/joyride v0.1.29](https://github.com/fundotinc/joyride/releases/tag/v0.1.29)
 - 2026-12-28 · [eccstartup/desktop-ai v0.16.3](https://github.com/eccstartup/desktop-ai/releases/tag/v0.16.3)
-- 2026-12-28 · [colonelpanic8/freefall v0.20.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.0)
+- 2026-12-28 · [colonelpanic8/freefall v0.20.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.1)
 - 2026-12-28 · [chongyangzhang92-hub/codex-go v0.3.9-build.1110](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1110)
 - 2026-12-28 · [YuyanYYt/AirCue v0.6.5](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.5)
 - 2026-12-28 · [Valen-Team/open-skydive v0.6.7](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.7)
