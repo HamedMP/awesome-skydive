@@ -144,6 +144,8 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-28 · [raihankhan-rk/glide v0.11.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.11.0)
+- 2026-12-28 · [colonelpanic8/freefall v0.20.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.0)
+- 2026-12-28 · [Mars-CRM-Agent/OpenSkydive v0.1.65](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.65)
 - 2026-12-27 · [wr-web/openskydive v0.1.3](https://github.com/wr-web/openskydive/releases/tag/v0.1.3)
 - 2026-12-27 · [simplexai-labs/linger-skydive v0.3.3](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.3)
 - 2026-12-27 · [shivatmax/hey-mint v1.14.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.14.0)
@@ -159,7 +161,6 @@ No new entries yet.
 - 2026-12-27 · [fundotinc/joyride v0.1.28](https://github.com/fundotinc/joyride/releases/tag/v0.1.28)
 - 2026-12-27 · [elreco/opendive v1.11.24](https://github.com/elreco/opendive/releases/tag/v1.11.24)
 - 2026-12-27 · [eccstartup/desktop-ai v0.15.6](https://github.com/eccstartup/desktop-ai/releases/tag/v0.15.6)
-- 2026-12-27 · [colonelpanic8/freefall v0.19.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.19.0)
 - 2026-12-27 · [chongyangzhang92-hub/codex-go v0.3.8-build.1109](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.8-build.1109)
 - 2026-12-27 · [akhileshchandaluri/Tara v0.10.8](https://github.com/akhileshchandaluri/Tara/releases/tag/v0.10.8)
 - 2026-12-27 · [YuyanYYt/AirCue v0.6.3](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.3)
@@ -170,7 +171,6 @@ No new entries yet.
 - 2026-12-27 · [ReallyFloppyPenguin/UltraDive v0.8.1](https://github.com/ReallyFloppyPenguin/UltraDive/releases/tag/v0.8.1)
 - 2026-12-27 · [Projectmonetspace/Jester v0.8.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.8.0)
 - 2026-12-27 · [OttoOps/opendyv v0.47.0](https://github.com/OttoOps/opendyv/releases/tag/v0.47.0)
-- 2026-12-27 · [Mars-CRM-Agent/OpenSkydive v0.1.64](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.64)
 - 2026-12-27 · [Jihoo125/skydive v0.8.10](https://github.com/Jihoo125/skydive/releases/tag/v0.8.10)
 - 2026-12-27 · [FangKuaiAAA/DSDiveX 0.4.1](https://github.com/FangKuaiAAA/DSDiveX/releases/tag/0.4.1)
 - 2026-12-26 · [web-casa/divemakeup v0.10.0](https://github.com/web-casa/divemakeup/releases/tag/v0.10.0)
