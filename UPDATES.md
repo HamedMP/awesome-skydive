@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [RitvikDayal/spacelaunch](https://github.com/RitvikDayal/spacelaunch) · Rust · MIT · Related project
 - [Mosi-AI/SlimSkydive](https://github.com/Mosi-AI/SlimSkydive) · Swift · MIT · Related project
 - [lorenzo-leuck/pombagira-computer-use](https://github.com/lorenzo-leuck/pombagira-computer-use) · Python · MIT · Related project
 - [skydivelight/SkydiveLight](https://github.com/skydivelight/SkydiveLight) · Python · Apache-2.0 · Related project
@@ -148,13 +149,16 @@ No new entries yet.
 - 2026-12-28 · [simplexai-labs/linger-skydive v0.3.5](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.5)
 - 2026-12-28 · [saadkamal/opensky v0.9.19](https://github.com/saadkamal/opensky/releases/tag/v0.9.19)
 - 2026-12-28 · [raihankhan-rk/glide v0.11.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.11.0)
-- 2026-12-28 · [kenveroworks/benson v1.2.1](https://github.com/kenveroworks/benson/releases/tag/v1.2.1)
+- 2026-12-28 · [priyanshusaini105/paraglide v0.4.0](https://github.com/priyanshusaini105/paraglide/releases/tag/v0.4.0)
+- 2026-12-28 · [lzx6133-cloud-all/dsh-skydive-win v3.6.2](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.6.2)
+- 2026-12-28 · [kenveroworks/benson v1.2.2](https://github.com/kenveroworks/benson/releases/tag/v1.2.2)
 - 2026-12-28 · [fundotinc/joyride v0.1.29](https://github.com/fundotinc/joyride/releases/tag/v0.1.29)
 - 2026-12-28 · [eccstartup/desktop-ai v0.16.3](https://github.com/eccstartup/desktop-ai/releases/tag/v0.16.3)
 - 2026-12-28 · [colonelpanic8/freefall v0.20.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.0)
 - 2026-12-28 · [chongyangzhang92-hub/codex-go v0.3.9-build.1110](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1110)
 - 2026-12-28 · [Valen-Team/open-skydive v0.6.7](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.7)
 - 2026-12-28 · [ThinkFlowLab/openSkydive v0.3.4](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.4)
+- 2026-12-28 · [RitvikDayal/spacelaunch v0.11.1](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.11.1)
 - 2026-12-28 · [Projectmonetspace/Jester v0.9.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.9.0)
 - 2026-12-28 · [OttoOps/opendyv v0.47.1](https://github.com/OttoOps/opendyv/releases/tag/v0.47.1)
 - 2026-12-28 · [Mars-CRM-Agent/OpenSkydive v0.1.67](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.67)
@@ -182,7 +186,6 @@ No new entries yet.
 - 2026-12-26 · [walidboulanouar/freefall v0.3.2](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2)
 - 2026-12-26 · [skydivelight/SkydiveLight native-linux-x64-rtc-0.25.0-767b0e8de69e](https://github.com/skydivelight/SkydiveLight/releases/tag/native-linux-x64-rtc-0.25.0-767b0e8de69e)
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
-- 2026-12-26 · [lzx6133-cloud-all/dsh-skydive-win v3.6.1](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.6.1)
 - 2026-12-26 · [lymvista/DeskDive v0.5.2](https://github.com/lymvista/DeskDive/releases/tag/v0.5.2)
 - 2026-12-26 · [fivetaku/bungee v0.1.1](https://github.com/fivetaku/bungee/releases/tag/v0.1.1)
 - 2026-12-26 · [Yusuf-Yonturk/skytux v0.3.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.3.0)
