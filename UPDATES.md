@@ -145,8 +145,9 @@ No new entries yet.
 
 - 2026-12-28 · [raihankhan-rk/glide v0.11.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.11.0)
 - 2026-12-28 · [fundotinc/joyride v0.1.29](https://github.com/fundotinc/joyride/releases/tag/v0.1.29)
-- 2026-12-28 · [eccstartup/desktop-ai v0.16.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.16.1)
+- 2026-12-28 · [eccstartup/desktop-ai v0.16.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.16.2)
 - 2026-12-28 · [colonelpanic8/freefall v0.20.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.0)
+- 2026-12-28 · [OttoOps/opendyv v0.47.1](https://github.com/OttoOps/opendyv/releases/tag/v0.47.1)
 - 2026-12-28 · [Mars-CRM-Agent/OpenSkydive v0.1.65](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.65)
 - 2026-12-27 · [wr-web/openskydive v0.1.3](https://github.com/wr-web/openskydive/releases/tag/v0.1.3)
 - 2026-12-27 · [simplexai-labs/linger-skydive v0.3.3](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.3)
@@ -170,7 +171,6 @@ No new entries yet.
 - 2026-12-27 · [Sh1fuIs/urPal fast-v0.6.0](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.6.0)
 - 2026-12-27 · [ReallyFloppyPenguin/UltraDive v0.8.1](https://github.com/ReallyFloppyPenguin/UltraDive/releases/tag/v0.8.1)
 - 2026-12-27 · [Projectmonetspace/Jester v0.8.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.8.0)
-- 2026-12-27 · [OttoOps/opendyv v0.47.0](https://github.com/OttoOps/opendyv/releases/tag/v0.47.0)
 - 2026-12-27 · [Jihoo125/skydive v0.8.10](https://github.com/Jihoo125/skydive/releases/tag/v0.8.10)
 - 2026-12-27 · [FangKuaiAAA/DSDiveX 0.4.1](https://github.com/FangKuaiAAA/DSDiveX/releases/tag/0.4.1)
 - 2026-12-26 · [web-casa/divemakeup v0.10.0](https://github.com/web-casa/divemakeup/releases/tag/v0.10.0)
