@@ -144,6 +144,8 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-28 · [raihankhan-rk/glide v0.11.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.11.0)
+- 2026-12-28 · [fundotinc/joyride v0.1.29](https://github.com/fundotinc/joyride/releases/tag/v0.1.29)
+- 2026-12-28 · [eccstartup/desktop-ai v0.16.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.16.1)
 - 2026-12-28 · [colonelpanic8/freefall v0.20.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.0)
 - 2026-12-28 · [Mars-CRM-Agent/OpenSkydive v0.1.65](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.65)
 - 2026-12-27 · [wr-web/openskydive v0.1.3](https://github.com/wr-web/openskydive/releases/tag/v0.1.3)
@@ -158,9 +160,7 @@ No new entries yet.
 - 2026-12-27 · [icodehq/icode-dive v0.5.19](https://github.com/icodehq/icode-dive/releases/tag/v0.5.19)
 - 2026-12-27 · [huangciallo67-dotcom/freefall-windows v3.8.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.8.0)
 - 2026-12-27 · [gvbytes/BlueSki windows-v1.1.0](https://github.com/gvbytes/BlueSki/releases/tag/windows-v1.1.0)
-- 2026-12-27 · [fundotinc/joyride v0.1.28](https://github.com/fundotinc/joyride/releases/tag/v0.1.28)
 - 2026-12-27 · [elreco/opendive v1.11.24](https://github.com/elreco/opendive/releases/tag/v1.11.24)
-- 2026-12-27 · [eccstartup/desktop-ai v0.15.6](https://github.com/eccstartup/desktop-ai/releases/tag/v0.15.6)
 - 2026-12-27 · [chongyangzhang92-hub/codex-go v0.3.8-build.1109](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.8-build.1109)
 - 2026-12-27 · [akhileshchandaluri/Tara v0.10.8](https://github.com/akhileshchandaluri/Tara/releases/tag/v0.10.8)
 - 2026-12-27 · [YuyanYYt/AirCue v0.6.3](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.3)
