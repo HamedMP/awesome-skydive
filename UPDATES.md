@@ -148,8 +148,9 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-28 · [web-casa/divemakeup v0.10.1](https://github.com/web-casa/divemakeup/releases/tag/v0.10.1)
+- 2026-12-28 · [waple0820/skydive-game-bench v2.0](https://github.com/waple0820/skydive-game-bench/releases/tag/v2.0)
 - 2026-12-28 · [simplexai-labs/linger-skydive v0.3.5](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.5)
-- 2026-12-28 · [shenwz1986/skyuse-win v0.6.1-skyuse.3](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.3)
+- 2026-12-28 · [shenwz1986/skyuse-win v0.6.1-skyuse.4](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.4)
 - 2026-12-28 · [saadkamal/opensky v0.9.19](https://github.com/saadkamal/opensky/releases/tag/v0.9.19)
 - 2026-12-28 · [raihankhan-rk/glide v0.11.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.11.0)
 - 2026-12-28 · [qybaihe/skyphone v0.3.4](https://github.com/qybaihe/skyphone/releases/tag/v0.3.4)
@@ -160,6 +161,7 @@ No new entries yet.
 - 2026-12-28 · [eccstartup/desktop-ai v0.16.3](https://github.com/eccstartup/desktop-ai/releases/tag/v0.16.3)
 - 2026-12-28 · [colonelpanic8/freefall v0.20.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.1)
 - 2026-12-28 · [chongyangzhang92-hub/codex-go v0.3.9-build.1110](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1110)
+- 2026-12-28 · [anycua/kalino v0.2.2](https://github.com/anycua/kalino/releases/tag/v0.2.2)
 - 2026-12-28 · [YuyanYYt/AirCue v0.6.5](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.5)
 - 2026-12-28 · [Valen-Team/open-skydive v0.6.7](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.7)
 - 2026-12-28 · [ThinkFlowLab/openSkydive v0.3.4](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.4)
@@ -199,7 +201,6 @@ No new entries yet.
 - 2026-12-26 · [GeekLuffy/ZeroDrag v1.5.1](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.5.1)
 - 2026-12-26 · [EschatiaLabs/localdive v0.3.0](https://github.com/EschatiaLabs/localdive/releases/tag/v0.3.0)
 - 2026-12-25 · [fursonek/wingmode v0.2.0](https://github.com/fursonek/wingmode/releases/tag/v0.2.0)
-- 2026-12-25 · [anycua/kalino v0.2.1](https://github.com/anycua/kalino/releases/tag/v0.2.1)
 - 2026-12-25 · [AlexanderDetkov/droid v0.13](https://github.com/AlexanderDetkov/droid/releases/tag/v0.13)
 - 2026-12-24 · [ribeck18/omadive v0.3.1](https://github.com/ribeck18/omadive/releases/tag/v0.3.1)
 - 2026-12-24 · [portpowered/Wifedive v0.9.0](https://github.com/portpowered/Wifedive/releases/tag/v0.9.0)
