@@ -149,6 +149,7 @@ No new entries yet.
 - 2026-12-28 · [colonelpanic8/freefall v0.20.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.0)
 - 2026-12-28 · [OttoOps/opendyv v0.47.1](https://github.com/OttoOps/opendyv/releases/tag/v0.47.1)
 - 2026-12-28 · [Mars-CRM-Agent/OpenSkydive v0.1.65](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.65)
+- 2026-12-28 · [MARYCOMPLEX/OpenDive v0.1.0](https://github.com/MARYCOMPLEX/OpenDive/releases/tag/v0.1.0)
 - 2026-12-27 · [wr-web/openskydive v0.1.3](https://github.com/wr-web/openskydive/releases/tag/v0.1.3)
 - 2026-12-27 · [simplexai-labs/linger-skydive v0.3.3](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.3)
 - 2026-12-27 · [shivatmax/hey-mint v1.14.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.14.0)
