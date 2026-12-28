@@ -150,7 +150,7 @@ No new entries yet.
 - 2026-12-28 · [web-casa/divemakeup v0.10.1](https://github.com/web-casa/divemakeup/releases/tag/v0.10.1)
 - 2026-12-28 · [waple0820/skydive-game-bench v2.0](https://github.com/waple0820/skydive-game-bench/releases/tag/v2.0)
 - 2026-12-28 · [simplexai-labs/linger-skydive v0.3.5](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.5)
-- 2026-12-28 · [shenwz1986/skyuse-win v0.6.1-skyuse.4](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.4)
+- 2026-12-28 · [shenwz1986/skyuse-win v0.6.1-skyuse.8](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.8)
 - 2026-12-28 · [saadkamal/opensky v0.9.19](https://github.com/saadkamal/opensky/releases/tag/v0.9.19)
 - 2026-12-28 · [raihankhan-rk/glide v0.11.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.11.0)
 - 2026-12-28 · [qybaihe/skyphone v0.3.4](https://github.com/qybaihe/skyphone/releases/tag/v0.3.4)
