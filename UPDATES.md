@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [Mosi-AI/SlimSkydive](https://github.com/Mosi-AI/SlimSkydive) · Swift · MIT · Related project
 - [lorenzo-leuck/pombagira-computer-use](https://github.com/lorenzo-leuck/pombagira-computer-use) · Python · MIT · Related project
 - [skydivelight/SkydiveLight](https://github.com/skydivelight/SkydiveLight) · Python · Apache-2.0 · Related project
 - [akhileshchandaluri/Tara](https://github.com/akhileshchandaluri/Tara) · Kotlin · Apache-2.0 · Related project
@@ -151,11 +152,12 @@ No new entries yet.
 - 2026-12-28 · [fundotinc/joyride v0.1.29](https://github.com/fundotinc/joyride/releases/tag/v0.1.29)
 - 2026-12-28 · [eccstartup/desktop-ai v0.16.3](https://github.com/eccstartup/desktop-ai/releases/tag/v0.16.3)
 - 2026-12-28 · [colonelpanic8/freefall v0.20.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.0)
+- 2026-12-28 · [chongyangzhang92-hub/codex-go v0.3.9-build.1110](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1110)
 - 2026-12-28 · [Valen-Team/open-skydive v0.6.7](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.7)
 - 2026-12-28 · [ThinkFlowLab/openSkydive v0.3.4](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.4)
 - 2026-12-28 · [Projectmonetspace/Jester v0.9.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.9.0)
 - 2026-12-28 · [OttoOps/opendyv v0.47.1](https://github.com/OttoOps/opendyv/releases/tag/v0.47.1)
-- 2026-12-28 · [Mars-CRM-Agent/OpenSkydive v0.1.66](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.66)
+- 2026-12-28 · [Mars-CRM-Agent/OpenSkydive v0.1.67](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.67)
 - 2026-12-28 · [MARYCOMPLEX/OpenDive v0.1.0](https://github.com/MARYCOMPLEX/OpenDive/releases/tag/v0.1.0)
 - 2026-12-27 · [wr-web/openskydive v0.1.3](https://github.com/wr-web/openskydive/releases/tag/v0.1.3)
 - 2026-12-27 · [shivatmax/hey-mint v1.14.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.14.0)
@@ -168,7 +170,6 @@ No new entries yet.
 - 2026-12-27 · [huangciallo67-dotcom/freefall-windows v3.8.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.8.0)
 - 2026-12-27 · [gvbytes/BlueSki windows-v1.1.0](https://github.com/gvbytes/BlueSki/releases/tag/windows-v1.1.0)
 - 2026-12-27 · [elreco/opendive v1.11.24](https://github.com/elreco/opendive/releases/tag/v1.11.24)
-- 2026-12-27 · [chongyangzhang92-hub/codex-go v0.3.8-build.1109](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.8-build.1109)
 - 2026-12-27 · [akhileshchandaluri/Tara v0.10.8](https://github.com/akhileshchandaluri/Tara/releases/tag/v0.10.8)
 - 2026-12-27 · [YuyanYYt/AirCue v0.6.3](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.3)
 - 2026-12-27 · [Wangnov/skydive-cli v0.3.1](https://github.com/Wangnov/skydive-cli/releases/tag/v0.3.1)
@@ -222,6 +223,7 @@ No new entries yet.
 - 2026-12-21 · [lose4578/skyduplex demos-v2](https://github.com/lose4578/skyduplex/releases/tag/demos-v2)
 - 2026-12-21 · [lorenzo-leuck/pombagira-computer-use v0.1.0](https://github.com/lorenzo-leuck/pombagira-computer-use/releases/tag/v0.1.0)
 - 2026-12-21 · [dhanushscience/PROJECT-OASIS v0.3.5](https://github.com/dhanushscience/PROJECT-OASIS/releases/tag/v0.3.5)
+- 2026-12-21 · [Mosi-AI/SlimSkydive v0.9.1](https://github.com/Mosi-AI/SlimSkydive/releases/tag/v0.9.1)
 - 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
 - 2026-12-20 · [jamesstringer90/appsandbox v0.1.19](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.19)
