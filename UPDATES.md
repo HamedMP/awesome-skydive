@@ -148,9 +148,10 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-29 · [wr-web/openskydive v0.1.4](https://github.com/wr-web/openskydive/releases/tag/v0.1.4)
 - 2026-12-29 · [walidboulanouar/freefall v0.4.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.4.0)
 - 2026-12-29 · [jamesstringer90/appsandbox v0.1.20](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.20)
-- 2026-12-29 · [colonelpanic8/freefall v0.20.3](https://github.com/colonelpanic8/freefall/releases/tag/v0.20.3)
+- 2026-12-29 · [colonelpanic8/freefall v0.21.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.21.0)
 - 2026-12-29 · [YuyanYYt/AirCue v0.6.7](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.7)
 - 2026-12-29 · [RitvikDayal/spacelaunch v0.13.0](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.13.0)
 - 2026-12-29 · [Mars-CRM-Agent/OpenSkydive v0.1.68](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.68)
@@ -179,7 +180,6 @@ No new entries yet.
 - 2026-12-28 · [OttoOps/opendyv v0.47.1](https://github.com/OttoOps/opendyv/releases/tag/v0.47.1)
 - 2026-12-28 · [MARYCOMPLEX/OpenDive v0.1.0](https://github.com/MARYCOMPLEX/OpenDive/releases/tag/v0.1.0)
 - 2026-12-28 · [HosniBelfeki/actilo v0.3.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.3.0)
-- 2026-12-27 · [wr-web/openskydive v0.1.3](https://github.com/wr-web/openskydive/releases/tag/v0.1.3)
 - 2026-12-27 · [roomkit-live/roomkit-oskv v0.4.0](https://github.com/roomkit-live/roomkit-oskv/releases/tag/v0.4.0)
 - 2026-12-27 · [priyanshusta/ZEHEN v0.6.0](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.6.0)
 - 2026-12-27 · [molly554/whiteboard-ai-tutor v0.5.0](https://github.com/molly554/whiteboard-ai-tutor/releases/tag/v0.5.0)
