@@ -149,6 +149,8 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-29 · [walidboulanouar/freefall v0.4.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.4.0)
+- 2026-12-29 · [jamesstringer90/appsandbox v0.1.20](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.20)
+- 2026-12-29 · [RitvikDayal/spacelaunch v0.13.0](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.13.0)
 - 2026-12-28 · [web-casa/divemakeup v0.10.2](https://github.com/web-casa/divemakeup/releases/tag/v0.10.2)
 - 2026-12-28 · [waple0820/skydive-game-bench v2.0](https://github.com/waple0820/skydive-game-bench/releases/tag/v2.0)
 - 2026-12-28 · [simplexai-labs/linger-skydive v0.3.6](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.6)
@@ -172,7 +174,6 @@ No new entries yet.
 - 2026-12-28 · [YuyanYYt/AirCue v0.6.5](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.5)
 - 2026-12-28 · [Valen-Team/open-skydive v0.6.7](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.7)
 - 2026-12-28 · [ThinkFlowLab/openSkydive v0.3.4](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.4)
-- 2026-12-28 · [RitvikDayal/spacelaunch v0.12.0](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.12.0)
 - 2026-12-28 · [Projectmonetspace/Jester v0.9.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.9.0)
 - 2026-12-28 · [OttoOps/opendyv v0.47.1](https://github.com/OttoOps/opendyv/releases/tag/v0.47.1)
 - 2026-12-28 · [Mars-CRM-Agent/OpenSkydive v0.1.67](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.67)
@@ -237,4 +238,3 @@ No new entries yet.
 - 2026-12-21 · [Mosi-AI/SlimSkydive v0.9.1](https://github.com/Mosi-AI/SlimSkydive/releases/tag/v0.9.1)
 - 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
 - 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
-- 2026-12-20 · [jamesstringer90/appsandbox v0.1.19](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.19)
