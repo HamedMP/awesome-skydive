@@ -153,7 +153,7 @@ No new entries yet.
 - 2026-12-29 · [walidboulanouar/freefall v0.4.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.4.0)
 - 2026-12-29 · [jamesstringer90/appsandbox v0.1.20](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.20)
 - 2026-12-29 · [colonelpanic8/freefall v0.22.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.22.0)
-- 2026-12-29 · [chongyangzhang92-hub/codex-go v0.3.9-build.1112](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1112)
+- 2026-12-29 · [chongyangzhang92-hub/codex-go v0.3.9-build.1114](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1114)
 - 2026-12-29 · [YuyanYYt/AirCue v0.6.7](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.7)
 - 2026-12-29 · [RitvikDayal/spacelaunch v0.13.0](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.13.0)
 - 2026-12-29 · [Mars-CRM-Agent/OpenSkydive v0.1.68](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.68)
