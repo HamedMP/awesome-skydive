@@ -149,7 +149,7 @@ No new entries yet.
 ## Latest releases
 
 - 2026-12-29 · [wr-web/openskydive v0.1.4](https://github.com/wr-web/openskydive/releases/tag/v0.1.4)
-- 2026-12-29 · [web-casa/divemakeup v0.11.1](https://github.com/web-casa/divemakeup/releases/tag/v0.11.1)
+- 2026-12-29 · [web-casa/divemakeup v0.11.2](https://github.com/web-casa/divemakeup/releases/tag/v0.11.2)
 - 2026-12-29 · [wawo-123/freedive v0.2.3](https://github.com/wawo-123/freedive/releases/tag/v0.2.3)
 - 2026-12-29 · [walidboulanouar/freefall v0.4.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.4.0)
 - 2026-12-29 · [saadkamal/opensky v0.9.20](https://github.com/saadkamal/opensky/releases/tag/v0.9.20)
@@ -157,7 +157,7 @@ No new entries yet.
 - 2026-12-29 · [jamesstringer90/appsandbox v0.1.20](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.20)
 - 2026-12-29 · [gvbytes/BlueSki V1.1.0](https://github.com/gvbytes/BlueSki/releases/tag/V1.1.0)
 - 2026-12-29 · [colonelpanic8/freefall v0.24.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.24.1)
-- 2026-12-29 · [chongyangzhang92-hub/codex-go v0.3.9-build.1116](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1116)
+- 2026-12-29 · [chongyangzhang92-hub/codex-go v0.3.9-build.1118](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1118)
 - 2026-12-29 · [YuyanYYt/AirCue v0.6.7](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.7)
 - 2026-12-29 · [RitvikDayal/spacelaunch v0.14.2](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.14.2)
 - 2026-12-29 · [Projectmonetspace/Jester v0.10.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.10.0)
