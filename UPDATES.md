@@ -148,6 +148,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-29 · [walidboulanouar/freefall v0.4.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.4.0)
 - 2026-12-28 · [web-casa/divemakeup v0.10.2](https://github.com/web-casa/divemakeup/releases/tag/v0.10.2)
 - 2026-12-28 · [waple0820/skydive-game-bench v2.0](https://github.com/waple0820/skydive-game-bench/releases/tag/v2.0)
 - 2026-12-28 · [simplexai-labs/linger-skydive v0.3.6](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.6)
@@ -176,6 +177,7 @@ No new entries yet.
 - 2026-12-28 · [OttoOps/opendyv v0.47.1](https://github.com/OttoOps/opendyv/releases/tag/v0.47.1)
 - 2026-12-28 · [Mars-CRM-Agent/OpenSkydive v0.1.67](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.67)
 - 2026-12-28 · [MARYCOMPLEX/OpenDive v0.1.0](https://github.com/MARYCOMPLEX/OpenDive/releases/tag/v0.1.0)
+- 2026-12-28 · [HosniBelfeki/actilo v0.3.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.3.0)
 - 2026-12-27 · [wr-web/openskydive v0.1.3](https://github.com/wr-web/openskydive/releases/tag/v0.1.3)
 - 2026-12-27 · [roomkit-live/roomkit-oskv v0.4.0](https://github.com/roomkit-live/roomkit-oskv/releases/tag/v0.4.0)
 - 2026-12-27 · [priyanshusta/ZEHEN v0.6.0](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.6.0)
@@ -193,7 +195,6 @@ No new entries yet.
 - 2026-12-27 · [Jihoo125/skydive v0.8.10](https://github.com/Jihoo125/skydive/releases/tag/v0.8.10)
 - 2026-12-27 · [FangKuaiAAA/DSDiveX 0.4.1](https://github.com/FangKuaiAAA/DSDiveX/releases/tag/0.4.1)
 - 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
-- 2026-12-26 · [walidboulanouar/freefall v0.3.2](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2)
 - 2026-12-26 · [skydivelight/SkydiveLight native-linux-x64-rtc-0.25.0-767b0e8de69e](https://github.com/skydivelight/SkydiveLight/releases/tag/native-linux-x64-rtc-0.25.0-767b0e8de69e)
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
 - 2026-12-26 · [lymvista/DeskDive v0.5.2](https://github.com/lymvista/DeskDive/releases/tag/v0.5.2)
@@ -201,7 +202,6 @@ No new entries yet.
 - 2026-12-26 · [Yusuf-Yonturk/skytux v0.3.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.3.0)
 - 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
 - 2026-12-26 · [ManiraM-1/spacejump build-139](https://github.com/ManiraM-1/spacejump/releases/tag/build-139)
-- 2026-12-26 · [HosniBelfeki/actilo v0.2.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.2.0)
 - 2026-12-26 · [GeekLuffy/ZeroDrag v1.5.1](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.5.1)
 - 2026-12-26 · [EschatiaLabs/localdive v0.3.0](https://github.com/EschatiaLabs/localdive/releases/tag/v0.3.0)
 - 2026-12-25 · [fursonek/wingmode v0.2.0](https://github.com/fursonek/wingmode/releases/tag/v0.2.0)
