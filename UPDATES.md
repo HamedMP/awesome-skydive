@@ -150,6 +150,7 @@ No new entries yet.
 
 - 2026-12-29 · [wr-web/openskydive v0.1.4](https://github.com/wr-web/openskydive/releases/tag/v0.1.4)
 - 2026-12-29 · [web-casa/divemakeup v0.11.1](https://github.com/web-casa/divemakeup/releases/tag/v0.11.1)
+- 2026-12-29 · [wawo-123/freedive v0.2.3](https://github.com/wawo-123/freedive/releases/tag/v0.2.3)
 - 2026-12-29 · [walidboulanouar/freefall v0.4.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.4.0)
 - 2026-12-29 · [saadkamal/opensky v0.9.20](https://github.com/saadkamal/opensky/releases/tag/v0.9.20)
 - 2026-12-29 · [qybaihe/skyphone v0.3.5](https://github.com/qybaihe/skyphone/releases/tag/v0.3.5)
@@ -195,7 +196,6 @@ No new entries yet.
 - 2026-12-27 · [ReallyFloppyPenguin/UltraDive v0.8.1](https://github.com/ReallyFloppyPenguin/UltraDive/releases/tag/v0.8.1)
 - 2026-12-27 · [Jihoo125/skydive v0.8.10](https://github.com/Jihoo125/skydive/releases/tag/v0.8.10)
 - 2026-12-27 · [FangKuaiAAA/DSDiveX 0.4.1](https://github.com/FangKuaiAAA/DSDiveX/releases/tag/0.4.1)
-- 2026-12-26 · [wawo-123/freedive v0.2.2](https://github.com/wawo-123/freedive/releases/tag/v0.2.2)
 - 2026-12-26 · [skydivelight/SkydiveLight native-linux-x64-rtc-0.25.0-767b0e8de69e](https://github.com/skydivelight/SkydiveLight/releases/tag/native-linux-x64-rtc-0.25.0-767b0e8de69e)
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
 - 2026-12-26 · [lymvista/DeskDive v0.5.2](https://github.com/lymvista/DeskDive/releases/tag/v0.5.2)
