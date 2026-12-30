@@ -148,6 +148,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-30 · [wawo-123/freedive v0.2.4](https://github.com/wawo-123/freedive/releases/tag/v0.2.4)
 - 2026-12-30 · [walidboulanouar/freefall v0.5.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.5.0)
 - 2026-12-30 · [saadkamal/opensky v0.9.21](https://github.com/saadkamal/opensky/releases/tag/v0.9.21)
 - 2026-12-30 · [manurueda/dardo v0.5.10](https://github.com/manurueda/dardo/releases/tag/v0.5.10)
@@ -155,14 +156,13 @@ No new entries yet.
 - 2026-12-30 · [isonlycoolie/starfall v0.2.2](https://github.com/isonlycoolie/starfall/releases/tag/v0.2.2)
 - 2026-12-30 · [fundotinc/joyride v0.1.30](https://github.com/fundotinc/joyride/releases/tag/v0.1.30)
 - 2026-12-30 · [eccstartup/desktop-ai v0.18.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.18.1)
-- 2026-12-30 · [colonelpanic8/freefall v0.26.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.26.0)
+- 2026-12-30 · [colonelpanic8/freefall v0.27.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.27.0)
 - 2026-12-30 · [chongyangzhang92-hub/codex-go v0.3.9-build.1121](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1121)
 - 2026-12-30 · [RitvikDayal/spacelaunch v0.15.1](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.15.1)
 - 2026-12-30 · [OttoOps/opendyv v0.48.0](https://github.com/OttoOps/opendyv/releases/tag/v0.48.0)
 - 2026-12-30 · [Mars-CRM-Agent/OpenSkydive v0.1.71](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.71)
 - 2026-12-29 · [wr-web/openskydive v0.1.5](https://github.com/wr-web/openskydive/releases/tag/v0.1.5)
 - 2026-12-29 · [web-casa/divemakeup v0.11.2](https://github.com/web-casa/divemakeup/releases/tag/v0.11.2)
-- 2026-12-29 · [wawo-123/freedive v0.2.3](https://github.com/wawo-123/freedive/releases/tag/v0.2.3)
 - 2026-12-29 · [shivatmax/hey-mint v1.16.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.16.0)
 - 2026-12-29 · [qybaihe/skyphone v0.3.5](https://github.com/qybaihe/skyphone/releases/tag/v0.3.5)
 - 2026-12-29 · [jamesstringer90/appsandbox v0.1.20](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.20)
