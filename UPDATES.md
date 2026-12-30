@@ -162,7 +162,7 @@ No new entries yet.
 - 2026-12-30 · [isonlycoolie/starfall v0.3.1](https://github.com/isonlycoolie/starfall/releases/tag/v0.3.1)
 - 2026-12-30 · [fundotinc/joyride v0.1.30](https://github.com/fundotinc/joyride/releases/tag/v0.1.30)
 - 2026-12-30 · [elreco/opendive v1.11.25](https://github.com/elreco/opendive/releases/tag/v1.11.25)
-- 2026-12-30 · [eccstartup/desktop-ai v0.19.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.19.2)
+- 2026-12-30 · [eccstartup/desktop-ai v0.19.3](https://github.com/eccstartup/desktop-ai/releases/tag/v0.19.3)
 - 2026-12-30 · [cyanseek/OpenSkydive-Windows v0.14.0](https://github.com/cyanseek/OpenSkydive-Windows/releases/tag/v0.14.0)
 - 2026-12-30 · [colonelpanic8/freefall v0.27.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.27.0)
 - 2026-12-30 · [chongyangzhang92-hub/codex-go v0.3.9-build.1122](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1122)
