@@ -148,6 +148,10 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-30 · [isonlycoolie/starfall v0.2.2](https://github.com/isonlycoolie/starfall/releases/tag/v0.2.2)
+- 2026-12-30 · [fundotinc/joyride v0.1.30](https://github.com/fundotinc/joyride/releases/tag/v0.1.30)
+- 2026-12-30 · [eccstartup/desktop-ai v0.16.4](https://github.com/eccstartup/desktop-ai/releases/tag/v0.16.4)
+- 2026-12-30 · [colonelpanic8/freefall v0.25.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.25.0)
 - 2026-12-29 · [wr-web/openskydive v0.1.5](https://github.com/wr-web/openskydive/releases/tag/v0.1.5)
 - 2026-12-29 · [web-casa/divemakeup v0.11.2](https://github.com/web-casa/divemakeup/releases/tag/v0.11.2)
 - 2026-12-29 · [wawo-123/freedive v0.2.3](https://github.com/wawo-123/freedive/releases/tag/v0.2.3)
@@ -157,10 +161,8 @@ No new entries yet.
 - 2026-12-29 · [qybaihe/skyphone v0.3.5](https://github.com/qybaihe/skyphone/releases/tag/v0.3.5)
 - 2026-12-29 · [manurueda/dardo v0.5.9](https://github.com/manurueda/dardo/releases/tag/v0.5.9)
 - 2026-12-29 · [jamesstringer90/appsandbox v0.1.20](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.20)
-- 2026-12-29 · [isonlycoolie/starfall v0.2.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.2.0)
 - 2026-12-29 · [gvbytes/BlueSki V1.1.0](https://github.com/gvbytes/BlueSki/releases/tag/V1.1.0)
 - 2026-12-29 · [getkern/kern v0.64.0](https://github.com/getkern/kern/releases/tag/v0.64.0)
-- 2026-12-29 · [colonelpanic8/freefall v0.24.2](https://github.com/colonelpanic8/freefall/releases/tag/v0.24.2)
 - 2026-12-29 · [chongyangzhang92-hub/codex-go v0.3.9-build.1119](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1119)
 - 2026-12-29 · [YuyanYYt/AirCue v0.6.7](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.7)
 - 2026-12-29 · [RitvikDayal/spacelaunch v0.15.0](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.15.0)
@@ -175,8 +177,6 @@ No new entries yet.
 - 2026-12-28 · [priyanshusaini105/paraglide v0.4.0](https://github.com/priyanshusaini105/paraglide/releases/tag/v0.4.0)
 - 2026-12-28 · [lzx6133-cloud-all/dsh-skydive-win v3.6.2](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v3.6.2)
 - 2026-12-28 · [kenveroworks/benson v1.2.4](https://github.com/kenveroworks/benson/releases/tag/v1.2.4)
-- 2026-12-28 · [fundotinc/joyride v0.1.29](https://github.com/fundotinc/joyride/releases/tag/v0.1.29)
-- 2026-12-28 · [eccstartup/desktop-ai v0.16.3](https://github.com/eccstartup/desktop-ai/releases/tag/v0.16.3)
 - 2026-12-28 · [anycua/kalino v0.2.3](https://github.com/anycua/kalino/releases/tag/v0.2.3)
 - 2026-12-28 · [andrewmlu/parachute v0.2.1](https://github.com/andrewmlu/parachute/releases/tag/v0.2.1)
 - 2026-12-28 · [Valen-Team/open-skydive v0.6.7](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.7)
