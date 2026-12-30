@@ -149,8 +149,8 @@ No new entries yet.
 
 ## Latest releases
 
-- 2026-12-30 · [wawo-123/freedive v0.2.4](https://github.com/wawo-123/freedive/releases/tag/v0.2.4)
-- 2026-12-30 · [walidboulanouar/freefall v0.5.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.5.0)
+- 2026-12-30 · [wawo-123/freedive v0.2.5](https://github.com/wawo-123/freedive/releases/tag/v0.2.5)
+- 2026-12-30 · [walidboulanouar/freefall v0.6.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0)
 - 2026-12-30 · [tamtom/phonedive v1.0.11](https://github.com/tamtom/phonedive/releases/tag/v1.0.11)
 - 2026-12-30 · [saadkamal/opensky v0.9.21](https://github.com/saadkamal/opensky/releases/tag/v0.9.21)
 - 2026-12-30 · [manurueda/dardo v0.5.10](https://github.com/manurueda/dardo/releases/tag/v0.5.10)
@@ -161,9 +161,10 @@ No new entries yet.
 - 2026-12-30 · [fundotinc/joyride v0.1.30](https://github.com/fundotinc/joyride/releases/tag/v0.1.30)
 - 2026-12-30 · [elreco/opendive v1.11.25](https://github.com/elreco/opendive/releases/tag/v1.11.25)
 - 2026-12-30 · [eccstartup/desktop-ai v0.19.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.19.1)
-- 2026-12-30 · [cyanseek/OpenSkydive-Windows v0.13.0](https://github.com/cyanseek/OpenSkydive-Windows/releases/tag/v0.13.0)
+- 2026-12-30 · [cyanseek/OpenSkydive-Windows v0.14.0](https://github.com/cyanseek/OpenSkydive-Windows/releases/tag/v0.14.0)
 - 2026-12-30 · [colonelpanic8/freefall v0.27.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.27.0)
-- 2026-12-30 · [chongyangzhang92-hub/codex-go v0.3.9-build.1121](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1121)
+- 2026-12-30 · [chongyangzhang92-hub/codex-go v0.3.9-build.1122](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1122)
+- 2026-12-30 · [anycua/kalino v0.2.4](https://github.com/anycua/kalino/releases/tag/v0.2.4)
 - 2026-12-30 · [YuyanYYt/AirCue v0.7.1](https://github.com/YuyanYYt/AirCue/releases/tag/v0.7.1)
 - 2026-12-30 · [Valen-Team/open-skydive v0.7.0](https://github.com/Valen-Team/open-skydive/releases/tag/v0.7.0)
 - 2026-12-30 · [Sh1fuIs/urPal fast-v0.7.0](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.7.0)
@@ -184,7 +185,6 @@ No new entries yet.
 - 2026-12-28 · [shenwz1986/skyuse-win v0.6.1-skyuse.8](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.8)
 - 2026-12-28 · [raihankhan-rk/glide v0.11.0](https://github.com/raihankhan-rk/glide/releases/tag/v0.11.0)
 - 2026-12-28 · [priyanshusaini105/paraglide v0.4.0](https://github.com/priyanshusaini105/paraglide/releases/tag/v0.4.0)
-- 2026-12-28 · [anycua/kalino v0.2.3](https://github.com/anycua/kalino/releases/tag/v0.2.3)
 - 2026-12-28 · [andrewmlu/parachute v0.2.1](https://github.com/andrewmlu/parachute/releases/tag/v0.2.1)
 - 2026-12-28 · [ThinkFlowLab/openSkydive v0.3.4](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.4)
 - 2026-12-28 · [MARYCOMPLEX/OpenDive v0.1.0](https://github.com/MARYCOMPLEX/OpenDive/releases/tag/v0.1.0)
