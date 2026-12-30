@@ -148,11 +148,12 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-30 · [saadkamal/opensky v0.9.21](https://github.com/saadkamal/opensky/releases/tag/v0.9.21)
 - 2026-12-30 · [manurueda/dardo v0.5.10](https://github.com/manurueda/dardo/releases/tag/v0.5.10)
 - 2026-12-30 · [kenveroworks/benson v2.0.0](https://github.com/kenveroworks/benson/releases/tag/v2.0.0)
 - 2026-12-30 · [isonlycoolie/starfall v0.2.2](https://github.com/isonlycoolie/starfall/releases/tag/v0.2.2)
 - 2026-12-30 · [fundotinc/joyride v0.1.30](https://github.com/fundotinc/joyride/releases/tag/v0.1.30)
-- 2026-12-30 · [eccstartup/desktop-ai v0.17.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.17.1)
+- 2026-12-30 · [eccstartup/desktop-ai v0.17.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.17.2)
 - 2026-12-30 · [colonelpanic8/freefall v0.26.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.26.0)
 - 2026-12-30 · [RitvikDayal/spacelaunch v0.15.1](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.15.1)
 - 2026-12-30 · [Mars-CRM-Agent/OpenSkydive v0.1.70](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.70)
@@ -161,7 +162,6 @@ No new entries yet.
 - 2026-12-29 · [wawo-123/freedive v0.2.3](https://github.com/wawo-123/freedive/releases/tag/v0.2.3)
 - 2026-12-29 · [walidboulanouar/freefall v0.4.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.4.0)
 - 2026-12-29 · [shivatmax/hey-mint v1.16.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.16.0)
-- 2026-12-29 · [saadkamal/opensky v0.9.20](https://github.com/saadkamal/opensky/releases/tag/v0.9.20)
 - 2026-12-29 · [qybaihe/skyphone v0.3.5](https://github.com/qybaihe/skyphone/releases/tag/v0.3.5)
 - 2026-12-29 · [jamesstringer90/appsandbox v0.1.20](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.20)
 - 2026-12-29 · [gvbytes/BlueSki V1.1.0](https://github.com/gvbytes/BlueSki/releases/tag/V1.1.0)
