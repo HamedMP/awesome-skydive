@@ -148,11 +148,13 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-30 · [manurueda/dardo v0.5.10](https://github.com/manurueda/dardo/releases/tag/v0.5.10)
 - 2026-12-30 · [kenveroworks/benson v2.0.0](https://github.com/kenveroworks/benson/releases/tag/v2.0.0)
 - 2026-12-30 · [isonlycoolie/starfall v0.2.2](https://github.com/isonlycoolie/starfall/releases/tag/v0.2.2)
 - 2026-12-30 · [fundotinc/joyride v0.1.30](https://github.com/fundotinc/joyride/releases/tag/v0.1.30)
-- 2026-12-30 · [eccstartup/desktop-ai v0.17.0](https://github.com/eccstartup/desktop-ai/releases/tag/v0.17.0)
+- 2026-12-30 · [eccstartup/desktop-ai v0.17.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.17.1)
 - 2026-12-30 · [colonelpanic8/freefall v0.26.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.26.0)
+- 2026-12-30 · [RitvikDayal/spacelaunch v0.15.1](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.15.1)
 - 2026-12-30 · [Mars-CRM-Agent/OpenSkydive v0.1.70](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.70)
 - 2026-12-29 · [wr-web/openskydive v0.1.5](https://github.com/wr-web/openskydive/releases/tag/v0.1.5)
 - 2026-12-29 · [web-casa/divemakeup v0.11.2](https://github.com/web-casa/divemakeup/releases/tag/v0.11.2)
@@ -161,13 +163,11 @@ No new entries yet.
 - 2026-12-29 · [shivatmax/hey-mint v1.16.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.16.0)
 - 2026-12-29 · [saadkamal/opensky v0.9.20](https://github.com/saadkamal/opensky/releases/tag/v0.9.20)
 - 2026-12-29 · [qybaihe/skyphone v0.3.5](https://github.com/qybaihe/skyphone/releases/tag/v0.3.5)
-- 2026-12-29 · [manurueda/dardo v0.5.9](https://github.com/manurueda/dardo/releases/tag/v0.5.9)
 - 2026-12-29 · [jamesstringer90/appsandbox v0.1.20](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.20)
 - 2026-12-29 · [gvbytes/BlueSki V1.1.0](https://github.com/gvbytes/BlueSki/releases/tag/V1.1.0)
 - 2026-12-29 · [getkern/kern v0.64.0](https://github.com/getkern/kern/releases/tag/v0.64.0)
 - 2026-12-29 · [chongyangzhang92-hub/codex-go v0.3.9-build.1119](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1119)
 - 2026-12-29 · [YuyanYYt/AirCue v0.6.7](https://github.com/YuyanYYt/AirCue/releases/tag/v0.6.7)
-- 2026-12-29 · [RitvikDayal/spacelaunch v0.15.0](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.15.0)
 - 2026-12-29 · [Projectmonetspace/Jester v0.10.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.10.0)
 - 2026-12-29 · [AlexanderDetkov/droid v0.14](https://github.com/AlexanderDetkov/droid/releases/tag/v0.14)
 - 2026-12-28 · [waple0820/skydive-game-bench v2.0](https://github.com/waple0820/skydive-game-bench/releases/tag/v2.0)
