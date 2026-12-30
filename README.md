@@ -93,6 +93,7 @@ These use an existing Skydive session. Check compatibility and account requireme
 ## Research and benchmarks
 
 - [Realtime-Bench](https://github.com/RealtimeAgents/Realtime-Bench) - Evaluates streaming agents on tasks where timing matters.
+- [TickCUA](https://github.com/sunggukcha/tickcua) - Tests whether a screen agent remembers a brief alert and opens the right report after a simulated job list reorders.
 - [MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) - Experiments with speech, screen changes and actions in parallel.
 - [Agent S](https://github.com/simular-ai/Agent-S) - A reference for comparing desktop agent architectures.
 - [Skysurf demo](https://x.com/jianxliao/status/2133736734785433688) - A research demonstration of simultaneous listening, watching and speaking.
