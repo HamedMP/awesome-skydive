@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [tamtom/phonedive](https://github.com/tamtom/phonedive) · Swift · GPL-3.0 · Related project
 - [nawalmnit/SkyPilot](https://github.com/nawalmnit/SkyPilot) · Kotlin · MIT · Related project
 - [FriedSushi87/mr-handy](https://github.com/FriedSushi87/mr-handy) · TypeScript · MIT · Related project
 - [shenwz1986/skyuse-win](https://github.com/shenwz1986/skyuse-win) · JavaScript · Apache-2.0 · Related project
@@ -150,15 +151,17 @@ No new entries yet.
 
 - 2026-12-30 · [wawo-123/freedive v0.2.4](https://github.com/wawo-123/freedive/releases/tag/v0.2.4)
 - 2026-12-30 · [walidboulanouar/freefall v0.5.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.5.0)
+- 2026-12-30 · [tamtom/phonedive v1.0.9](https://github.com/tamtom/phonedive/releases/tag/v1.0.9)
 - 2026-12-30 · [saadkamal/opensky v0.9.21](https://github.com/saadkamal/opensky/releases/tag/v0.9.21)
 - 2026-12-30 · [manurueda/dardo v0.5.10](https://github.com/manurueda/dardo/releases/tag/v0.5.10)
 - 2026-12-30 · [lzx6133-cloud-all/dsh-skydive-win v4.0.0](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v4.0.0)
 - 2026-12-30 · [kenveroworks/benson v2.0.0](https://github.com/kenveroworks/benson/releases/tag/v2.0.0)
-- 2026-12-30 · [isonlycoolie/starfall v0.2.2](https://github.com/isonlycoolie/starfall/releases/tag/v0.2.2)
+- 2026-12-30 · [isonlycoolie/starfall v0.3.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.3.0)
 - 2026-12-30 · [fundotinc/joyride v0.1.30](https://github.com/fundotinc/joyride/releases/tag/v0.1.30)
 - 2026-12-30 · [eccstartup/desktop-ai v0.18.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.18.1)
 - 2026-12-30 · [colonelpanic8/freefall v0.27.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.27.0)
 - 2026-12-30 · [chongyangzhang92-hub/codex-go v0.3.9-build.1121](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1121)
+- 2026-12-30 · [Valen-Team/open-skydive v0.7.0](https://github.com/Valen-Team/open-skydive/releases/tag/v0.7.0)
 - 2026-12-30 · [RitvikDayal/spacelaunch v0.15.1](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.15.1)
 - 2026-12-30 · [OttoOps/opendyv v0.48.0](https://github.com/OttoOps/opendyv/releases/tag/v0.48.0)
 - 2026-12-30 · [Mars-CRM-Agent/OpenSkydive v0.1.71](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.71)
@@ -180,7 +183,6 @@ No new entries yet.
 - 2026-12-28 · [priyanshusaini105/paraglide v0.4.0](https://github.com/priyanshusaini105/paraglide/releases/tag/v0.4.0)
 - 2026-12-28 · [anycua/kalino v0.2.3](https://github.com/anycua/kalino/releases/tag/v0.2.3)
 - 2026-12-28 · [andrewmlu/parachute v0.2.1](https://github.com/andrewmlu/parachute/releases/tag/v0.2.1)
-- 2026-12-28 · [Valen-Team/open-skydive v0.6.7](https://github.com/Valen-Team/open-skydive/releases/tag/v0.6.7)
 - 2026-12-28 · [ThinkFlowLab/openSkydive v0.3.4](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.3.4)
 - 2026-12-28 · [MARYCOMPLEX/OpenDive v0.1.0](https://github.com/MARYCOMPLEX/OpenDive/releases/tag/v0.1.0)
 - 2026-12-28 · [HosniBelfeki/actilo v0.3.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.3.0)
