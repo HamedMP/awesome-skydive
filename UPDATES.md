@@ -167,7 +167,7 @@ No new entries yet.
 - 2026-12-31 · [Valen-Team/Valen-Skydive v0.7.1](https://github.com/Valen-Team/Valen-Skydive/releases/tag/v0.7.1)
 - 2026-12-31 · [ThinkFlowLab/openSkydive v0.4.0](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.4.0)
 - 2026-12-31 · [Projectmonetspace/Jester v0.12.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.12.0)
-- 2026-12-31 · [Mars-CRM-Agent/OpenSkydive v0.1.76](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.76)
+- 2026-12-31 · [Mars-CRM-Agent/OpenSkydive v0.1.77](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.77)
 - 2026-12-31 · [ImLukeF/scuba v1.0.72](https://github.com/ImLukeF/scuba/releases/tag/v1.0.72)
 - 2026-12-31 · [CiphersLab/Wispx desktop-v0.1.3](https://github.com/CiphersLab/Wispx/releases/tag/desktop-v0.1.3)
 - 2026-12-30 · [walidboulanouar/freefall v0.6.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0)
