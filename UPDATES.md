@@ -149,6 +149,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-31 · [colonelpanic8/freefall v0.27.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.27.1)
 - 2026-12-30 · [wawo-123/freedive v0.2.5](https://github.com/wawo-123/freedive/releases/tag/v0.2.5)
 - 2026-12-30 · [walidboulanouar/freefall v0.6.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0)
 - 2026-12-30 · [tamtom/phonedive v1.0.11](https://github.com/tamtom/phonedive/releases/tag/v1.0.11)
@@ -164,7 +165,6 @@ No new entries yet.
 - 2026-12-30 · [elreco/opendive v1.11.25](https://github.com/elreco/opendive/releases/tag/v1.11.25)
 - 2026-12-30 · [eccstartup/desktop-ai v0.19.3](https://github.com/eccstartup/desktop-ai/releases/tag/v0.19.3)
 - 2026-12-30 · [cyanseek/OpenSkydive-Windows v0.14.0](https://github.com/cyanseek/OpenSkydive-Windows/releases/tag/v0.14.0)
-- 2026-12-30 · [colonelpanic8/freefall v0.27.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.27.0)
 - 2026-12-30 · [chongyangzhang92-hub/codex-go v0.3.9-build.1122](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1122)
 - 2026-12-30 · [anycua/kalino v0.2.5](https://github.com/anycua/kalino/releases/tag/v0.2.5)
 - 2026-12-30 · [YuyanYYt/AirCue v0.7.1](https://github.com/YuyanYYt/AirCue/releases/tag/v0.7.1)
