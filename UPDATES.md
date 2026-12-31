@@ -149,8 +149,10 @@ No new entries yet.
 
 ## Latest releases
 
-- 2026-12-31 · [wawo-123/freedive v0.2.6](https://github.com/wawo-123/freedive/releases/tag/v0.2.6)
+- 2026-12-31 · [wawo-123/freedive v0.2.7](https://github.com/wawo-123/freedive/releases/tag/v0.2.7)
+- 2026-12-31 · [isonlycoolie/starfall v0.4.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.4.0)
 - 2026-12-31 · [colonelpanic8/freefall v0.27.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.27.1)
+- 2026-12-31 · [Projectmonetspace/Jester v0.11.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.11.0)
 - 2026-12-30 · [walidboulanouar/freefall v0.6.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0)
 - 2026-12-30 · [tamtom/phonedive v1.0.11](https://github.com/tamtom/phonedive/releases/tag/v1.0.11)
 - 2026-12-30 · [shreyvaughn/osmodive v0.8.3](https://github.com/shreyvaughn/osmodive/releases/tag/v0.8.3)
@@ -160,7 +162,6 @@ No new entries yet.
 - 2026-12-30 · [lzx6133-cloud-all/dsh-skydive-win v4.0.0](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v4.0.0)
 - 2026-12-30 · [kenveroworks/benson v2.1.0](https://github.com/kenveroworks/benson/releases/tag/v2.1.0)
 - 2026-12-30 · [jamesstringer90/appsandbox v0.1.21](https://github.com/jamesstringer90/appsandbox/releases/tag/v0.1.21)
-- 2026-12-30 · [isonlycoolie/starfall v0.3.1](https://github.com/isonlycoolie/starfall/releases/tag/v0.3.1)
 - 2026-12-30 · [fundotinc/joyride v0.1.30](https://github.com/fundotinc/joyride/releases/tag/v0.1.30)
 - 2026-12-30 · [elreco/opendive v1.11.25](https://github.com/elreco/opendive/releases/tag/v1.11.25)
 - 2026-12-30 · [eccstartup/desktop-ai v0.19.3](https://github.com/eccstartup/desktop-ai/releases/tag/v0.19.3)
@@ -178,7 +179,6 @@ No new entries yet.
 - 2026-12-29 · [qybaihe/skyphone v0.3.5](https://github.com/qybaihe/skyphone/releases/tag/v0.3.5)
 - 2026-12-29 · [gvbytes/BlueSki V1.1.0](https://github.com/gvbytes/BlueSki/releases/tag/V1.1.0)
 - 2026-12-29 · [getkern/kern v0.64.0](https://github.com/getkern/kern/releases/tag/v0.64.0)
-- 2026-12-29 · [Projectmonetspace/Jester v0.10.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.10.0)
 - 2026-12-29 · [AlexanderDetkov/droid v0.14](https://github.com/AlexanderDetkov/droid/releases/tag/v0.14)
 - 2026-12-28 · [waple0820/skydive-game-bench v2.0](https://github.com/waple0820/skydive-game-bench/releases/tag/v2.0)
 - 2026-12-28 · [simplexai-labs/linger-skydive v0.3.6](https://github.com/simplexai-labs/linger-skydive/releases/tag/v0.3.6)
