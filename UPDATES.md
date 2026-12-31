@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [RealtimeAgents/tide](https://github.com/RealtimeAgents/tide) · Python · Apache-2.0 · Related project
 - [hawerjamon/freefall](https://github.com/hawerjamon/freefall) · Python · MIT · Related project
 - [tamtom/phonedive](https://github.com/tamtom/phonedive) · Swift · GPL-3.0 · Related project
 - [nawalmnit/SkyPilot](https://github.com/nawalmnit/SkyPilot) · Kotlin · MIT · Related project
@@ -157,15 +158,16 @@ No new entries yet.
 - 2026-12-31 · [shenwz1986/skyuse-win v0.6.1-skyuse.11](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.11)
 - 2026-12-31 · [manurueda/dardo v0.6.2](https://github.com/manurueda/dardo/releases/tag/v0.6.2)
 - 2026-12-31 · [isonlycoolie/starfall v0.4.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.4.0)
+- 2026-12-31 · [icodehq/icode-dive v0.5.20](https://github.com/icodehq/icode-dive/releases/tag/v0.5.20)
 - 2026-12-31 · [elreco/opendive v1.11.27](https://github.com/elreco/opendive/releases/tag/v1.11.27)
 - 2026-12-31 · [eccstartup/desktop-ai v0.19.5](https://github.com/eccstartup/desktop-ai/releases/tag/v0.19.5)
 - 2026-12-31 · [colonelpanic8/freefall v0.28.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.28.0)
-- 2026-12-31 · [chongyangzhang92-hub/codex-go v0.3.9-build.1129](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1129)
+- 2026-12-31 · [chongyangzhang92-hub/codex-go v0.3.9-build.1130](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1130)
 - 2026-12-31 · [YuyanYYt/AirCue v0.7.2](https://github.com/YuyanYYt/AirCue/releases/tag/v0.7.2)
 - 2026-12-31 · [Valen-Team/Valen-Skydive v0.7.1](https://github.com/Valen-Team/Valen-Skydive/releases/tag/v0.7.1)
 - 2026-12-31 · [ThinkFlowLab/openSkydive v0.4.0](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.4.0)
 - 2026-12-31 · [Projectmonetspace/Jester v0.12.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.12.0)
-- 2026-12-31 · [Mars-CRM-Agent/OpenSkydive v0.1.75](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.75)
+- 2026-12-31 · [Mars-CRM-Agent/OpenSkydive v0.1.76](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.76)
 - 2026-12-31 · [ImLukeF/scuba v1.0.72](https://github.com/ImLukeF/scuba/releases/tag/v1.0.72)
 - 2026-12-31 · [CiphersLab/Wispx desktop-v0.1.3](https://github.com/CiphersLab/Wispx/releases/tag/desktop-v0.1.3)
 - 2026-12-30 · [walidboulanouar/freefall v0.6.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0)
@@ -197,7 +199,6 @@ No new entries yet.
 - 2026-12-27 · [priyanshusta/ZEHEN v0.6.0](https://github.com/priyanshusta/ZEHEN/releases/tag/v0.6.0)
 - 2026-12-27 · [molly554/whiteboard-ai-tutor v0.5.0](https://github.com/molly554/whiteboard-ai-tutor/releases/tag/v0.5.0)
 - 2026-12-27 · [lexmount/livestage v0.6.1](https://github.com/lexmount/livestage/releases/tag/v0.6.1)
-- 2026-12-27 · [icodehq/icode-dive v0.5.19](https://github.com/icodehq/icode-dive/releases/tag/v0.5.19)
 - 2026-12-27 · [huangciallo67-dotcom/freefall-windows v3.8.0](https://github.com/huangciallo67-dotcom/freefall-windows/releases/tag/v3.8.0)
 - 2026-12-27 · [akhileshchandaluri/Tara v0.10.8](https://github.com/akhileshchandaluri/Tara/releases/tag/v0.10.8)
 - 2026-12-27 · [Wangnov/skydive-cli v0.3.1](https://github.com/Wangnov/skydive-cli/releases/tag/v0.3.1)
