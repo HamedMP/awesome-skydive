@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [hawerjamon/freefall](https://github.com/hawerjamon/freefall) · Python · MIT · Related project
 - [tamtom/phonedive](https://github.com/tamtom/phonedive) · Swift · GPL-3.0 · Related project
 - [nawalmnit/SkyPilot](https://github.com/nawalmnit/SkyPilot) · Kotlin · MIT · Related project
 - [FriedSushi87/mr-handy](https://github.com/FriedSushi87/mr-handy) · TypeScript · MIT · Related project
@@ -231,6 +232,7 @@ No new entries yet.
 - 2026-12-22 · [terencela/spacedive v0.5.10](https://github.com/terencela/spacedive/releases/tag/v0.5.10)
 - 2026-12-22 · [ppmpreetham/plonk v0.1.2](https://github.com/ppmpreetham/plonk/releases/tag/v0.1.2)
 - 2026-12-22 · [nawalmnit/SkyPilot v1.1.0](https://github.com/nawalmnit/SkyPilot/releases/tag/v1.1.0)
+- 2026-12-22 · [hawerjamon/freefall v3.3.0](https://github.com/hawerjamon/freefall/releases/tag/v3.3.0)
 - 2026-12-22 · [erusev/Dive v0.1.0](https://github.com/erusev/Dive/releases/tag/v0.1.0)
 - 2026-12-22 · [Nexting-ai/open-skydive v0.9.1](https://github.com/Nexting-ai/open-skydive/releases/tag/v0.9.1)
 - 2026-12-22 · [DollarAkshay/Windows-Skydive v0.2.3](https://github.com/DollarAkshay/Windows-Skydive/releases/tag/v0.2.3)
