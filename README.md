@@ -4,7 +4,7 @@
 
 Skydive lets you talk while an agent follows your screen, points things out and takes actions. Start with a task, watch the original demo, then look at where the user had to step in.
 
-**[1,288 task observations](USE-CASES.md)** · **[56 project comparisons](PROJECTS.md)** · **[63 blocked cases](cases/blocked.md)** · [Suggest a project](contributing.md)
+**[1,288 task observations](USE-CASES.md)** · **[57 project comparisons](PROJECTS.md)** · **[63 blocked cases](cases/blocked.md)** · [Suggest a project](contributing.md)
 
 [Latest additions](UPDATES.md) · New projects, release links and public X demos from the monitored indexes. Updated hourly when there are changes.
 
@@ -26,7 +26,7 @@ Skydive lets you talk while an agent follows your screen, points things out and 
 
 - [Meet Skydive](https://openai.com/index/meet-skydive/) - OpenAI’s introduction to voice, screen context and live computer use.
 - [Windows announcement](https://x.com/OpenAIDevs/status/2134039628982423836) - Windows rollout and access details at launch.
-- [Choose a project](PROJECTS.md) - Compare 45 alternatives, four specialized tools and seven clients by stack, license, strengths and limitations.
+- [Choose a project](PROJECTS.md) - Compare 46 alternatives, four specialized tools and seven clients by stack, license, strengths and limitations.
 - [Browse by task](USE-CASES.md) - Explore 37 categories with original sources and reported outcomes.
 
 ## Use cases
