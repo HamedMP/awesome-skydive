@@ -149,8 +149,8 @@ No new entries yet.
 
 ## Latest releases
 
+- 2026-12-31 · [wawo-123/freedive v0.2.6](https://github.com/wawo-123/freedive/releases/tag/v0.2.6)
 - 2026-12-31 · [colonelpanic8/freefall v0.27.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.27.1)
-- 2026-12-30 · [wawo-123/freedive v0.2.5](https://github.com/wawo-123/freedive/releases/tag/v0.2.5)
 - 2026-12-30 · [walidboulanouar/freefall v0.6.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0)
 - 2026-12-30 · [tamtom/phonedive v1.0.11](https://github.com/tamtom/phonedive/releases/tag/v1.0.11)
 - 2026-12-30 · [shreyvaughn/osmodive v0.8.3](https://github.com/shreyvaughn/osmodive/releases/tag/v0.8.3)
