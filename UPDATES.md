@@ -154,7 +154,7 @@ No new entries yet.
 - 2026-12-31 · [shivatmax/hey-mint v1.21.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.21.0)
 - 2026-12-31 · [isonlycoolie/starfall v0.4.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.4.0)
 - 2026-12-31 · [eccstartup/desktop-ai v0.19.4](https://github.com/eccstartup/desktop-ai/releases/tag/v0.19.4)
-- 2026-12-31 · [colonelpanic8/freefall v0.27.1](https://github.com/colonelpanic8/freefall/releases/tag/v0.27.1)
+- 2026-12-31 · [colonelpanic8/freefall v0.28.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.28.0)
 - 2026-12-31 · [chongyangzhang92-hub/codex-go v0.3.9-build.1125](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1125)
 - 2026-12-31 · [YuyanYYt/AirCue v0.7.2](https://github.com/YuyanYYt/AirCue/releases/tag/v0.7.2)
 - 2026-12-31 · [Projectmonetspace/Jester v0.11.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.11.0)
