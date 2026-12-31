@@ -152,7 +152,7 @@ No new entries yet.
 
 - 2026-12-31 · [web-casa/divemakeup v0.12.0](https://github.com/web-casa/divemakeup/releases/tag/v0.12.0)
 - 2026-12-31 · [wawo-123/freedive v0.2.7](https://github.com/wawo-123/freedive/releases/tag/v0.2.7)
-- 2026-12-31 · [shivatmax/hey-mint v1.21.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.21.0)
+- 2026-12-31 · [shivatmax/hey-mint v1.22.0](https://github.com/shivatmax/hey-mint/releases/tag/v1.22.0)
 - 2026-12-31 · [shenwz1986/skyuse-win v0.6.1-skyuse.11](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.11)
 - 2026-12-31 · [isonlycoolie/starfall v0.4.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.4.0)
 - 2026-12-31 · [elreco/opendive v1.11.27](https://github.com/elreco/opendive/releases/tag/v1.11.27)
