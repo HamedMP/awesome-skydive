@@ -8,6 +8,95 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 
 ## New demos
 
+- [Practice chess openings on a learning board](https://x.com/thehamedmp/status/2134683566714048541) · &#64;thehamedmp · Partial · SD-1782
+- [Draw an on&#45;screen guide to Tokyo Tower](https://x.com/Tattsu_0722/status/2135285968483815729) · &#64;Tattsu_0722 · Reported done · SD-1781
+- [Leave a beat&#45;making session to Skydive](https://x.com/kwuchu/status/2134822954269651089) · &#64;kwuchu · Partial · SD-1780
+- [Publish the very post that describes the demonstration](https://x.com/4_Ben_Media/status/2135466355076043057) · &#64;4_Ben_Media · Reported done · SD-1779
+- [Describe a video upload instead of navigating the form](https://x.com/DarrenTheLi/status/2135287331963744398) · &#64;DarrenTheLi · Reported done · SD-1778
+- [Read activity and draft replies on X from Windows](https://x.com/NoBestAllGood/status/2134942972525654230) · &#64;NoBestAllGood · Partial · SD-1777
+- [Use Claude through Skydive to make a reverse&#45;fireworks game](https://x.com/iwaken71/status/2135451489451815325) · &#64;iwaken71 · Reported done · SD-1776
+- [Screen hundreds of film scans in Lightroom](https://x.com/heshie/status/2137749251526705385) · &#64;heshie · Partial · SD-1775
+- [Request an editorial look for one photo](https://x.com/ashebytes/status/2134058045990736185) · &#64;ashebytes · Partial · SD-1774
+- [Grow a pricing table on a blank OneNote page](https://x.com/akira_papa_IT/status/2134746157280624773) · &#64;akira_papa_IT · Reported done · SD-1773
+- [Take a hundred&#45;question membership quiz through a mirrored phone](https://x.com/named_Das/status/2135752486690738403) · &#64;named_Das · Reported done · SD-1772
+- [Tidy an in&#45;game inventory in Escape from Tarkov](https://x.com/GavinRayDev/status/2135860507789889671) · &#64;GavinRayDev · Partial · SD-1771
+- [Build a down&#45;jacket comparison before ordering](https://x.com/ketchupz1999/status/2134647211443237018) · &#64;ketchupz1999 · Reported done · SD-1770
+- [Reach a 4096 tile before running out of undos](https://x.com/0xsidzsh/status/2134835160046600663) · &#64;0xsidzsh · Reported done · SD-1769
+- [Prepare an ad campaign with a daily budget ceiling](https://x.com/imjonathanacuna/status/2135466873990894023) · &#64;imjonathanacuna · Partial · SD-1768
+- [Ask for one Mac window in each quadrant](https://x.com/devjaime_ai/status/2136692318266650704) · &#64;devjaime_ai · Partial · SD-1767
+- [Build a twelve&#45;tooth gear without a library part](https://x.com/bniewood/status/2135047664308048171) · &#64;bniewood · Partial · SD-1766
+- [Send a spoken object design to a 3D printer](https://x.com/TUPROFESORIA/status/2138278968017187272) · &#64;TUPROFESORIA · Reported done · SD-1765
+- [Center a simulated camera view by steering the scope](https://x.com/NamkeeOh/status/2134340493387747639) · &#64;NamkeeOh · Reported done · SD-1764
+- [Seat a wheel on a motor shaft using screen buttons](https://x.com/gehao_zhang_/status/2133684931205451795) · &#64;gehao_zhang_ · Reported done · SD-1763
+- [Try to clear obstacles in Chrome Dino](https://x.com/miteshxai/status/2134604996734034047) · &#64;miteshxai · Partial · SD-1762
+- [Bring Claude into a design session in Riffon](https://x.com/nikhilshares/status/2134602466817884163) · &#64;nikhilshares · Reported done · SD-1761
+- [Compare ski&#45;trip rentals while watching football](https://x.com/SchoenfeldTeddy/status/2134731320899064119) · &#64;SchoenfeldTeddy · Partial · SD-1760
+- [Give spoken editing directions for The Genie Show](https://x.com/osidenko_/status/2133726102430405111) · &#64;osidenko_ · Partial · SD-1759
+- [Set up domain records for Sceneplot email](https://x.com/Mhstr_unique/status/2135075344403042742) · &#64;Mhstr_unique · Partial · SD-1758
+- [Compare kayak highlights with and without dialogue](https://x.com/cheneypiano/status/2133713864487240104) · &#64;cheneypiano · Partial · SD-1757
+- [Close the overlay while the agent is still working](https://x.com/akira_papa_IT/status/2134387041043730918) · &#64;akira_papa_IT · Reported done · SD-1756
+- [Question interpolated scores as a chart takes shape](https://x.com/ChrisGPT/status/2133488718572851489) · &#64;ChrisGPT · Partial · SD-1755
+- [Follow the report of a first win through a later loss](https://x.com/AionForge/status/2137994365645496521) · &#64;AionForge · Reported done · SD-1754
+- [Write design prompts for the way a page unfolds](https://x.com/Aweracker_Yash/status/2139007750596395478) · &#64;Aweracker_Yash · Reported done · SD-1753
+- [Direct a cover in Paint during a Spanish&#45;language show](https://x.com/LudwigZuluaga/status/2139036428017582301) · &#64;LudwigZuluaga · Reported done · SD-1752
+- [Compile a top ten from a year of personal purchases](https://x.com/ktyshmz/status/2139010704946663624) · &#64;ktyshmz · Reported done · SD-1751
+- [Challenge a card demo and watch two editing apps open](https://x.com/77angelxx/status/2139027756264669501) · &#64;77angelxx · Partial · SD-1750
+- [Check a site archive after changing an old listing](https://x.com/maxiaobang7/status/2134593696851263543) · &#64;maxiaobang7 · Partial · SD-1749
+- [Finish a level with the player off the controls](https://x.com/maneetks/status/2135423117942280411) · &#64;maneetks · Reported done · SD-1725
+- [Prepare an app for the store and pause at the legal terms](https://x.com/lovish888/status/2134668492154798171) · &#64;lovish888 · Reported done · SD-1724
+- [Share a homework flowchart from the drawing canvas](https://x.com/iamvaarr/status/2135371467055648916) · &#64;iamvaarr · Reported done · SD-1723
+- [Substitute a browser drawing app for missing Paint](https://x.com/yasiten/status/2135057568154407119) · &#64;yasiten · Reported done · SD-1722
+- [Set up a recording of just the active browser window](https://x.com/Nickorific_Nick/status/2134388724226208033) · &#64;Nickorific_Nick · Reported done · SD-1721
+- [Work through a four&#45;hour family interview](https://x.com/sidyadav/status/2135148400941420892) · &#64;sidyadav · Partial · SD-1720
+- [Have an ad creator flag its own unfinished draft](https://x.com/Vosikkk/status/2134742245744279907) · &#64;Vosikkk · Partial · SD-1719
+- [Exclude blurred helmets during a photo review](https://x.com/spacevision/status/2134458845397397934) · &#64;spacevision · Partial · SD-1718
+- [Group five years of receipt photos before deletion](https://x.com/JVB_EventsPro/status/2134461424080654407) · &#64;JVB_EventsPro · Partial · SD-1717
+- [Condense five home screens to two](https://x.com/daniallqureshi/status/2134722901370720703) · &#64;daniallqureshi · Reported done · SD-1716
+- [Edit on the iPhone and export from the Mac session](https://x.com/taa0802/status/2134541407578984706) · &#64;taa0802 · Reported done · SD-1715
+- [Find the active microphone in a two&#45;screen recording setup](https://x.com/fadi_zuabi/status/2134471675328729140) · &#64;fadi_zuabi · Reported done · SD-1714
+- [Ask for app updates and get the screenshot tool](https://x.com/sunnny1583/status/2134584593592291581) · &#64;sunnny1583 · Partial · SD-1713
+- [Plan a hand gesture sequence and run it on a robot](https://x.com/XynovaRobotics/status/2133646410855895121) · &#64;XynovaRobotics · Reported done · SD-1712
+- [Use a camera shutter as push&#45;to&#45;talk while walking](https://x.com/FedeZimer/status/2134447209752228345) · &#64;FedeZimer · Reported done · SD-1711
+- [Conduct a Logic Pro session with gestures on camera](https://x.com/iambenslater/status/2135474143734927456) · &#64;iambenslater · Partial · SD-1710
+- [Explain a preferred pitch correction in Melodyne](https://x.com/modulo2008/status/2134673917440913518) · &#64;modulo2008 · Partial · SD-1709
+- [Describe a gate effect and let the assistant find a tool](https://x.com/TO_on_Tap/status/2135481330141934045) · &#64;TO_on_Tap · Reported done · SD-1708
+- [Talk through mix choices while the session continues](https://x.com/alicejchang/status/2134407885912216015) · &#64;alicejchang · Partial · SD-1707
+- [Ask for manual transitions near 127 BPM](https://x.com/Dr_Puri/status/2135170958780719292) · &#64;Dr_Puri · Reported done · SD-1706
+- [Mask personal details while editing a style comparison](https://x.com/EianLu/status/2134509598757294151) · &#64;EianLu · Reported done · SD-1705
+- [React to a full board while following a pre&#45;match plan](https://x.com/xiaojimaifx/status/2134624617813946387) · &#64;xiaojimaifx · Reported done · SD-1704
+- [Race the host over three green&#45;light trials each](https://x.com/altryne/status/2134525307021652090) · &#64;altryne · Partial · SD-1703
+- [Catch a spoken column name that conflicts with the list](https://x.com/sharepointfocus/status/2135554207126376951) · &#64;sharepointfocus · Partial · SD-1702
+- [Try ring toss with a humanoid robot](https://x.com/boosterobotics/status/2135680997341684206) · &#64;boosterobotics · Unclear · SD-1701
+- [Compare small arm movements with a pickup helper](https://x.com/rudymonga/status/2137226242495521180) · &#64;rudymonga · Reported done · SD-1700
+- [Move fruit into a basket with optional spoken hints](https://x.com/oggata/status/2135683978866958575) · &#64;oggata · Reported done · SD-1699
+- [Ask delivery robots to speed up in a simulator](https://x.com/zachrash/status/2136911368297349495) · &#64;zachrash · Partial · SD-1698
+- [Try to lift a cup through a keyboard interface](https://x.com/mzhao1599/status/2133684753454739841) · &#64;mzhao1599 · Partial · SD-1697
+- [Draw a simple sketch directly in Photoshop](https://x.com/MrGafish/status/2135188771205464205) · &#64;MrGafish · Reported done · SD-1651
+- [Check for an included shelf before buying a rack](https://x.com/Vosikkk/status/2135340355943809292) · &#64;Vosikkk · Reported done · SD-1650
+- [Decline a shared copy and mark 79 items for redaction](https://x.com/will_luttrell/status/2135406005941084244) · &#64;will_luttrell · Reported done · SD-1649
+- [Dictate a contract view while Skydive types into Copilot](https://x.com/sharepointfocus/status/2135466866160415107) · &#64;sharepointfocus · Reported done · SD-1648
+- [Learn an attack from the tutorial but misread the recipe](https://x.com/neetrabbit_/status/2135639090427289985) · &#64;neetrabbit_ · Partial · SD-1647
+- [Listen to the exercise and answer aloud while reading the pattern](https://x.com/Bashtovoj/status/2135703801210519853) · &#64;Bashtovoj · Reported done · SD-1646
+- [Turn the map with a spoken two&#45;finger gesture](https://x.com/eatrabbi/status/2135786997478494424) · &#64;eatrabbi · Reported done · SD-1645
+- [Find a picture of a particular skirt inside a video](https://x.com/alexa_griffith_/status/2137606813281370503) · &#64;alexa_griffith_ · Reported done · SD-1644
+- [Give a painting tool a second minute](https://x.com/thevrpill/status/2138289004579865072) · &#64;thevrpill · Reported done · SD-1643
+- [Get a late dinner through a mirrored ordering app](https://x.com/ann_nnng/status/2138537569873010999) · &#64;ann_nnng · Reported done · SD-1642
+- [Click on the color change and report a 490 ms result](https://x.com/pallavmac/status/2133753731065741409) · &#64;pallavmac · Reported done · SD-1641
+- [Remove a microphone from a recorded shot](https://x.com/lenadroid/status/2133307301297819740) · &#64;lenadroid · Reported done · SD-1640
+- [Ask for an EQ adjustment during a session](https://x.com/nwrecordings/status/2135189980876272045) · &#64;nwrecordings · Partial · SD-1639
+- [Rendezvous with a station in Kerbin orbit](https://x.com/LukeLeisher/status/2135210125476635115) · &#64;LukeLeisher · Reported done · SD-1638
+- [Compare two phone launches after spoken requests](https://x.com/VTeYeDu/status/2135268567578980611) · &#64;VTeYeDu · Unclear · SD-1637
+- [Teach a repeatable combat sequence on a mirrored phone](https://x.com/FgoAca/status/2135272081634087208) · &#64;FgoAca · Reported done · SD-1636
+- [Give live hints against a hard Red Alert opponent](https://x.com/WIngenieur/status/2135403211271921804) · &#64;WIngenieur · Blocked · SD-1635
+- [Race on a Switch through an emulated controller](https://x.com/maddiedreese/status/2133696374533410940) · &#64;maddiedreese · Reported done · SD-1634
+- [Miss a moving pick and finish second with two human takeovers](https://x.com/jev_chat/status/2135698659581043050) · &#64;jev_chat · Partial · SD-1633
+- [Pose a game character and export it with a rig](https://x.com/tuncerdeniz/status/2136943636986356108) · &#64;tuncerdeniz · Reported done · SD-1632
+- [Lay out a six&#45;by&#45;three&#45;metre kitchen by voice](https://x.com/constructortips/status/2137654833607786735) · &#64;constructortips · Unclear · SD-1631
+- [Build and install a shared reading app for a robotics course](https://x.com/gauravisnotme/status/2137716493160993228) · &#64;gauravisnotme · Reported done · SD-1630
+- [Try a French lesson that needs a microphone](https://x.com/monrother_harry/status/2137951497501778134) · &#64;monrother_harry · Blocked · SD-1629
+- [Find the shrine office with a map beside the viewer](https://x.com/sakkaFlow/status/2138128381048946977) · &#64;sakkaFlow · Reported done · SD-1628
+- [Catch an overlooked comment behind a translation](https://x.com/JacqBots/status/2137376034701836469) · &#64;JacqBots · Reported done · SD-1627
+- [Restore a broken inventory reorder workflow](https://x.com/ArtiKenCEO/status/2138405603839967711) · &#64;ArtiKenCEO · Reported done · SD-1626
 - [Hand off the mouse while narrating a software demonstration](https://x.com/itaysk/status/2137259273012785229) · &#64;itaysk · Reported done · SD-1456
 - [Triage messages and agent threads from one inbox](https://x.com/SavannahFeder/status/2133144495697039370) · &#64;SavannahFeder · Partial · SD-1455
 - [Operate a phone game from a mirrored MacBook window](https://x.com/FEF_AI/status/2138159488486305817) · &#64;FEF_AI · Partial · SD-1454
@@ -207,7 +296,7 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 - 2027-01-01 · [SiluPanda/deskmage v0.3.7](https://github.com/SiluPanda/deskmage/releases/tag/v0.3.7)
 - 2027-01-01 · [Projectmonetspace/Jester v0.13.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.13.0)
 - 2027-01-01 · [MoYeRanqianzhi/CyberHand v0.1.0-alpha.23](https://github.com/MoYeRanqianzhi/CyberHand/releases/tag/v0.1.0-alpha.23)
-- 2027-01-01 · [Mars-CRM-Agent/OpenSkydive v0.1.85](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.85)
+- 2027-01-01 · [Mars-CRM-Agent/OpenSkydive v0.1.86](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.86)
 - 2027-01-01 · [HosniBelfeki/actilo v0.5.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.5.0)
 - 2027-01-01 · [CL0UD6LOCK/openskydive-for-windows v0.12.0](https://github.com/CL0UD6LOCK/openskydive-for-windows/releases/tag/v0.12.0)
 - 2026-12-31 · [web-casa/divemakeup v0.12.0](https://github.com/web-casa/divemakeup/releases/tag/v0.12.0)
