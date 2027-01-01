@@ -169,7 +169,7 @@ No new entries yet.
 - 2027-01-01 · [isonlycoolie/starfall v0.5.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.5.0)
 - 2027-01-01 · [eccstartup/desktop-ai v0.20.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.20.2)
 - 2027-01-01 · [SiluPanda/deskmage v0.3.7](https://github.com/SiluPanda/deskmage/releases/tag/v0.3.7)
-- 2027-01-01 · [Mars-CRM-Agent/OpenSkydive v0.1.83](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.83)
+- 2027-01-01 · [Mars-CRM-Agent/OpenSkydive v0.1.84](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.84)
 - 2027-01-01 · [CL0UD6LOCK/openskydive-for-windows v0.12.0](https://github.com/CL0UD6LOCK/openskydive-for-windows/releases/tag/v0.12.0)
 - 2026-12-31 · [web-casa/divemakeup v0.12.0](https://github.com/web-casa/divemakeup/releases/tag/v0.12.0)
 - 2026-12-31 · [wawo-123/freedive v0.2.7](https://github.com/wawo-123/freedive/releases/tag/v0.2.7)
