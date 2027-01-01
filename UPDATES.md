@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [toolod-glitch/freefall_mac](https://github.com/toolod-glitch/freefall_mac) · Python · MIT · Related project
 - [rosasynthesiz/handsflight](https://github.com/rosasynthesiz/handsflight) · Swift · MIT · Related project
 - [SII-ESILab/g1d-skydive](https://github.com/SII-ESILab/g1d-skydive) · Python · MIT · Client or integration
 - [SiluPanda/deskmage](https://github.com/SiluPanda/deskmage) · Rust · Apache-2.0 · Related project
@@ -170,7 +171,8 @@ No new entries yet.
 - 2027-01-01 · [isonlycoolie/starfall v0.5.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.5.0)
 - 2027-01-01 · [eccstartup/desktop-ai v0.20.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.20.2)
 - 2027-01-01 · [SiluPanda/deskmage v0.3.7](https://github.com/SiluPanda/deskmage/releases/tag/v0.3.7)
-- 2027-01-01 · [Projectmonetspace/Jester v0.12.1](https://github.com/Projectmonetspace/Jester/releases/tag/v0.12.1)
+- 2027-01-01 · [Projectmonetspace/Jester v0.12.2](https://github.com/Projectmonetspace/Jester/releases/tag/v0.12.2)
+- 2027-01-01 · [MoYeRanqianzhi/CyberHand v0.1.0-alpha.23](https://github.com/MoYeRanqianzhi/CyberHand/releases/tag/v0.1.0-alpha.23)
 - 2027-01-01 · [Mars-CRM-Agent/OpenSkydive v0.1.84](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.84)
 - 2027-01-01 · [CL0UD6LOCK/openskydive-for-windows v0.12.0](https://github.com/CL0UD6LOCK/openskydive-for-windows/releases/tag/v0.12.0)
 - 2026-12-31 · [web-casa/divemakeup v0.12.0](https://github.com/web-casa/divemakeup/releases/tag/v0.12.0)
@@ -187,7 +189,6 @@ No new entries yet.
 - 2026-12-31 · [YuyanYYt/AirCue v0.7.2](https://github.com/YuyanYYt/AirCue/releases/tag/v0.7.2)
 - 2026-12-31 · [Valen-Team/Valen-Skydive v0.7.1](https://github.com/Valen-Team/Valen-Skydive/releases/tag/v0.7.1)
 - 2026-12-31 · [ThinkFlowLab/openSkydive v0.4.0](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.4.0)
-- 2026-12-31 · [MoYeRanqianzhi/CyberHand v0.1.0-alpha.21](https://github.com/MoYeRanqianzhi/CyberHand/releases/tag/v0.1.0-alpha.21)
 - 2026-12-31 · [ImLukeF/scuba v1.0.72](https://github.com/ImLukeF/scuba/releases/tag/v1.0.72)
 - 2026-12-31 · [HosniBelfeki/actilo v0.4.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.4.0)
 - 2026-12-31 · [CiphersLab/Wispx desktop-v0.1.3](https://github.com/CiphersLab/Wispx/releases/tag/desktop-v0.1.3)
