@@ -166,6 +166,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2027-01-01 · [lymvista/DeskDive v0.6.0-rc1](https://github.com/lymvista/DeskDive/releases/tag/v0.6.0-rc1)
 - 2027-01-01 · [isonlycoolie/starfall v0.5.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.5.0)
 - 2027-01-01 · [eccstartup/desktop-ai v0.20.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.20.2)
 - 2027-01-01 · [SiluPanda/deskmage v0.3.7](https://github.com/SiluPanda/deskmage/releases/tag/v0.3.7)
@@ -229,7 +230,6 @@ No new entries yet.
 - 2026-12-27 · [FangKuaiAAA/DSDiveX 0.4.1](https://github.com/FangKuaiAAA/DSDiveX/releases/tag/0.4.1)
 - 2026-12-26 · [skydivelight/SkydiveLight native-linux-x64-rtc-0.25.0-767b0e8de69e](https://github.com/skydivelight/SkydiveLight/releases/tag/native-linux-x64-rtc-0.25.0-767b0e8de69e)
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
-- 2026-12-26 · [lymvista/DeskDive v0.5.2](https://github.com/lymvista/DeskDive/releases/tag/v0.5.2)
 - 2026-12-26 · [fivetaku/bungee v0.1.1](https://github.com/fivetaku/bungee/releases/tag/v0.1.1)
 - 2026-12-26 · [Yusuf-Yonturk/skytux v0.3.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.3.0)
 - 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
