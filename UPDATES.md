@@ -12,6 +12,7 @@ No new entries yet.
 
 ## New projects
 
+- [faysaliteng/swoopdive](https://github.com/faysaliteng/swoopdive) · Rust · MIT · Related project
 - [oussama2210/skymit](https://github.com/oussama2210/skymit) · Rust · MIT · Related project
 - [vibheksoni/skydive-sdk](https://github.com/vibheksoni/skydive-sdk) · Python · MIT · Related project
 - [toolod-glitch/freefall_mac](https://github.com/toolod-glitch/freefall_mac) · Python · MIT · Related project
@@ -169,11 +170,13 @@ No new entries yet.
 
 ## Latest releases
 
+- 2027-01-01 · [tamtom/phonedive v1.0.12](https://github.com/tamtom/phonedive/releases/tag/v1.0.12)
 - 2027-01-01 · [oussama2210/skymit v0.2.0](https://github.com/oussama2210/skymit/releases/tag/v0.2.0)
-- 2027-01-01 · [lymvista/DeskDive v0.6.0-rc1](https://github.com/lymvista/DeskDive/releases/tag/v0.6.0-rc1)
+- 2027-01-01 · [lymvista/DeskDive v0.6.0-rc2](https://github.com/lymvista/DeskDive/releases/tag/v0.6.0-rc2)
 - 2027-01-01 · [isonlycoolie/starfall v0.5.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.5.0)
 - 2027-01-01 · [elreco/opendive v1.11.28](https://github.com/elreco/opendive/releases/tag/v1.11.28)
 - 2027-01-01 · [eccstartup/desktop-ai v0.20.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.20.2)
+- 2027-01-01 · [chongyangzhang92-hub/codex-go v0.4.0-build.1131](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.4.0-build.1131)
 - 2027-01-01 · [SiluPanda/deskmage v0.3.7](https://github.com/SiluPanda/deskmage/releases/tag/v0.3.7)
 - 2027-01-01 · [Projectmonetspace/Jester v0.12.2](https://github.com/Projectmonetspace/Jester/releases/tag/v0.12.2)
 - 2027-01-01 · [MoYeRanqianzhi/CyberHand v0.1.0-alpha.23](https://github.com/MoYeRanqianzhi/CyberHand/releases/tag/v0.1.0-alpha.23)
@@ -188,15 +191,14 @@ No new entries yet.
 - 2026-12-31 · [manurueda/dardo v0.6.2](https://github.com/manurueda/dardo/releases/tag/v0.6.2)
 - 2026-12-31 · [icodehq/icode-dive v0.5.20](https://github.com/icodehq/icode-dive/releases/tag/v0.5.20)
 - 2026-12-31 · [ferdousmikdad/Mikuda v0.6.0](https://github.com/ferdousmikdad/Mikuda/releases/tag/v0.6.0)
+- 2026-12-31 · [faysaliteng/swoopdive v0.15.5](https://github.com/faysaliteng/swoopdive/releases/tag/v0.15.5)
 - 2026-12-31 · [colonelpanic8/freefall v0.28.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.28.0)
-- 2026-12-31 · [chongyangzhang92-hub/codex-go v0.3.9-build.1130](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.3.9-build.1130)
 - 2026-12-31 · [YuyanYYt/AirCue v0.7.2](https://github.com/YuyanYYt/AirCue/releases/tag/v0.7.2)
 - 2026-12-31 · [Valen-Team/Valen-Skydive v0.7.1](https://github.com/Valen-Team/Valen-Skydive/releases/tag/v0.7.1)
 - 2026-12-31 · [ThinkFlowLab/openSkydive v0.4.0](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.4.0)
 - 2026-12-31 · [ImLukeF/scuba v1.0.72](https://github.com/ImLukeF/scuba/releases/tag/v1.0.72)
 - 2026-12-31 · [CiphersLab/Wispx desktop-v0.1.3](https://github.com/CiphersLab/Wispx/releases/tag/desktop-v0.1.3)
 - 2026-12-30 · [walidboulanouar/freefall v0.6.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0)
-- 2026-12-30 · [tamtom/phonedive v1.0.11](https://github.com/tamtom/phonedive/releases/tag/v1.0.11)
 - 2026-12-30 · [saadkamal/opensky v0.9.22](https://github.com/saadkamal/opensky/releases/tag/v0.9.22)
 - 2026-12-30 · [lzx6133-cloud-all/dsh-skydive-win v4.0.0](https://github.com/lzx6133-cloud-all/dsh-skydive-win/releases/tag/v4.0.0)
 - 2026-12-30 · [kenveroworks/benson v2.1.0](https://github.com/kenveroworks/benson/releases/tag/v2.1.0)
