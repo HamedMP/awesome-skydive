@@ -127,6 +127,7 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 
 ## New projects
 
+- [leviathofnoesia/blood-rain](https://github.com/leviathofnoesia/blood-rain) · Python · MIT · Related project
 - [rahulsehjal/autumn](https://github.com/rahulsehjal/autumn) · Rust · MIT · Related project
 - [faysaliteng/swoopdive](https://github.com/faysaliteng/swoopdive) · Rust · MIT · Related project
 - [oussama2210/skymit](https://github.com/oussama2210/skymit) · Rust · MIT · Related project
@@ -354,6 +355,7 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 - 2026-12-27 · [FangKuaiAAA/DSDiveX 0.4.1](https://github.com/FangKuaiAAA/DSDiveX/releases/tag/0.4.1)
 - 2026-12-26 · [skydivelight/SkydiveLight native-linux-x64-rtc-0.25.0-767b0e8de69e](https://github.com/skydivelight/SkydiveLight/releases/tag/native-linux-x64-rtc-0.25.0-767b0e8de69e)
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
+- 2026-12-26 · [leviathofnoesia/blood-rain v0.5.1](https://github.com/leviathofnoesia/blood-rain/releases/tag/v0.5.1)
 - 2026-12-26 · [fivetaku/bungee v0.1.1](https://github.com/fivetaku/bungee/releases/tag/v0.1.1)
 - 2026-12-26 · [Yusuf-Yonturk/skytux v0.3.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.3.0)
 - 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
