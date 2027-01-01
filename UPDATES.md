@@ -151,6 +151,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2027-01-01 · [isonlycoolie/starfall v0.5.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.5.0)
 - 2027-01-01 · [eccstartup/desktop-ai v0.20.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.20.2)
 - 2027-01-01 · [Mars-CRM-Agent/OpenSkydive v0.1.82](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.82)
 - 2026-12-31 · [web-casa/divemakeup v0.12.0](https://github.com/web-casa/divemakeup/releases/tag/v0.12.0)
@@ -159,7 +160,6 @@ No new entries yet.
 - 2026-12-31 · [shivatmax/hey-mint v1.22.1](https://github.com/shivatmax/hey-mint/releases/tag/v1.22.1)
 - 2026-12-31 · [shenwz1986/skyuse-win v0.6.1-skyuse.11](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.11)
 - 2026-12-31 · [manurueda/dardo v0.6.2](https://github.com/manurueda/dardo/releases/tag/v0.6.2)
-- 2026-12-31 · [isonlycoolie/starfall v0.4.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.4.0)
 - 2026-12-31 · [icodehq/icode-dive v0.5.20](https://github.com/icodehq/icode-dive/releases/tag/v0.5.20)
 - 2026-12-31 · [ferdousmikdad/Mikuda v0.6.0](https://github.com/ferdousmikdad/Mikuda/releases/tag/v0.6.0)
 - 2026-12-31 · [elreco/opendive v1.11.27](https://github.com/elreco/opendive/releases/tag/v1.11.27)
