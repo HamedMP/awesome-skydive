@@ -12,6 +12,8 @@ No new entries yet.
 
 ## New projects
 
+- [oussama2210/skymit](https://github.com/oussama2210/skymit) · Rust · MIT · Related project
+- [vibheksoni/skydive-sdk](https://github.com/vibheksoni/skydive-sdk) · Python · MIT · Related project
 - [toolod-glitch/freefall_mac](https://github.com/toolod-glitch/freefall_mac) · Python · MIT · Related project
 - [rosasynthesiz/handsflight](https://github.com/rosasynthesiz/handsflight) · Swift · MIT · Related project
 - [SII-ESILab/g1d-skydive](https://github.com/SII-ESILab/g1d-skydive) · Python · MIT · Client or integration
@@ -167,6 +169,7 @@ No new entries yet.
 
 ## Latest releases
 
+- 2027-01-01 · [oussama2210/skymit v0.2.0](https://github.com/oussama2210/skymit/releases/tag/v0.2.0)
 - 2027-01-01 · [lymvista/DeskDive v0.6.0-rc1](https://github.com/lymvista/DeskDive/releases/tag/v0.6.0-rc1)
 - 2027-01-01 · [isonlycoolie/starfall v0.5.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.5.0)
 - 2027-01-01 · [eccstartup/desktop-ai v0.20.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.20.2)
@@ -206,6 +209,7 @@ No new entries yet.
 - 2026-12-30 · [RitvikDayal/spacelaunch v0.15.2](https://github.com/RitvikDayal/spacelaunch/releases/tag/v0.15.2)
 - 2026-12-30 · [OttoOps/opendyv v0.48.0](https://github.com/OttoOps/opendyv/releases/tag/v0.48.0)
 - 2026-12-29 · [wr-web/openskydive v0.1.5](https://github.com/wr-web/openskydive/releases/tag/v0.1.5)
+- 2026-12-29 · [vibheksoni/skydive-sdk v0.1.0](https://github.com/vibheksoni/skydive-sdk/releases/tag/v0.1.0)
 - 2026-12-29 · [qybaihe/skyphone v0.3.5](https://github.com/qybaihe/skyphone/releases/tag/v0.3.5)
 - 2026-12-29 · [gvbytes/BlueSki V1.1.0](https://github.com/gvbytes/BlueSki/releases/tag/V1.1.0)
 - 2026-12-29 · [getkern/kern v0.64.0](https://github.com/getkern/kern/releases/tag/v0.64.0)
