@@ -180,7 +180,7 @@ No new entries yet.
 - 2027-01-01 · [SiluPanda/deskmage v0.3.7](https://github.com/SiluPanda/deskmage/releases/tag/v0.3.7)
 - 2027-01-01 · [Projectmonetspace/Jester v0.12.2](https://github.com/Projectmonetspace/Jester/releases/tag/v0.12.2)
 - 2027-01-01 · [MoYeRanqianzhi/CyberHand v0.1.0-alpha.23](https://github.com/MoYeRanqianzhi/CyberHand/releases/tag/v0.1.0-alpha.23)
-- 2027-01-01 · [Mars-CRM-Agent/OpenSkydive v0.1.84](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.84)
+- 2027-01-01 · [Mars-CRM-Agent/OpenSkydive v0.1.85](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.85)
 - 2027-01-01 · [HosniBelfeki/actilo v0.5.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.5.0)
 - 2027-01-01 · [CL0UD6LOCK/openskydive-for-windows v0.12.0](https://github.com/CL0UD6LOCK/openskydive-for-windows/releases/tag/v0.12.0)
 - 2026-12-31 · [web-casa/divemakeup v0.12.0](https://github.com/web-casa/divemakeup/releases/tag/v0.12.0)
