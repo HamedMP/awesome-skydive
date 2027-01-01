@@ -8,10 +8,37 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 
 ## New demos
 
-No new entries yet.
+- [Hand off the mouse while narrating a software demonstration](https://x.com/itaysk/status/2137259273012785229) · &#64;itaysk · Reported done · SD-1456
+- [Triage messages and agent threads from one inbox](https://x.com/SavannahFeder/status/2133144495697039370) · &#64;SavannahFeder · Partial · SD-1455
+- [Operate a phone game from a mirrored MacBook window](https://x.com/FEF_AI/status/2138159488486305817) · &#64;FEF_AI · Partial · SD-1454
+- [Use a live news broadcast for English practice](https://x.com/arkuy99/status/2133622699901829538) · &#64;arkuy99 · Partial · SD-1453
+- [Let the assistant pick a game and try the opening level](https://x.com/Chrischen0617/status/2135302019191882137) · &#64;Chrischen0617 · Reported done · SD-1452
+- [Play a software instrument built with Codex](https://x.com/GOROman/status/2138529551127019751) · &#64;GOROman · Reported done · SD-1451
+- [Try to finish a jigsaw in a model comparison](https://x.com/adamkaguilera/status/2137573860979405034) · &#64;adamkaguilera · Blocked · SD-1450
+- [Draw a monochrome pretzel badge in Figma](https://x.com/fffabs/status/2138239697864257707) · &#64;fffabs · Reported done · SD-1449
+- [Set up and control a small walking robot](https://x.com/Kaiwen66lc/status/2137786234798002271) · &#64;Kaiwen66lc · Reported done · SD-1448
+- [Use two camera views to move a green block into a box](https://x.com/UFACTORY_UF/status/2138114555402387796) · &#64;UFACTORY_UF · Reported done · SD-1447
+- [Redirect a six&#45;axis arm during a voice&#45;control test](https://x.com/HTrobotics/status/2138588868727431408) · &#64;HTrobotics · Partial · SD-1446
+- [Read the storage used by iPhone system data](https://x.com/alam_ailine/status/2138470200551116887) · &#64;alam_ailine · Reported done · SD-1445
+- [Recover from four percent health in an agent match](https://x.com/KamalUtla/status/2138579400329408709) · &#64;KamalUtla · Reported done · SD-1444
+- [Jump from Stockfish level three to level eight](https://x.com/durgasandeep25/status/2137754131301609924) · &#64;durgasandeep25 · Partial · SD-1443
+- [Mistake a required level for a game bug](https://x.com/nanacojima/status/2134807788958401023) · &#64;nanacojima · Partial · SD-1442
+- [Consult a guide while playing Sultan&#8217;s Game](https://x.com/MRSHDER/status/2133861509109580227) · &#64;MRSHDER · Partial · SD-1441
+- [Rebuild a barricade during a Zombies round](https://x.com/boreycerther/status/2135557808762560570) · &#64;boreycerther · Reported done · SD-1440
+- [Separate spotting a player from the last aim adjustment](https://x.com/L98808Lju/status/2134898788603150349) · &#64;L98808Lju · Partial · SD-1439
+- [Hold the right mouse button to turn the camera](https://x.com/turnedagainst/status/2134825956632076575) · &#64;turnedagainst · Partial · SD-1438
+- [Find an earlier tutorial and try its method in Codex](https://x.com/Reportify_Xu/status/2133416748607037488) · &#64;Reportify_Xu · Reported done · SD-1437
+- [Ask for cuts across more than twenty hours of streams](https://x.com/pittofaia/status/2138273051393569042) · &#64;pittofaia · Partial · SD-1436
+- [Finish a plugin step before the other assistant finishes speaking](https://x.com/TomSolidPM/status/2138286576908083562) · &#64;TomSolidPM · Reported done · SD-1435
+- [Edit a Premiere timeline by voice while wearing display glasses](https://x.com/simonleon_xr/status/2138730344518148250) · &#64;simonleon_xr · Reported done · SD-1434
+- [Replace a whiteboard that cannot keep up with a live host](https://x.com/theshaneemoret/status/2135125734108651971) · &#64;theshaneemoret · Reported done · SD-1433
+- [Annotate a live Counter&#45;Strike match as the play unfolds](https://x.com/DDJCXX/status/2134562159757783353) · &#64;DDJCXX · Reported done · SD-1432
+- [Try to keep working while Skydive uses the same desktop](https://x.com/niljoun/status/2135246371028599122) · &#64;niljoun · Blocked · SD-1431
+- [Play Madden through a keyboard bridge](https://x.com/AionForge/status/2137667999981261240) · &#64;AionForge · Reported done · SD-1430
 
 ## New projects
 
+- [rahulsehjal/autumn](https://github.com/rahulsehjal/autumn) · Rust · MIT · Related project
 - [faysaliteng/swoopdive](https://github.com/faysaliteng/swoopdive) · Rust · MIT · Related project
 - [oussama2210/skymit](https://github.com/oussama2210/skymit) · Rust · MIT · Related project
 - [vibheksoni/skydive-sdk](https://github.com/vibheksoni/skydive-sdk) · Python · MIT · Related project
@@ -173,12 +200,12 @@ No new entries yet.
 - 2027-01-01 · [tamtom/phonedive v1.0.12](https://github.com/tamtom/phonedive/releases/tag/v1.0.12)
 - 2027-01-01 · [oussama2210/skymit v0.2.0](https://github.com/oussama2210/skymit/releases/tag/v0.2.0)
 - 2027-01-01 · [lymvista/DeskDive v0.6.0-rc2](https://github.com/lymvista/DeskDive/releases/tag/v0.6.0-rc2)
-- 2027-01-01 · [isonlycoolie/starfall v0.5.0](https://github.com/isonlycoolie/starfall/releases/tag/v0.5.0)
+- 2027-01-01 · [isonlycoolie/starfall v0.5.1](https://github.com/isonlycoolie/starfall/releases/tag/v0.5.1)
 - 2027-01-01 · [elreco/opendive v1.11.28](https://github.com/elreco/opendive/releases/tag/v1.11.28)
 - 2027-01-01 · [eccstartup/desktop-ai v0.20.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.20.2)
 - 2027-01-01 · [chongyangzhang92-hub/codex-go v0.4.0-build.1131](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.4.0-build.1131)
 - 2027-01-01 · [SiluPanda/deskmage v0.3.7](https://github.com/SiluPanda/deskmage/releases/tag/v0.3.7)
-- 2027-01-01 · [Projectmonetspace/Jester v0.12.2](https://github.com/Projectmonetspace/Jester/releases/tag/v0.12.2)
+- 2027-01-01 · [Projectmonetspace/Jester v0.13.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.13.0)
 - 2027-01-01 · [MoYeRanqianzhi/CyberHand v0.1.0-alpha.23](https://github.com/MoYeRanqianzhi/CyberHand/releases/tag/v0.1.0-alpha.23)
 - 2027-01-01 · [Mars-CRM-Agent/OpenSkydive v0.1.85](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.85)
 - 2027-01-01 · [HosniBelfeki/actilo v0.5.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.5.0)
@@ -188,6 +215,7 @@ No new entries yet.
 - 2026-12-31 · [shreyvaughn/osmodive v0.8.4](https://github.com/shreyvaughn/osmodive/releases/tag/v0.8.4)
 - 2026-12-31 · [shivatmax/hey-mint v1.22.1](https://github.com/shivatmax/hey-mint/releases/tag/v1.22.1)
 - 2026-12-31 · [shenwz1986/skyuse-win v0.6.1-skyuse.11](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.11)
+- 2026-12-31 · [rahulsehjal/autumn v1.5.0](https://github.com/rahulsehjal/autumn/releases/tag/v1.5.0)
 - 2026-12-31 · [manurueda/dardo v0.6.2](https://github.com/manurueda/dardo/releases/tag/v0.6.2)
 - 2026-12-31 · [icodehq/icode-dive v0.5.20](https://github.com/icodehq/icode-dive/releases/tag/v0.5.20)
 - 2026-12-31 · [ferdousmikdad/Mikuda v0.6.0](https://github.com/ferdousmikdad/Mikuda/releases/tag/v0.6.0)
