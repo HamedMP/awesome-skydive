@@ -151,7 +151,7 @@ No new entries yet.
 
 ## Latest releases
 
-- 2027-01-01 · [eccstartup/desktop-ai v0.20.0](https://github.com/eccstartup/desktop-ai/releases/tag/v0.20.0)
+- 2027-01-01 · [eccstartup/desktop-ai v0.20.1](https://github.com/eccstartup/desktop-ai/releases/tag/v0.20.1)
 - 2027-01-01 · [Mars-CRM-Agent/OpenSkydive v0.1.82](https://github.com/Mars-CRM-Agent/OpenSkydive/releases/tag/v0.1.82)
 - 2026-12-31 · [web-casa/divemakeup v0.12.0](https://github.com/web-casa/divemakeup/releases/tag/v0.12.0)
 - 2026-12-31 · [wawo-123/freedive v0.2.7](https://github.com/wawo-123/freedive/releases/tag/v0.2.7)
