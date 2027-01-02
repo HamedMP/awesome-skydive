@@ -288,6 +288,7 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 ## Latest releases
 
 - 2027-01-02 · [prasanthsasikumar/openclicky v0.16.1](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.1)
+- 2027-01-02 · [kenveroworks/benson v3.0.0](https://github.com/kenveroworks/benson/releases/tag/v3.0.0)
 - 2027-01-02 · [chongyangzhang92-hub/codex-go v0.4.0-build.1132](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.4.0-build.1132)
 - 2027-01-02 · [Yusuf-Yonturk/skytux v0.4.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.4.0)
 - 2027-01-02 · [ThinkFlowLab/openSkydive v0.4.1](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.4.1)
@@ -296,7 +297,6 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 - 2027-01-01 · [oussama2210/skymit v0.2.0](https://github.com/oussama2210/skymit/releases/tag/v0.2.0)
 - 2027-01-01 · [manurueda/dardo v0.7.0](https://github.com/manurueda/dardo/releases/tag/v0.7.0)
 - 2027-01-01 · [lymvista/DeskDive v0.6.0-rc3](https://github.com/lymvista/DeskDive/releases/tag/v0.6.0-rc3)
-- 2027-01-01 · [kenveroworks/benson v2.1.1](https://github.com/kenveroworks/benson/releases/tag/v2.1.1)
 - 2027-01-01 · [isonlycoolie/starfall v0.5.1](https://github.com/isonlycoolie/starfall/releases/tag/v0.5.1)
 - 2027-01-01 · [faysaliteng/swoopdive v0.15.6](https://github.com/faysaliteng/swoopdive/releases/tag/v0.15.6)
 - 2027-01-01 · [elreco/opendive v1.11.28](https://github.com/elreco/opendive/releases/tag/v1.11.28)
