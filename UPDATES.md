@@ -287,6 +287,9 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 
 ## Latest releases
 
+- 2027-01-02 · [prasanthsasikumar/openclicky v0.16.1](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.1)
+- 2027-01-02 · [chongyangzhang92-hub/codex-go v0.4.0-build.1132](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.4.0-build.1132)
+- 2027-01-02 · [ThinkFlowLab/openSkydive v0.4.1](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.4.1)
 - 2027-01-01 · [tamtom/phonedive v1.0.12](https://github.com/tamtom/phonedive/releases/tag/v1.0.12)
 - 2027-01-01 · [shivatmax/hey-mint v1.22.2](https://github.com/shivatmax/hey-mint/releases/tag/v1.22.2)
 - 2027-01-01 · [oussama2210/skymit v0.2.0](https://github.com/oussama2210/skymit/releases/tag/v0.2.0)
@@ -297,7 +300,6 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 - 2027-01-01 · [faysaliteng/swoopdive v0.15.6](https://github.com/faysaliteng/swoopdive/releases/tag/v0.15.6)
 - 2027-01-01 · [elreco/opendive v1.11.28](https://github.com/elreco/opendive/releases/tag/v1.11.28)
 - 2027-01-01 · [eccstartup/desktop-ai v0.20.2](https://github.com/eccstartup/desktop-ai/releases/tag/v0.20.2)
-- 2027-01-01 · [chongyangzhang92-hub/codex-go v0.4.0-build.1131](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.4.0-build.1131)
 - 2027-01-01 · [SiluPanda/deskmage v0.3.7](https://github.com/SiluPanda/deskmage/releases/tag/v0.3.7)
 - 2027-01-01 · [Sh1fuIs/urPal fast-v0.8.0](https://github.com/Sh1fuIs/urPal/releases/tag/fast-v0.8.0)
 - 2027-01-01 · [Projectmonetspace/Jester v0.13.0](https://github.com/Projectmonetspace/Jester/releases/tag/v0.13.0)
@@ -315,7 +317,6 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 - 2026-12-31 · [colonelpanic8/freefall v0.28.0](https://github.com/colonelpanic8/freefall/releases/tag/v0.28.0)
 - 2026-12-31 · [YuyanYYt/AirCue v0.7.2](https://github.com/YuyanYYt/AirCue/releases/tag/v0.7.2)
 - 2026-12-31 · [Valen-Team/Valen-Skydive v0.7.1](https://github.com/Valen-Team/Valen-Skydive/releases/tag/v0.7.1)
-- 2026-12-31 · [ThinkFlowLab/openSkydive v0.4.0](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.4.0)
 - 2026-12-31 · [ImLukeF/scuba v1.0.72](https://github.com/ImLukeF/scuba/releases/tag/v1.0.72)
 - 2026-12-31 · [CiphersLab/Wispx desktop-v0.1.3](https://github.com/CiphersLab/Wispx/releases/tag/desktop-v0.1.3)
 - 2026-12-30 · [walidboulanouar/freefall v0.6.0](https://github.com/walidboulanouar/freefall/releases/tag/v0.6.0)
@@ -395,4 +396,3 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 - 2026-12-21 · [dhanushscience/PROJECT-OASIS v0.3.5](https://github.com/dhanushscience/PROJECT-OASIS/releases/tag/v0.3.5)
 - 2026-12-21 · [Mosi-AI/SlimSkydive v0.9.1](https://github.com/Mosi-AI/SlimSkydive/releases/tag/v0.9.1)
 - 2026-12-21 · [MiG-NJU/MiniSkydive v0.2.0](https://github.com/MiG-NJU/MiniSkydive/releases/tag/v0.2.0)
-- 2026-12-20 · [prasanthsasikumar/openclicky v0.16.0](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.0)
