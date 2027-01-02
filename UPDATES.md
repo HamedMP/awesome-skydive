@@ -127,6 +127,7 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 
 ## New projects
 
+- [x177plus/DroidCue](https://github.com/x177plus/DroidCue) · Kotlin · GPL-3.0 · Related project
 - [nakasyou/skydive-niri-and-not-niri](https://github.com/nakasyou/skydive-niri-and-not-niri) · C&#43;&#43; · MIT · Client or integration
 - [leviathofnoesia/blood-rain](https://github.com/leviathofnoesia/blood-rain) · Python · MIT · Related project
 - [rahulsehjal/autumn](https://github.com/rahulsehjal/autumn) · Rust · MIT · Related project
@@ -311,6 +312,7 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 - 2027-01-01 · [MoYeRanqianzhi/CyberHand v0.1.0-alpha.23](https://github.com/MoYeRanqianzhi/CyberHand/releases/tag/v0.1.0-alpha.23)
 - 2027-01-01 · [HosniBelfeki/actilo v0.5.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.5.0)
 - 2027-01-01 · [CL0UD6LOCK/openskydive-for-windows v0.12.0](https://github.com/CL0UD6LOCK/openskydive-for-windows/releases/tag/v0.12.0)
+- 2026-12-31 · [x177plus/DroidCue v0.0.4](https://github.com/x177plus/DroidCue/releases/tag/v0.0.4)
 - 2026-12-31 · [web-casa/divemakeup v0.12.0](https://github.com/web-casa/divemakeup/releases/tag/v0.12.0)
 - 2026-12-31 · [shreyvaughn/osmodive v0.8.4](https://github.com/shreyvaughn/osmodive/releases/tag/v0.8.4)
 - 2026-12-31 · [shenwz1986/skyuse-win v0.6.1-skyuse.11](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.11)
