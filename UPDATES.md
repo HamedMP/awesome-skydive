@@ -127,6 +127,7 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 
 ## New projects
 
+- [nakasyou/skydive-niri-and-not-niri](https://github.com/nakasyou/skydive-niri-and-not-niri) · C&#43;&#43; · MIT · Client or integration
 - [leviathofnoesia/blood-rain](https://github.com/leviathofnoesia/blood-rain) · Python · MIT · Related project
 - [rahulsehjal/autumn](https://github.com/rahulsehjal/autumn) · Rust · MIT · Related project
 - [faysaliteng/swoopdive](https://github.com/faysaliteng/swoopdive) · Rust · MIT · Related project
@@ -287,6 +288,7 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 
 ## Latest releases
 
+- 2027-01-02 · [wawo-123/freedive v0.2.8](https://github.com/wawo-123/freedive/releases/tag/v0.2.8)
 - 2027-01-02 · [prasanthsasikumar/openclicky v0.16.1](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.1)
 - 2027-01-02 · [kenveroworks/benson v3.0.0](https://github.com/kenveroworks/benson/releases/tag/v3.0.0)
 - 2027-01-02 · [chongyangzhang92-hub/codex-go v0.4.0-build.1132](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.4.0-build.1132)
@@ -309,7 +311,6 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 - 2027-01-01 · [HosniBelfeki/actilo v0.5.0](https://github.com/HosniBelfeki/actilo/releases/tag/v0.5.0)
 - 2027-01-01 · [CL0UD6LOCK/openskydive-for-windows v0.12.0](https://github.com/CL0UD6LOCK/openskydive-for-windows/releases/tag/v0.12.0)
 - 2026-12-31 · [web-casa/divemakeup v0.12.0](https://github.com/web-casa/divemakeup/releases/tag/v0.12.0)
-- 2026-12-31 · [wawo-123/freedive v0.2.7](https://github.com/wawo-123/freedive/releases/tag/v0.2.7)
 - 2026-12-31 · [shreyvaughn/osmodive v0.8.4](https://github.com/shreyvaughn/osmodive/releases/tag/v0.8.4)
 - 2026-12-31 · [shenwz1986/skyuse-win v0.6.1-skyuse.11](https://github.com/shenwz1986/skyuse-win/releases/tag/v0.6.1-skyuse.11)
 - 2026-12-31 · [rahulsehjal/autumn v1.5.0](https://github.com/rahulsehjal/autumn/releases/tag/v1.5.0)
