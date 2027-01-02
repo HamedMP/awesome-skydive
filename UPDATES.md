@@ -289,6 +289,7 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 
 - 2027-01-02 · [prasanthsasikumar/openclicky v0.16.1](https://github.com/prasanthsasikumar/openclicky/releases/tag/v0.16.1)
 - 2027-01-02 · [chongyangzhang92-hub/codex-go v0.4.0-build.1132](https://github.com/chongyangzhang92-hub/codex-go/releases/tag/v0.4.0-build.1132)
+- 2027-01-02 · [Yusuf-Yonturk/skytux v0.4.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.4.0)
 - 2027-01-02 · [ThinkFlowLab/openSkydive v0.4.1](https://github.com/ThinkFlowLab/openSkydive/releases/tag/v0.4.1)
 - 2027-01-01 · [tamtom/phonedive v1.0.12](https://github.com/tamtom/phonedive/releases/tag/v1.0.12)
 - 2027-01-01 · [shivatmax/hey-mint v1.22.2](https://github.com/shivatmax/hey-mint/releases/tag/v1.22.2)
@@ -358,7 +359,6 @@ X demos come from [Wanli-Lee’s task archive](https://github.com/Wanli-Lee/awes
 - 2026-12-26 · [shivatmax/heymint v1.12.0](https://github.com/shivatmax/heymint/releases/tag/v1.12.0)
 - 2026-12-26 · [leviathofnoesia/blood-rain v0.5.1](https://github.com/leviathofnoesia/blood-rain/releases/tag/v0.5.1)
 - 2026-12-26 · [fivetaku/bungee v0.1.1](https://github.com/fivetaku/bungee/releases/tag/v0.1.1)
-- 2026-12-26 · [Yusuf-Yonturk/skytux v0.3.0](https://github.com/Yusuf-Yonturk/skytux/releases/tag/v0.3.0)
 - 2026-12-26 · [Nanodiveapp/nanodive v0.1.7](https://github.com/Nanodiveapp/nanodive/releases/tag/v0.1.7)
 - 2026-12-26 · [ManiraM-1/spacejump build-139](https://github.com/ManiraM-1/spacejump/releases/tag/build-139)
 - 2026-12-26 · [GeekLuffy/ZeroDrag v1.5.1](https://github.com/GeekLuffy/ZeroDrag/releases/tag/v1.5.1)
